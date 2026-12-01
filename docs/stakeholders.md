@@ -104,6 +104,29 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
 - **127 organisations** signed an open letter (13 Nov 2025) urging the Commission to drop the GDPR
   reopening. **Corporate Europe Observatory / LobbyControl** mapped Big-Tech lobbying behind specific
   provisions (Jan 2026).
+- **~100 organisations — "one year later" open letter (19 Nov 2026).** On the first anniversary of the
+  proposal, a broad coalition — **Access Now, AlgorithmWatch, BEUC, Bits of Freedom, CDT Europe, Check My
+  Ads, Corporate Europe Observatory, Digitalcourage, EDRi, La Quadrature du Net, LDH, Liberties,
+  LobbyControl, noyb, Panoptykon, Privacy International, Statewatch, vzbv** and ~100 signatories (consumer
+  groups, trade unions — Eurocadres, EPSU — academics, and privacy-first businesses Cryptee, Element,
+  Freedom Internet, Tuta) — published an
+  [open letter](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
+  ([PDF](https://edri.org/wp-content/uploads/2026/11/201611-letter-Digital-Omnibus-anniversary.pdf))
+  addressed to the **European Parliament and Member States**, asking them to **reject the provisions that
+  weaken substantive rights** — framing the file as the *"Digital Omnibus on Data"* (GDPR + ePrivacy,
+  implementing **Charter Arts 7–8**), i.e. 2025/0360, explicitly **not** the AI-Act file. Its six asks track
+  the trilogue fault lines: **(i)** no redefinition of personal data via Art 4 *or indirectly by blurring
+  pseudonymised vs anonymised data* ([fault-line #1](fault-lines.md); [provision](provisions/gdpr-art4-personal-data.md));
+  **(ii)** no privileged legitimate-interest route for AI reuse — preserve an effective three-step test,
+  purpose limitation and an **unconditional right to object** ([fault-line #2](fault-lines.md);
+  [provision](provisions/gdpr-art88c-ai-legitimate-interest.md)); **(iii)** maintain **sensitive/biometric**
+  protection ([provision](provisions/gdpr-art9-special-categories-ai.md)); **(iv)** keep automated-decision
+  safeguards and effective **access/information rights** ([fault-line #4](fault-lines.md);
+  [provision](provisions/gdpr-art12-57-abusive-requests.md)); **(v)** limit the research exception to
+  public-good science; and **(vi)** preserve device confidentiality while **making automated privacy signals
+  binding** (express a choice once) — the civil-society Art 88b line ([fault-line #3](fault-lines.md);
+  [provision](provisions/gdpr-art88a-88b-cookies.md)). Reported by *heise online* (Marie-Claire Koch,
+  30 Nov 2026, [*"Bündnis warnt vor massiven Einschnitten in Privatsphäre"*](https://www.heise.de/news/Digitaler-Omnibus-Buendnis-warnt-vor-massiven-Einschnitten-in-Privatsphaere-11541286.html)).
 - **AlgorithmWatch + coalition (joint statement, 18 Jun 2026).** Co-signed by AlgorithmWatch, EDRi,
   Access Now, ARTICLE19, Amnesty International and others. Primarily an analysis of the AI-Act file
   (2025/0359), but expressly ties it to **2025/0360**: warns the "Data Omnibus" pillar "risks creating

@@ -97,6 +97,7 @@ against a file with **no Council mandate**, back at working-party level, and an 
 - [ ] **Council general approach** (likely Irish Presidency, H2 2026).
 - [ ] **Trilogue** start (earliest Q4 2026).
 - [ ] EDPB **DPIA-template consultation** (deadline ~9 June 2026 — check whether published) + updated pseudonymisation guideline.
+- [ ] **EUR-Lex procedure metadata vs. the repo's mandate narrative — discrepancy to verify.** On 2026-12-01 the EUR-Lex Cellar notice (CELEX 52025PC0837) exposed a backfilled set of Council deliberation event codes; one — `ADP_MAND_NGT_INST_COREPER` dated **26 Jun 2026** — reads as a Coreper **adoption of the negotiating mandate**, which **conflicts** with the repo's primary-sourced account that the Cyprus Presidency did *not* seek the mandate and withdrew it from the 26 Jun agenda ([6 Jul NL Kamerbrief, #105](docs/triage/2026-07-09-issue-105.md); [#90](docs/triage/2026-06-26-issue-90.md)). EUR-Lex event codes are auto-generated and can carry planned-but-not-executed steps — **do not treat this as a Council act**. **Now watch:** the Council register / Coreper outcome to confirm whether a mandate was in fact adopted on 26 Jun — [triage #203](docs/triage/2026-12-01-issue-203.md).
 - [ ] Any reopening of the **Art 4 personal-data** redefinition (currently deleted in the Council text).
 - [ ] Whether the Council **carves DORA out of the single entry point** (ECB CON/2026/9 ask).
 

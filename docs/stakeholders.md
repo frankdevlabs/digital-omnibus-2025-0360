@@ -66,6 +66,25 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   thread, 22 Jul 2026 ([post](https://bsky.app/profile/noyb.eu/post/3mraaar5luk22)). This puts the coalition
   **opposite** industry, France and the 22 Jun Council mandate (**ST 10729/26**), which delete Art 88b — the
   civil-society side of [fault-line #3](fault-lines.md) ([provision](provisions/gdpr-art88a-88b-cookies.md)).
+- **"Reject Article 88c" campaign — People vs Big Tech + noyb + EDRi + ekō (petition + YouGov poll, 2 Dec 2026).**
+  A fresh **civil-society counter-campaign** — **People vs Big Tech, noyb, EDRi and ekō** — urging MEPs to
+  **reject GDPR Article 88c** (the Digital Omnibus provision recognising **AI development/operation as a
+  "legitimate interest"** under Art 6(1)(f), permitting companies to process personal data — photos, videos,
+  voice recordings — for **AI training without prior consent**; "Article 88c / Article 88bis"). Anchored on
+  **new YouGov polling** across **6 EU countries** (France, Germany, Italy, Ireland, Spain, Poland; fieldwork
+  **11–18 Nov 2026**, per-country samples, *not* an EU-wide average): **73–87% oppose** companies using
+  personal data to train AI without asking first *even if people can opt out later* (IE 87 · DE 81 · ES 81 ·
+  FR 79 · PL 75 · IT 73), and **52–72% do not trust** Meta/Google/Microsoft/OpenAI to protect their data
+  when developing AI. The petition is hosted on **ekō**
+  ([action.eko.org](https://action.eko.org/a/stop-the-omnibus-digital-rights-demolition-plan)), with the
+  campaign/press page at [peoplevsbig.tech](https://peoplevsbig.tech/stoptheaidatagrab/); announced via
+  noyb's Bluesky thread, 2 Dec 2026 ([poll post](https://bsky.app/profile/noyb.eu/post/3n3oawymxmk2b) ·
+  [petition post](https://bsky.app/profile/noyb.eu/post/3n3oax25gfk2b)). This targets the AI-training strand
+  of [fault-line #2](fault-lines.md#2-legitimate-interest-for-ai-development-and-the-sensitive-data-carve-out)
+  ([provision](provisions/gdpr-art88c-ai-legitimate-interest.md)) — aligning civil society with the **IMCO**
+  (and Greens/Left/Renew-JURI) deletions of Art 88c and **opposite** the **industry lobby campaign** on the
+  same file. Distinct from the #KillTheCookieBanner campaign above (which backs Art 88**b**, the cookie
+  signal) and from the EDRi coalition-of-100 letter (19 Nov 2025).
 - **EDRi.** After the February compromise: *"A step back from the brink, the risks remain"* — welcomes
   deletion of the Art 4 redefinition, the research definition and the pseudonymisation implementing
   power; continues to oppose the AI legitimate-interest provision and the sensitive-data carve-out.

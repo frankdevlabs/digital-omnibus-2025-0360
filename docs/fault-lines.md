@@ -45,6 +45,12 @@ in [`provisions/`](provisions/).
   Art 9(2)(k)/9(5) special-category carve-out and recital 33
   ([Am 100–101](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-100)) as an "AI
   privilege". JURI silent; joint ITRE/LIBE report pending.
+- **Civil society:** a joint **People vs Big Tech / noyb / EDRi / ekō** campaign (petition + 6-country
+  YouGov poll, **2 Dec 2026**) urges MEPs to **reject Art 88c** outright — polling **73–87%** of Europeans
+  opposed to AI training on their personal data without prior consent (even with a later opt-out), and
+  **52–72%** distrustful of Big Tech to protect that data. This aligns civil society with the IMCO/JURI
+  deletions and sits **against** the industry lobby push to keep the AI legitimate-interest ground
+  (see [`stakeholders.md`](stakeholders.md)).
 - → [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md),
   [`provisions/gdpr-art9-special-categories-ai.md`](provisions/gdpr-art9-special-categories-ai.md)
 

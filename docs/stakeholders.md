@@ -91,6 +91,23 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   framework (GDPR/DSA/DMA) is a competitive advantage and "fit for purpose", so the EU should
   **strengthen enforcement and close gaps** (ban spyware, regulate ad-tech) rather than reopen the rules
   via the Omnibus.
+  Most recently, on **10 Dec 2026** (EDRi-gram), EDRi opened a **new angle** on 2025/0360 in
+  **[*"Privacy-enhancing technologies were meant to protect people — why are they becoming an excuse to weaken the rules?"*](https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/)**:
+  the push to grant **privacy-enhancing technologies (PETs)** a *legal* advantage "most notably through
+  the Digital Omnibus on Data". EDRi argues PETs reduce technical exposure but cannot answer whether
+  collection, device access or a purpose is lawful — *"A company cannot – and should not – encrypt its
+  way out of the GDPR"* (invoking GDPR **Art 25/32** and accountability) — and on ePrivacy that *"Access
+  to someone's phone, computer or smart oven is protected in its own right"* regardless of whether the
+  data is personal. It traces the PET-as-legal-advantage argument through three channels in the Data
+  Omnibus debate: an **industry non-paper** (EUTA, Apr 2026) seeking a rebuttable presumption of
+  data-minimisation compliance and consent-free device access for certified PETs; **tabled EP committee
+  amendments** attaching GDPR-compliance presumptions to certified PETs; and the **21 Oct 2026 Council
+  position**, which (per EDRi) encourages pseudonymisation/PETs and adds an **ePrivacy clause obliging
+  the Commission to review PET efficacy within 12 months** of adoption — a review EDRi fears could be
+  used to weaken device-access rules. This connects to the pseudonymisation fault line
+  ([#1](fault-lines.md)) and the ePrivacy device-access debate ([#3](fault-lines.md)). *(The
+  Council-text specifics are EDRi's characterisation; the 21 Oct mandate is not yet transcribed in-repo
+  — see [what-changed](what-changed.md).)*
 - **German consumer & digital-rights groups (vzbv, Digitale Gesellschaft).** German tech-press
   *netzpolitik.org* ([*"Online-Tracking: Deutschland und Google wollen Cookie-Banner retten"*](https://netzpolitik.org/2026/online-tracking-deutschland-und-google-wollen-cookie-banner-retten/),
   Ingo Dachwitz, **24 Jun 2026**) reports the **Verbraucherzentrale Bundesverband (vzbv)** —

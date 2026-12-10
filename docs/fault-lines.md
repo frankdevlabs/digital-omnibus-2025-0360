@@ -21,6 +21,13 @@ in [`provisions/`](provisions/).
   and the Commission's Art 41a pseudonymisation power
   ([Am 111](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-111)). JURI silent
   (data-acquis only); joint ITRE/LIBE report pending.
+- **Civil society (EDRi, 10 Dec 2026):** warns the pro-pseudonymisation drift feeds a wider push to
+  treat **privacy-enhancing technologies (PETs) as a legal shortcut** — *"a technical safeguard for a
+  legal advantage"* — and insists PETs cannot establish necessity, lawful basis or fairness:
+  *"A company cannot – and should not – encrypt its way out of the GDPR"*. It reads the **21 Oct 2026
+  Council position** as encouraging PETs and adding an ePrivacy clause for a 12-month Commission review
+  of PET efficacy (EDRi's characterisation — the mandate is not yet transcribed in-repo). See
+  [`stakeholders.md`](stakeholders.md).
 - **Why it matters:** the redefinition would have taken whole categories of data outside the GDPR for
   some actors. Its deletion is the single biggest substantive retreat in the Council text.
 - **Member States (WK 3736/26):** FR and PL both welcome the deletion; FR wants a *binding* EDPB opinion

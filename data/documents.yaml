@@ -241,6 +241,33 @@ documents:
       analysis in docs/provisions/gdpr-art49-third-country-tax-transfers.md. Live context: pending CJEU
       case C-804/25 (FATCA v GDPR).
 
+  - id: ST-12535-2026
+    title: "Presidency revised compromise text (Irish Presidency) — Digital Omnibus, in view of the AGS meeting of 11 September 2026"
+    body: Council
+    date: 2026-09-03
+    limite: true
+    access: public-via-register   # LIMITE marking on the document; the register copy downloads (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/ST-12535-2026-INIT/en/pdf
+    local: sources/council/ST-12535-2026_council-presidency-compromise_2026-09-03.pdf
+    lead_source: >-
+      noyb — article of 21 Sep 2026 on a leaked copy
+      (https://noyb.eu/en/ai-eu-member-states-plan-digital-expropriation-europeans-interest-ai-companies);
+      first reported by the Tweede Kamer DiZa EU-rapporteurs' report of 25 Sep 2026 (kamerstuk 22112-4433)
+      and Agence Europe. Triage #150, #153, #162. The committed PDF is the Council-register copy, not the leak.
+    notes: >-
+      First Irish Presidency compromise (General Secretariat -> Delegations, 3 Sep 2026, 158 pp), discussed
+      at the Antici Group (Simplification) on 11 Sep 2026. Redlined against the Commission proposal
+      (bold/strikethrough) and against ST 10677/26 of 18 Jun (bold underline) — not against ST 10729/26.
+      Headline changes vs ST 10729/26 (repo diff): an operative AI legitimate-interest article is back as
+      "Article 88 bis"; pseudonymisation Art 29a renumbered 25a and rewritten ("insignificant in practice"
+      identifiability test); the Art 49 tax-transfer amendment is gone (recital 40b recast); breach/DPIA
+      templates move to EDPB proposal + Commission implementing act; ePrivacy Art 5(3) gains media
+      audience-measurement and contextual-advertising-measurement exceptions; EUDPR Art 37(2)-(6) restored;
+      Data Act Art 32la split into open-data and protected-data tracks, Art 37(3) restored. Superseded by
+      the Presidency compromise of 19 Oct (ST 14532/26) and the Council mandate ST 14756/26 (22 Oct 2026).
+      Operative text in extracts/council/ST-12535-2026_* (eight files); change analysis in
+      docs/what-changed.md.
+
   - id: CM-2918-2026
     title: "AGS meeting agenda (exchange of views on ST 9547/26)"
     body: Council

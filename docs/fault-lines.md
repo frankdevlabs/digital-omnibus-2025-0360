@@ -21,8 +21,11 @@ in [`provisions/`](provisions/).
     Per the leak (noyb, 21 Sep; EDRi open letter, 24 Sep), the Irish Presidency adds a **new Article 25a** on
     pseudonymisation reportedly shifting to an **"insignificant likelihood" of identification** standard tracking a
     2025 CJEU ruling. EDRi warns it **blurs the anonymous/pseudonymised line** — the same dataset could have a
-    variable legal status depending on who holds it (see [`stakeholders.md`](stakeholders.md)). *Hedged:
-    leaked/off-register text, pending transcription.*
+    variable legal status depending on who holds it (see [`stakeholders.md`](stakeholders.md)). **Now verified
+    against the text (ST 12535/26 transcribed 14 Dec 2026):** Art 29a is renumbered **Art 25a** and rewritten —
+    pseudonymised data *"shall not be considered personal data for a person if that person is unable to identify
+    the natural person"*, and a person *"is not identifiable where the likelihood of identification is
+    insignificant in practice"* — [operative text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation).
 - **EDPB–EDPS:** strongly oppose any redefinition as inconsistent with CJEU case law, and would delete
   the Art 41a implementing-act power
   ([digest](advisory/edpb-edps-jo-2-2026.md#personal-data)).
@@ -64,8 +67,12 @@ in [`provisions/`](provisions/).
     AI *may be regarded as* … a legitimate interest") — reportedly **stripped** of the Commission's unconditional
     objection/opt-out right, data-minimisation safeguards, enhanced transparency and child-specific protections.
     That would **reverse the June deletion** and is what noyb calls *"digital expropriation"* (see
-    [`stakeholders.md`](stakeholders.md)). *Hedged: leaked/off-register text, operative content pending
-    transcription — no per-provision claim asserted here.*
+    [`stakeholders.md`](stakeholders.md)). **Now verified against the text (ST 12535/26 transcribed 14 Dec
+    2026):** a three-paragraph **Article 88 bis** is in the operative part — processing for AI development and
+    operation *"may be carried out for a legitimate interest … in accordance with Article 6(1)(f)"*, the
+    controller must still choose a lawful ground, and "appropriate technical and organisational measures and
+    safeguards" apply; the Commission's enumerated safeguards and unconditional right to object stay struck —
+    [operative text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing).
 - **EDPB–EDPS:** the standalone article is unnecessary (Opinion 28/2024 already covers AI LI); they would
   bound the Art 9(2)(k) carve-out to *incidental and residual* processing
   ([digest](advisory/edpb-edps-jo-2-2026.md#ai-legitimate-interest)).
@@ -110,7 +117,9 @@ in [`provisions/`](provisions/).
     and **adds a new contextual-advertising consent exemption** — ad *measurement* "based solely on the immediate
     content displayed during an individual visit to a single web page", without profiling or retention. The Art 88b
     deletion continues the ST 10729/26 line **against** IMCO/EDRi/noyb; the ad-measurement carve-out is new.
-    *Hedged: leaked/off-register text, pending transcription.*
+    **Now verified against the text (ST 12535/26 transcribed 14 Dec 2026):** Arts 88a/88b stay struck and
+    ePrivacy Art 5(3) gains a new point (f) for contextual-advertising measurement plus a recast media
+    audience-measurement point (d) — [operative text](../extracts/council/ST-12535-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent).
 - **Parliament (committee opinions, provisional):** **IMCO sits opposite France/industry on Art 88b** — it
   **strengthens and broadens** the machine-readable-signal duty (tech-neutral "software to access online
   interfaces", drops the SME carve-out, accelerates the browser/OS duty 48 → 18 months, adds anti-dark-

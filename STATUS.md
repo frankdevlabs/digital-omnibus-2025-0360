@@ -91,7 +91,7 @@ record — [triage #171](docs/triage/2026-10-08-issue-171.md).
 
 ## Next milestones to watch
 
-- [ ] **Irish Presidency revised compromise — ST 12535/26 (3 Sep 2026), leaked; obtain + transcribe.** noyb
+- [x] **Irish Presidency revised compromise — ST 12535/26 (3 Sep 2026) — obtained from the Council register and transcribed 14 Dec 2026** ([extracts](extracts/council/), [delta](docs/what-changed.md#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926)). *Earlier entry:* noyb
   **published a leaked Council text** on **21 Sep 2026** — an Irish Presidency revised compromise, doc **ST 12535/26**
   (LIMITE, ~158 pp, file 2025/0360), **not yet on the public register** (T1-09 still lags). Reported substance (NGO
   characterisation, pending transcription): **re-adds a standalone AI legitimate-interest ground renumbered Art 88 bis**

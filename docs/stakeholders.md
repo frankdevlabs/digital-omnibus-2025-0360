@@ -11,6 +11,25 @@ Positions of regulators, civil society and industry. Links resolve via [`../sour
   **Welcome** the high-risk/96-hour breach-notification threshold, the EU-wide DPIA list, the
   biometric-verification derogation, and the single-entry point (with safeguards).
   → [digest](advisory/edpb-edps-jo-2-2026.md)
+  - **EDPB chair Anu Talus — heise interview (8 Dec 2026).** Written answers to *heise online*
+    ([*"Oberste EU-Datenschützerin über Smart Glasses, Omnibus und einheitliche Regeln"*](https://www.heise.de/hintergrund/Oberste-EU-Datenschuetzerin-ueber-Smart-Glasses-Omnibus-und-einheitliche-Regeln-11552104.html))
+    reaffirm and sharpen the Board's line on the data-protection strand. She **supports** the
+    burden-reducing elements of the Commission proposal — raising the risk threshold for reporting a
+    breach to the supervisory authority and extending the deadline (72→96 h) "without impairing the
+    protection of individuals' personal data" — and welcomes the proposed common templates and EU-wide
+    lists for breach notifications and DPIAs
+    ([Art 33](provisions/gdpr-art33-breach-notification.md)). She calls the proposed **redefinition of
+    personal data** the single "most problematic" element and says she is **relieved it was not
+    included in the Council's mandate** (adopted 21 Oct 2026, which kept the existing definition and
+    added a pseudonymisation rule), hoping it stays out of the final text
+    ([Art 4](provisions/gdpr-art4-personal-data.md) ·
+    [pseudonymisation](provisions/gdpr-pseudonymisation-by-design.md)). On **"einheitliche Regeln"** she
+    argues consistency should come from **strong national enforcement + cooperation and shared
+    guidance** (the EDPB's *Helsinki Statement* — templates, checklists, aligned national/EDPB positions,
+    an inconsistency-reporting contact form), **not** a single EU rulebook. On **smart glasses** the EDPB
+    is "very concerned": a single LED is not enough (Statement 1/2026), transparency is decisive, and
+    "legitimate interest" for AI training from bystander recordings is hard to justify. *(Media interview,
+    cited by URL — reaffirms the Joint Opinion 2/2026 positions above; not a new primary document.)*
 - **ECB — Opinion CON/2026/9 (10 Mar 2026).** Mandatory consultee; **fully supports** the proposal as
   a "first step" to simplify the digital rulebook. On the data/cyber strand it welcomes the single-entry
   point and "report once, share many", but asks to **exclude DORA** from the regime for now (separate

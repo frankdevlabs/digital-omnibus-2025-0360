@@ -36,6 +36,12 @@ signals. Data-acquis substance is captured on
 [Data Act](instruments/data-act-2023-2854.md#parliament-imco-draft-opinion) and the
 [P2B repeal](provisions/final-repeals-p2b.md#parliament-imco-draft-opinion); GDPR-strand detail on
 the per-provision pages in [`provisions/`](provisions/).
+On **10 November 2026 IMCO adopted its opinion** (vote on a *Final Compromise amendments* document,
+cover dated 5 Nov 2026) — the first committee on the file to conclude its opinion stage, ahead of the
+Oeil procedure file. The adoption is **registered metadata-only** ([register](../sources/README.md#european-parliament),
+[triage #189](triage/2026-11-11-issue-189.md)): the consolidated adopted-opinion operative text is **not
+yet published on doceo**, so the per-provision IMCO cells above remain those of the **draft** opinion
+(PE789.877) pending transcription of the adopted compromise text (`pending_operative_text`).
 
 The **lead committees' joint draft report** — the **joint ITRE/LIBE draft report** (Rule 59,
 co-rapporteurs **Aura Salla**, ITRE/EPP, and **Marina Kaljurand**, LIBE/S&D, PE786.818v01-00, 22 Jun
@@ -81,8 +87,16 @@ PE786.818 — the single largest tabling on the file — consolidated across a m
 **Articles 6–10** of the proposal: the NIS2 **Art 23a single-entry point** (1741–1810, where 14
 amendments replace the ENISA point with **national** entry points), eIDAS (1811–1814), DORA Art 19
 (1815–1818), CER Art 15 (1819–1821), new AI-Act/CRA articles (1822–1823), and the **repeal article**
-(1824–1840, where 14 of 17 strike a repeal — 13 of them the **P2B** repeal). The **remaining PE parts
-are not yet enumerable** (the ITRE/LIBE listing feeds are AWS-WAF-gated), so the register entry keeps
+(1824–1840, where 14 of 17 strike a repeal — 13 of them the **P2B** repeal). A **second part has since
+been enumerated** — **PE790.968**, **amendments 401–526** (128 pp; broad cross-party tablers;
+[`CJ72-AM-790968`](../sources/README.md#european-parliament) · [triage #146](triage/2026-08-19-issue-146.md)) —
+but **only the German language version is published** (the English `CJ72-AM-790968_EN.pdf` 404s at doceo as
+of 19 Aug 2026), so it is registered **metadata-only**: the DE PDF is committed for the record, but no
+per-provision content is asserted (translating the German ourselves would not be a faithful transcription),
+and `pending_operative_text` stays set for the English transcription. OEIL now **enumerates the
+full batch** — nine parts, all 27/07/2026: PE786.820, PE790.967, PE790.968, PE791.071, PE791.072,
+PE791.073, PE791.873, PE791.874, PE791.883 ([triage #151](triage/2026-09-25-issue-151.md)) — but the
+**other eight parts' English operative text is still not in hand** (doceo AWS-WAF), so the register entry keeps
 `pending_operative_text` for the set as a whole. As competing MEP amendments and not an adopted
 committee line (the joint vote is expected ~Q4 2026), they are **not** folded into the cells below.
 

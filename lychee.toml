@@ -17,4 +17,5 @@ exclude = [
   "^https://zoek\\.officielebekendmakingen\\.nl",   # NL official-publications portal; bot-sensitive (Kamervragen RSS / ah-tk pages)
   "^https://bsky\\.app",                       # Bluesky posts are JS-rendered / bot-blocking (T3 social signals, cited by URL)
   "^https://www\\.eerstekamer\\.nl",           # NL Senate dossier/bronnen pages; slow, intermittently time out for automated clients
+  "^https://www\\.tweedekamer\\.nl/zoeken",   # TK search-result URL (watchlist T1-16); 504/503 flaps for automated clients — red lychee on main Dec 2026
 ]

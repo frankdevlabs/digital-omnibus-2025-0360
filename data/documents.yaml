@@ -430,6 +430,66 @@ documents:
       88a cookie-consent exemptions for security/continuity/preferences (Am 258-260). Surfaced via
       triage #102 (docs/triage/2026-07-07-issue-102.md).
 
+  - id: IMCO-AM-790905
+    title: "IMCO tabled amendments 125-328 to the Agius Saliba draft opinion on the Digital Omnibus (part 1 of 2)"
+    body: Parliament
+    date: 2026-07-16
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-AM-790905_EN.pdf
+    local: sources/parliament/IMCO-AM-790905_amendments_2026-07-16.pdf
+    lead_source: >-
+      Side-finding of the source-blackout completeness check behind tracker issue #138 / PR #139,
+      filed separately as issue #140 (one issue per triage). The EP committee-document listing feeds
+      (T1-05 ITRE, T1-21 LIBE, T1-22 IMCO) were AWS-WAF-blocked through the 14-day auto-pause window
+      (health issue #118), so the 16 Jul 2026 IMCO tablings were missed at detection time. Retrieved
+      via the doceo document endpoint, which works through the headless-browser tier even while the
+      listing feeds are blocked (confirmed earlier on CJ72-AM-791883).
+    notes: >-
+      Committee on the Internal Market and Consumer Protection (IMCO) tabled amendments PE790.905v01-00
+      (AM\1347737EN.docx), cover dated 16 Jul 2026 — 204 amendments (numbered 125-328), part 1 of 2 of
+      the MEP tablings to Alex Agius Saliba's IMCO draft opinion PE789.877 (IMCO-PA-789877) on file
+      2025/0360 (COD), the data/cyber Digital Omnibus COM(2025) 837, NOT the AI Act file 2025/0359
+      (whose IMCO opinion is Kokalari/McNamara). These are the amendment-deadline (8 Jul 2026) tablings,
+      NOT the rapporteur's own text (amendments 1-124) and NOT an adopted committee position — the IMCO
+      vote is expected ~Q4 2026. Part 1 covers the recitals and Article 1 (amendments to the Data Act,
+      Reg. (EU) 2023/2854). Tablers: Virginie Joron, David Cormand (on behalf of the Verts/ALE Group),
+      Sophia Kircher, Piotr Müller (some jointly with Diego Solier), Arba Kokalari, the Renew group of
+      Morten Løkkegaard / Svenja Hahn / Jeannette Baljeu / Sandro Gozi, Maria Grapini, Kateřina Konečná,
+      Sabine Verheyen and Christian Doleschal (143 amended, 30 deleted, 31 new). Operative text retrieved
+      2026-08-07 via the headless-browser AWS-WAF bypass (~/law-tracker/lib/fetch_blocked_doc.py; doceo
+      returns HTTP 202 to curl/WebFetch) and transcribed in full to
+      extracts/parliament/IMCO-AM-790905_amendments-125-328.md. Competing MEP amendments, not folded
+      into the per-provision comparison cells until the committee votes. Surfaced via triage #140
+      (docs/triage/2026-08-06-issue-140.md).
+
+  - id: IMCO-AM-791061
+    title: "IMCO tabled amendments 329-532 to the Agius Saliba draft opinion on the Digital Omnibus (part 2 of 2)"
+    body: Parliament
+    date: 2026-07-16
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-AM-791061_EN.pdf
+    local: sources/parliament/IMCO-AM-791061_amendments_2026-07-16.pdf
+    lead_source: >-
+      Same lead as IMCO-AM-790905 (its companion part): the source-blackout completeness check behind
+      tracker issue #138 / PR #139, filed as issue #140. Retrieved via the doceo document endpoint
+      through the headless-browser tier while the T1-05/T1-21/T1-22 listing feeds remained WAF-blocked.
+    notes: >-
+      IMCO tabled amendments PE791.061v01-00 (AM\1348368EN.docx), cover dated 16 Jul 2026 — 204
+      amendments (numbered 329-532), part 2 of 2 of the MEP tablings to Alex Agius Saliba's IMCO draft
+      opinion PE789.877 (IMCO-PA-789877) on file 2025/0360 (COD), the data/cyber Digital Omnibus
+      COM(2025) 837, NOT the AI Act file 2025/0359. Amendment-deadline (8 Jul 2026) tablings, NOT the
+      rapporteur's own text and NOT an adopted committee position — IMCO vote expected ~Q4 2026. Part 2
+      continues Article 1 (Data Act) and covers Article 2 (Single Digital Gateway, Reg. (EU) 2018/1724),
+      Article 3 (GDPR, Reg. (EU) 2016/679 — the largest block, incl. Art 22 automated decisions, breach
+      notification, the Art 88a-88c AI/cookie grounds), Article 4 (EUDPR), Article 5 (ePrivacy), Article
+      6 (NIS2), Article 7 (eIDAS), Article 8 (DORA) and Article 10 (final). Tablers: Virginie Joron,
+      David Cormand (Verts/ALE), Piotr Müller, Arba Kokalari, Sophia Kircher, the Renew four, Kateřina
+      Konečná, Sabine Verheyen, Christian Doleschal (136 amended, 53 deleted, 15 new). Operative text
+      retrieved 2026-08-07 via the headless-browser AWS-WAF bypass (~/law-tracker/lib/fetch_blocked_doc.py)
+      and transcribed in full to extracts/parliament/IMCO-AM-791061_amendments-329-532.md. Competing MEP
+      amendments, not folded into the per-provision comparison cells until the committee votes. Surfaced
+      via triage #140 (docs/triage/2026-08-06-issue-140.md).
+
   - id: CJ72-AM-791883
     title: "Tabled amendments to the joint ITRE/LIBE draft report (PE786.818) — >1,762 amendments (part PE791.883 = Am 1741-1840)"
     body: Parliament
@@ -456,14 +516,135 @@ documents:
       full as extracts/parliament/CJ72-AM-791883_amendments-1741-1840.md (100 amendments, 51 tablers;
       Arts 6-10 of the proposal = NIS2 Art 23a single-entry point, eIDAS, DORA, CER, and the P2B /
       Data Governance / free-flow / Open Data repeals). The REST of the multi-part set is not
-      transcribed and the individual PE numbers of the other parts are not yet enumerable (the
-      ITRE/LIBE documents listing feeds are AWS-WAF-gated — health issue #118), so
-      pending_operative_text stays true for the set as a whole. These are competing MEP amendments,
-      NOT the rapporteurs' text and NOT an adopted committee position — the joint committee vote is
-      expected ~Q4 2026, so they are not folded into the per-provision comparison cells. When the
-      listing feeds clear or a mirror appears, enumerate the remaining parts, run
+      transcribed. As of 2026-09-25 the OEIL documentation gateway (T1-01 HTML / T1-02 procedure-file
+      PDF) enumerates the full batch — NINE AM_Com_LegReport parts, all cover-dated 27/07/2026:
+      PE786.820, PE790.967, PE790.968, PE791.071, PE791.072, PE791.073, PE791.873, PE791.874 and
+      PE791.883 (this committed part). The other eight parts' operative text is still not in hand
+      (doceo returns HTTP 202 / AWS-WAF to non-browser clients; the ITRE/LIBE documents listing feeds
+      stay gated — health issue #118), so pending_operative_text stays true for the set as a whole.
+      These are competing MEP amendments, NOT the rapporteurs' text and NOT an adopted committee
+      position — the joint committee vote is expected ~Q4 2026, so they are not folded into the
+      per-provision comparison cells. The parts are now enumerated (via OEIL); the remaining step is
+      to fetch each past the doceo WAF (~/law-tracker/lib/fetch_blocked_doc.py), run
       transcribe-parliament-extract on each, fill the per-provision cells and clear the flag.
-      Surfaced via triage #133 (docs/triage/2026-07-29-issue-133.md).
+      A SECOND part of the set has since been enumerated — PE790.968 (Am 401-526), see CJ72-AM-790968.
+      Surfaced via triage #133 (docs/triage/2026-07-29-issue-133.md); enumeration confirmed via
+      triage #151 (docs/triage/2026-09-25-issue-151.md).
+
+  - id: CJ72-AM-790968
+    title: "Tabled amendments to the joint ITRE/LIBE draft report (PE786.818) — amendments 401-526 (part PE790.968; German version only)"
+    body: Parliament
+    date: 2026-07-27
+    limite: false
+    pending_operative_text: true
+    url: https://www.europarl.europa.eu/doceo/document/CJ72-AM-790968_EN.pdf
+    local: sources/parliament/CJ72-AM-790968_amendments-401-526_DE_2026-07-27.pdf
+    lead_source: >-
+      Bluesky @montezumachavez (watchlist T3-01), post 18 Aug 2026 relaying a LinkedIn note by Luis
+      Alberto Montezuma: "the amendments 401 - 526 to the draft report on the Digital Omnibus (Data
+      Act, GDPR and ePrivacy) ... Unfortunately, I don't speak German" — the post's image embed is the
+      document's own cover page, and only the DE language version had been circulated. Surfaced and
+      triaged via tracker issue #146.
+    notes: >-
+      A SECOND confirmed part of the >1,762-amendment set tabled to the joint ITRE/LIBE draft report
+      PE786.818 (CJ72-PR-786818, co-rapporteurs Salla & Kaljurand) on file 2025/0360 (COD), the
+      data/cyber Digital Omnibus COM(2025) 0837 — NOT the AI Act file 2025/0359 — after the 15 Jul 2026
+      amendment-tabling deadline; distinct from part PE791.883 (Am 1741-1840, CJ72-AM-791883). Cover
+      verified from the amendment PDF: PE790.968v01-00 (AM\1347987DE.docx), "ÄNDERUNGSANTRÄGE 401 - 526",
+      cover dated 27 Jul 2026, 128 pages, joint ITRE/LIBE (Ausschuss für Industrie, Forschung und Energie
+      / Ausschuss für bürgerliche Freiheiten, Justiz und Inneres), 2025/0360(COD) / COM(2025)0837, draft
+      report PE786.818v01-00. Tablers are a broad cross-party set of MEPs (EPP, S&D, Renew, ECR, PfE,
+      Verts/ALE, Left) — Salla and Kaljurand appear among many, so the Bluesky "tabled by Salla and
+      Kaljurand" is loose phrasing for "to the Salla/Kaljurand draft report". Competing MEP amendments,
+      NOT the rapporteurs' text and NOT an adopted committee position (the joint committee vote is
+      expected ~Q4 2026), so not folded into the per-provision comparison cells. ONLY THE GERMAN (DE)
+      language version is published at doceo (CJ72-AM-790968_DE.pdf, retrieved via
+      ~/law-tracker/lib/fetch_blocked_doc.py past the AWS-WAF — doceo returns HTTP 202 to curl/WebFetch —
+      and committed under sources/parliament/); the ENGLISH version (CJ72-AM-790968_EN.pdf) returns HTTP
+      404 at doceo as of 19 Aug 2026, i.e. not yet published. Registered metadata-only with NO
+      per-provision claims: transcribing/translating the German operative text ourselves would not be a
+      faithful transcription, so pending_operative_text stays true until the EN version publishes, at
+      which point run transcribe-parliament-extract to build the extract and fill the cells. Surfaced via
+      triage #146 (docs/triage/2026-08-19-issue-146.md).
+
+  - id: IMCO-AD-2025-0360
+    title: "IMCO adopted opinion on the Digital Omnibus (rapporteur Agius Saliba) — final compromise amendments, adopted 10 Nov 2026 (operative text pending)"
+    body: Parliament
+    date: 2026-11-10
+    limite: false
+    pending_operative_text: true
+    access: screenshot-only
+    url: https://www.europarl.europa.eu/committees/en/imco/documents/latest-documents
+    lead_source: >-
+      Luis Alberto Montezuma (@montezumachavez.bsky.social, watchlist T3-01) — Bluesky post
+      2026-11-10, https://bsky.app/profile/montezumachavez.bsky.social/post/3mzxgkni55c2q
+      ("IMCO ... adopted its opinion on the Digital Omnibus (Data Act, GDPR and ePrivacy
+      Directive)"), carrying a single image = a screenshot of the cover page of the document voted.
+    notes: >-
+      The Committee on the Internal Market and Consumer Protection (IMCO), committee-for-opinion on
+      file 2025/0360 (COD) — the data/cyber Digital Omnibus COM(2025) 837, NOT the AI Act file
+      2025/0359 — ADOPTED its opinion on 10 Nov 2026 (rapporteur Alex Agius Saliba, S&D). CONFIRMED
+      from the cover-page screenshot: "Committee on the Internal Market and Consumer Protection —
+      Final Compromise amendments / On the draft Opinion", interinstitutional reference 2025/0360(COD),
+      rapporteur AGIUS SALIBA, cover dated 05/11/2026 (reference PS/DS/cg). Vote date corroborated by
+      I-Com's Brussels weekly agenda (IMCO scheduled to vote its Digital Omnibus draft opinions on
+      Tuesday 10 Nov 2026). This adopts/consolidates the draft opinion PE789.877 (IMCO-PA-789877) and
+      the MEP amendments tabled to it (PE790.905 + PE791.061, issue #140).
+      OPERATIVE TEXT NOT YET RETRIEVABLE at triage: the europarl IMCO documents listing still shows
+      only the draft opinion (IMCO_PA(2026)789877 PE789.877v01-00); no consolidated adopted opinion
+      (AD) / "Final Compromise amendments" PE document is published on doceo yet, and OEIL is still
+      behind (latest IMCO event 20/10/2026, status "Awaiting committee decision", no adoption Key
+      event). Only the cover page is seen — NO per-provision claim is made from the screenshot; the
+      per-provision IMCO cells elsewhere in the repo remain those of the DRAFT opinion (IMCO-PA-789877)
+      until the adopted text is transcribed. When the consolidated AD / compromise document reaches
+      doceo or a mirror, retrieve via ~/law-tracker/lib/fetch_blocked_doc.py, hand to
+      transcribe-parliament-extract, fill the adopted IMCO cells and clear pending_operative_text.
+      Surfaced via triage #189 (docs/triage/2026-11-11-issue-189.md).
+
+  - id: JURI-AD-789142
+    title: "JURI committee OPINION (adopted) on the Digital Omnibus (rapporteur Benifei) — for ITRE/LIBE — 69 amendments"
+    body: Parliament
+    date: 2026-11-11
+    limite: false
+    pending_operative_text: true
+    access: public-released
+    url: https://www.europarl.europa.eu/doceo/document/JURI-AD-789142_EN.pdf
+    local: sources/parliament/JURI-AD-789142_committee-opinion_2026-11-11.pdf
+    lead_source: >-
+      OEIL procedure-file documentation gateway (watchlist T1-02), detected 2026-11-20: the EP
+      documentation references grew from 10 to 11 — a new "Committee opinion" entry from JURI,
+      PE789.142, dated 11/11/2026, replacing the earlier "Committee draft opinion" classification and
+      linking doceo document JURI-AD-789142 (the adopted-opinion "AD" code, v02-00). Surfaced and
+      triaged via tracker issue #201.
+    notes: >-
+      The ADOPTED JURI committee opinion on file 2025/0360 (COD), the data/cyber Digital Omnibus
+      COM(2025) 0837 — NOT the AI Act file 2025/0359 — superseding the Benifei DRAFT opinion
+      (JURI-PA-789142, 5 Jun 2026). Cover: "OPINION of the Committee on Legal Affairs for the
+      Committee on Industry, Research and Energy and the Committee on Civil Liberties, Justice and
+      Home Affairs", COM(2025)0837 – C10-0303/2025 – 2025/0360(COD), rapporteur for opinion Brando
+      Benifei (S&D), PE789.142v02-00 (AD\1354165EN.docx), dated 11.11.2026, 46 pages, 69 amendments
+      (numbered 1-69). Scope confirmed on the cover (interinstitutional ref 2025/0360(COD), Data Act
+      strand of COM(2025) 837), not the AI file 0359. Retrieved via the headless-browser AWS-WAF
+      bypass (~/law-tracker/lib/fetch_blocked_doc.py; doceo returns HTTP 202 to curl/WebFetch) and
+      committed under sources/parliament/. Per the committee's own SHORT JUSTIFICATION the adopted
+      opinion keeps JURI's data-acquis thrust from the draft: preserve neutrality/trustworthiness of
+      data-intermediation services (registration/supervision), preserve the Union's open-data
+      principles (no new disclosure obligations on public bodies; non-discriminatory re-use;
+      interoperability; open licences), maintain balanced B2G public-interest access (preserve a
+      non-emergency access framework; narrow emergency mechanisms; remove the broad "mitigation"
+      concept), add trade-secret safeguards (refusal of access as a measure of last resort), preserve
+      the P2B Regulation (concerns on the repeal; ranking transparency, complaint-handling,
+      anti-unfair-suspension), preserve cloud-switching/interoperability (anti-lock-in; caution on
+      broad SME exemptions), keep smart contracts (minimum security/interoperability/controllability/
+      auditability safeguards), and strengthen legal certainty and the coordinating role of the
+      European Data Innovation Board (EDIB). OEIL still shows the procedure status as "Awaiting
+      committee decision" with no new Key event (the lead joint ITRE/LIBE committee vote is still
+      pending ~Q4 2026). pending_operative_text is kept true because the source is in hand but the
+      per-amendment EXTRACT is not yet built: the 69 adopted amendments have NOT been transcribed —
+      hand off to the transcribe-parliament-extract skill to produce
+      extracts/parliament/JURI-AD-789142_committee-opinion.md, then fill the per-provision cells
+      (Data Act / P2B pages) and clear the flag. No per-amendment claims are asserted from the
+      cover/justification alone. Surfaced via triage #201 (docs/triage/2026-11-20-issue-201.md).
 
   - id: EP-LEGTRAIN
     title: "Legislative Train — Digital Omnibus Regulation Proposal"
@@ -602,3 +783,57 @@ documents:
       proposals had an IA) and the Commission's COM(2026) 380 Better-Regulation communication. Cite-by-URL
       (no committed PDF), mirroring ah-tk-20252026-792. Summary in docs/member-state-positions.md
       (Netherlands section).
+
+  - id: BfDI-DATENBAROMETER-2026
+    title: "BfDI-Datenbarometer: Befragungsergebnisse und Empfehlungen — Cookie-Manager (\"Weg mit den Cookie-Bannern! Cookie-Manager … im EU Digital Omnibus verankern\")"
+    body: BfDI
+    date: 2026-08-12
+    limite: false
+    access: public
+    url: https://www.bfdi.bund.de/SharedDocs/Pressemitteilungen/DE/2026/12_Cookie-Banner.html
+    mirror: https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Themen/Datenbarometer/Cookies-Befragungsergebnisse-Empfehlungen.pdf?__blob=publicationFile&v=5
+    local: sources/advisory/BfDI-DATENBAROMETER-2026_cookie-manager-empfehlungen_2026-08-12.pdf
+    lead_source: >-
+      Bluesky @montezumachavez (T3-01), post 3msxtc7jfg22n, indexed 2026-08-13; triage #144.
+    notes: >-
+      German Federal Data Protection Commissioner (BfDI) Datenbarometer report + press release
+      PM 12/2026. Official national supervisory-authority positioning on the ePrivacy/cookie strand
+      of 2025/0360: urges using the EU Digital Omnibus to anchor legally binding, once-set,
+      cross-site consent signals and recognised consent-management services ("Cookie-Manager"), with
+      Germany's Einwilligungsverwaltungsverordnung (EinwV, in force 1 Apr 2025) as the pilot model,
+      and to strengthen independent authorities' recognition role EU-wide. Survey: ~2/3 would use a
+      central consent-management service; ~8/10 want settings to apply across all websites. This is
+      the *substance* of the Commission's Art 88b machine-readable-consent element (deleted by the
+      Council in ST 10729/26) — the report does NOT cite "Art 88b" or "maschinenlesbar" by
+      number/term; the Art 88b mapping is this repo's analysis. Places the German DPA opposite the
+      German government's Council line (DE pressed to delete Art 88b, WK 3736/26). Fetchable (no WAF);
+      PDF committed. Substance routed to docs/stakeholders.md (Regulators), docs/fault-lines.md (#3),
+      docs/provisions/gdpr-art88a-88b-cookies.md.
+
+  - id: TK-22112-4433
+    title: "Verslag van de Rapporteurs over de Omnibus Digitaal (Tweede Kamer DiZa EU-rapporteurs El Boujdaini/Van den Berg)"
+    body: Tweede Kamer
+    date: 2026-09-25
+    limite: false
+    access: public-via-national-parliament
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D46227
+    local: sources/member-states/TK-22112-4433_rapporteurs-verslag-omnibus-digitaal_2026-09-25.docx
+    notes: >-
+      Kamerstuk 22 112, Nr. 4433 ("Nieuwe Commissievoorstellen en initiatieven van de lidstaten van de EU"),
+      document id 2026D46227, vastgesteld 25 Sep 2026. EU-rapporteurs of the DiZa committee for both omnibus
+      files; the Omnibus AI rapporteurship is declared finished (Omnibus AI adopted as Reg (EU) 2026/1744),
+      so this report is on the Omnibus Digitaal (2025/0360) only. In-scope: it scopes itself to COM(2025) 837
+      (Dataverordening, AVG, ePrivacy, cybersecuritymeldingen, P2B). Substance (all as REPORTED by the
+      rapporteurs, not independently confirmed): (1) a new Irish Presidency compromise ST 12535/26 (3 Sep
+      2026), building on the last Cypriot compromise ST 10677/26, discussed at the Antici Group
+      (Simplification) on 11 Sep 2026, leaked via Agence Europe — bulk of the Cypriot compromise survives;
+      new changes on pseudonymisation/personal-data qualification, AI data processing, and broadened
+      cookie-consent exceptions (now incl. contextual advertising under safeguards); automated consent
+      signals stay dropped. Operative text NOT in hand (LIMITE/register-gated) — no per-provision repo claim;
+      pending council-text retrieval; ST-number reconciliation to verify (repo's latest is ST 10729/26, the
+      22 Jun mandate never put to Coreper, with ST 10677/26 the 18 Jun interim). (2) EP: Digital Omnibus
+      handled jointly by LIBE + ITRE, which commissioned an EPRS impact assessment (expected Nov/Dec 2026);
+      final committee vote now scheduled Feb 2027 (later than the repo's ~Q4 2026 estimate) — await OEIL/EP
+      corroboration. (3) Recommendations to the DiZa committee for the 29 Sep schriftelijk overleg ahead of
+      the 12-13 Oct informal Telecom Council. Fetchable (no WAF) via the tweedekamer downloads endpoint;
+      committed DOCX. Summary in docs/member-state-positions.md (Netherlands section).

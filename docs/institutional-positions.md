@@ -87,8 +87,10 @@ been enumerated** — **PE790.968**, **amendments 401–526** (128 pp; broad cro
 but **only the German language version is published** (the English `CJ72-AM-790968_EN.pdf` 404s at doceo as
 of 19 Aug 2026), so it is registered **metadata-only**: the DE PDF is committed for the record, but no
 per-provision content is asserted (translating the German ourselves would not be a faithful transcription),
-and `pending_operative_text` stays set for the English transcription. The **further PE parts
-are not yet enumerable** (the ITRE/LIBE listing feeds are AWS-WAF-gated), so the register keeps
+and `pending_operative_text` stays set for the English transcription. OEIL now **enumerates the
+full batch** — nine parts, all 27/07/2026: PE786.820, PE790.967, PE790.968, PE791.071, PE791.072,
+PE791.073, PE791.873, PE791.874, PE791.883 ([triage #151](triage/2026-09-25-issue-151.md)) — but the
+**other eight parts' English operative text is still not in hand** (doceo AWS-WAF), so the register entry keeps
 `pending_operative_text` for the set as a whole. As competing MEP amendments and not an adopted
 committee line (the joint vote is expected ~Q4 2026), they are **not** folded into the cells below.
 

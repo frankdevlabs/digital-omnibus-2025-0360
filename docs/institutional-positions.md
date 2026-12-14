@@ -99,27 +99,36 @@ channels across NIS2/DORA/CER/eIDAS (Am 269–292, 296) while keeping the **96h*
 narrowing personal-data scope, adding an SME ground to refuse subject requests (Am 245), and adding
 **Art 88a** cookie-consent exemptions for security/continuity/preferences (Am 258–260).
 
-**Tabled amendments to the joint ITRE/LIBE draft report (PE791.883 et seq., 27 Jul 2026).** After the
-**15 Jul 2026** deadline, **more than 1,762 MEP amendments** were tabled to the joint draft report
-PE786.818 — the single largest tabling on the file — consolidated across a multi-part doceo set
-([`CJ72-AM-791883`](../sources/README.md#european-parliament) · [triage #133](triage/2026-07-29-issue-133.md)).
-**One part is in hand and transcribed in full**: PE791.883, **amendments 1741–1840** (100 amendments,
-51 tablers) — [extract](../extracts/parliament/CJ72-AM-791883_amendments-1741-1840.md). It covers
-**Articles 6–10** of the proposal: the NIS2 **Art 23a single-entry point** (1741–1810, where 14
-amendments replace the ENISA point with **national** entry points), eIDAS (1811–1814), DORA Art 19
-(1815–1818), CER Art 15 (1819–1821), new AI-Act/CRA articles (1822–1823), and the **repeal article**
-(1824–1840, where 14 of 17 strike a repeal — 13 of them the **P2B** repeal). A **second part has since
-been enumerated** — **PE790.968**, **amendments 401–526** (128 pp; broad cross-party tablers;
-[`CJ72-AM-790968`](../sources/README.md#european-parliament) · [triage #146](triage/2026-08-19-issue-146.md)) —
-but **only the German language version is published** (the English `CJ72-AM-790968_EN.pdf` 404s at doceo as
-of 19 Aug 2026), so it is registered **metadata-only**: the DE PDF is committed for the record, but no
-per-provision content is asserted (translating the German ourselves would not be a faithful transcription),
-and `pending_operative_text` stays set for the English transcription. OEIL now **enumerates the
-full batch** — nine parts, all 27/07/2026: PE786.820, PE790.967, PE790.968, PE791.071, PE791.072,
-PE791.073, PE791.873, PE791.874, PE791.883 ([triage #151](triage/2026-09-25-issue-151.md)) — but the
-**other eight parts' English operative text is still not in hand** (doceo AWS-WAF), so the register entry keeps
-`pending_operative_text` for the set as a whole. As competing MEP amendments and not an adopted
-committee line (the joint vote is expected ~Q4 2026), they are **not** folded into the cells below.
+**Tabled amendments to the joint ITRE/LIBE draft report (nine parts, 27 Jul 2026).** After the
+**15 Jul 2026** deadline MEPs tabled **1,762 amendments** (numbered **79–1840**; the draft report's own
+amendments are 1–78) to the joint draft report PE786.818 — the single largest tabling on the file. All nine
+parts are now in hand and **transcribed in full** (English versions; [triage #133](triage/2026-07-29-issue-133.md),
+[#146](triage/2026-08-19-issue-146.md), [#151](triage/2026-09-25-issue-151.md)):
+
+| Part | Document | Amendments | Count | Covers |
+|---|---|---|---|---|
+| 1 | PE786.820 | [79–250](../extracts/parliament/CJ72-AM-786820_amendments-79-250.md) | 172 | rejection of the proposal as a whole (79), citations (80) and recitals (81–250) |
+| 2 | PE790.967 | [251–400](../extracts/parliament/CJ72-AM-790967_amendments-251-400.md) | 150 | recitals (251–400) |
+| 3 | PE790.968 | [401–526](../extracts/parliament/CJ72-AM-790968_amendments-401-526.md) | 126 | recitals (401–526) |
+| 4 | PE791.071 | [527–776](../extracts/parliament/CJ72-AM-791071_amendments-527-776.md) | 250 | Article 1 — Data Act (527–776) |
+| 5 | PE791.072 | [777–1052](../extracts/parliament/CJ72-AM-791072_amendments-777-1052.md) | 276 | Article 1 — Data Act (777–921) and Article 3 — GDPR (922–1052) |
+| 6 | PE791.073 | [1053–1260](../extracts/parliament/CJ72-AM-791073_amendments-1053-1260.md) | 208 | Article 3 — GDPR (1053–1260) |
+| 7 | PE791.873 | [1261–1564](../extracts/parliament/CJ72-AM-791873_amendments-1261-1564.md) | 304 | Article 3 — GDPR (1261–1564) |
+| 8 | PE791.874 | [1565–1740](../extracts/parliament/CJ72-AM-791874_amendments-1565-1740.md) | 176 | Article 3 — GDPR (1565–1602), new Articles 3a–3c (1603–1605), Article 4 — EUDPR (1606–1710), Article 5 — ePrivacy (1711–1735), Article 6 — NIS2 (1736–1740) |
+| 9 | PE791.883 | [1741–1840](../extracts/parliament/CJ72-AM-791883_amendments-1741-1840.md) | 100 | Article 6 — NIS2 (1741–1810), Article 7 — eIDAS (1811–1814), Article 8 — DORA (1815–1818), Article 9 — CER (1819–1821), new Article 9a (1822–1823), Article 10 — repeals (1824–1840) |
+
+Where the tabling concentrates (mechanical counts from the transcribed *Target* lines; a few targets are
+worded irregularly in the source, so read these as approximate): within the GDPR article, **Art 88b**
+(automated consent signals) draws about **108** amendments, 57 of them deletions; **Art 88a**
+(terminal-equipment consent) about **81** (19 deletions); **Art 4** (definitions, incl. the personal-data
+definition) **62** (17); **Art 41a** (pseudonymisation implementing acts) **53** (14); **Art 9** **52** (12);
+**Art 88c** (AI legitimate interest) **41** (8) — and two further amendments (1358–1359) delete Arts 88a–88c
+en bloc. Next come Art 35 (34), Art 13 (29), Art 12 (28), Art 22 (26), Art 33 (25) and Art 70 (24). On the
+repeal article (1824–1840), 14 of 17 amendments are deletions, 13 of them aimed at keeping the **P2B
+Regulation**. Counts say where MEPs tabled, not which amendments will carry.
+
+As competing MEP amendments and not an adopted committee line (the joint ITRE/LIBE vote is still ahead),
+they are **not** folded into the cells below or into `data/positions.csv`.
 
 Per-provision detail lives in [`provisions/`](provisions/). Machine-readable version:
 [`../data/positions.csv`](../data/positions.csv) — which additionally carries **ECB**, **EESC** and

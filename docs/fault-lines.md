@@ -5,7 +5,11 @@ negotiating mandate) has already moved away from the Commission; the Parliament 
 and the first **committee-for-opinion texts now bear this out** (the **IMCO draft opinion**, PE789.877, opines
 across the GDPR strand; **JURI**, PE789.142, is data-acquis-only). The **fifth** is new: a late, untested
 **third-country tax-data-transfer (FATCA) derogation** the Council mandate itself adds. These positions are
-**provisional**: the lead **joint ITRE/LIBE draft report is still pending**. Detailed per-provision pages are
+**provisional**: the lead **joint ITRE/LIBE draft report is still pending**. Civil-society tracking
+corroborates the direction of travel: noyb's **[gdpr-omnibus.eu](https://gdpr-omnibus.eu/)** ranking
+(12 Oct 2026) of the 1,000+ tabled EP amendments scores **S&D / Greens / The Left / Renew** net-positive on
+privacy and the **EPP** (esp. Axel Voss) by far the most negative — an advocacy scoring, not primary text
+(see [`stakeholders.md`](stakeholders.md)). Detailed per-provision pages are
 in [`provisions/`](provisions/).
 
 ## 1. The concept of personal data and pseudonymisation
@@ -13,6 +17,12 @@ in [`provisions/`](provisions/).
   pseudonymisation (proposed Art 41a).
 - **Council:** **both deleted.** Art 4(1) untouched; pseudonymisation handled by an **EDPB opinion**
   mandate (new Art 29a) and EDPB guidelines under Art 70.
+  - ▸ **Reported new angle — leaked ST 12535/26 (3 Sep 2026, Irish Presidency; not on the public register).**
+    Per the leak (noyb, 21 Sep; EDRi open letter, 24 Sep), the Irish Presidency adds a **new Article 25a** on
+    pseudonymisation reportedly shifting to an **"insignificant likelihood" of identification** standard tracking a
+    2025 CJEU ruling. EDRi warns it **blurs the anonymous/pseudonymised line** — the same dataset could have a
+    variable legal status depending on who holds it (see [`stakeholders.md`](stakeholders.md)). *Hedged:
+    leaked/off-register text, pending transcription.*
 - **EDPB–EDPS:** strongly oppose any redefinition as inconsistent with CJEU case law, and would delete
   the Art 41a implementing-act power
   ([digest](advisory/edpb-edps-jo-2-2026.md#personal-data)).
@@ -36,6 +46,14 @@ in [`provisions/`](provisions/).
 - **Council:** **Art 88c deleted; recitals 30 & 31 deleted.** The AI Art 6(1)(f) reading survives
   only in **recital 33a**. Art 9(2)(k)/9(5) **retained but tightened** (avoid → erase → safeguard,
   with documentation across the AI life cycle).
+  - ▸ **Reported reversal — leaked ST 12535/26 (3 Sep 2026, Irish Presidency; not on the public register).**
+    Per the text noyb published on 21 Sep 2026, the Irish Presidency **re-adds a standalone AI legitimate-interest
+    ground, renumbered Article 88 bis**, backed by a recital ("processing … for the development and operation of
+    AI *may be regarded as* … a legitimate interest") — reportedly **stripped** of the Commission's unconditional
+    objection/opt-out right, data-minimisation safeguards, enhanced transparency and child-specific protections.
+    That would **reverse the June deletion** and is what noyb calls *"digital expropriation"* (see
+    [`stakeholders.md`](stakeholders.md)). *Hedged: leaked/off-register text, operative content pending
+    transcription — no per-provision claim asserted here.*
 - **EDPB–EDPS:** the standalone article is unnecessary (Opinion 28/2024 already covers AI LI); they would
   bound the Art 9(2)(k) carve-out to *incidental and residual* processing
   ([digest](advisory/edpb-edps-jo-2-2026.md#ai-legitimate-interest)).
@@ -62,6 +80,13 @@ in [`provisions/`](provisions/).
     *against* IMCO and EDRi — after Coreper (8 Jun) flagged the centralised consent signal and its **absence of
     impact assessment** (NOTE ¶8). The cookie regime now lives entirely in the amended ePrivacy Art 5(3).
     See [GDPR extract, point 15](../extracts/council/ST-10729-2026_gdpr-art3-amendments.md#point-15--articles-88-cookies-ai-li).
+  - ▸ **Reported continuation + new exemption — leaked ST 12535/26 (3 Sep 2026, Irish Presidency; not on the
+    public register).** Per the leak (noyb, 21 Sep; EDRi, 24 Sep), the Irish text **deletes both Art 88a and
+    Art 88b** (device-access consent stays in ePrivacy; the browser/OS machine-readable-signal recital is deleted)
+    and **adds a new contextual-advertising consent exemption** — ad *measurement* "based solely on the immediate
+    content displayed during an individual visit to a single web page", without profiling or retention. The Art 88b
+    deletion continues the ST 10729/26 line **against** IMCO/EDRi/noyb; the ad-measurement carve-out is new.
+    *Hedged: leaked/off-register text, pending transcription.*
 - **Parliament (committee opinions, provisional):** **IMCO sits opposite France/industry on Art 88b** — it
   **strengthens and broadens** the machine-readable-signal duty (tech-neutral "software to access online
   interfaces", drops the SME carve-out, accelerates the browser/OS duty 48 → 18 months, adds anti-dark-
@@ -88,6 +113,13 @@ in [`provisions/`](provisions/).
   in a **newer 18-June Council paper** — wider than the WK 3736/26 record below — but the underlying
   ST compromise text is **not yet on the public register**, so this stays a hedged stakeholder report
   pending the text (Council position tracked via the imminent Coreper II step).
+- **Supervisory authority (Germany):** the **BfDI** (German Federal Data Protection Commissioner)
+  published a **Datenbarometer cookie report (12 Aug 2026)** urging co-legislators to **use the Digital
+  Omnibus to anchor legally binding, once-set consent signals and recognised consent-managers** — the
+  **substance of Art 88b** — citing Germany's Einwilligungsverwaltungsverordnung as a model. This puts
+  the German **DPA opposite the German _government_**, on the pro-signal side with IMCO, EDRi/noyb and
+  German civil society (see [`stakeholders.md`](stakeholders.md#regulators)). *(The report does not cite
+  "Art 88b" by number; the mapping is this repo's.)*
 - **Why it matters:** conceptually decisive for where the cookie regime lives and which authority
   enforces it; industry wants the machine-readable signal article deleted as "consent chaos".
 - → [`provisions/gdpr-art88a-88b-cookies.md`](provisions/gdpr-art88a-88b-cookies.md),

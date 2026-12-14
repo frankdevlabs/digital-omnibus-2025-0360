@@ -74,6 +74,12 @@ in [`provisions/`](provisions/).
   would differ from the repo's primary-text record — the 22 Jun **ST 10729/26** deleted standalone Art 88c,
   leaving the AI-LI reading only in recital 33a. The 21 Oct text is **not yet transcribed here**; flagged for
   confirmation against the operative extract once obtained, not asserted* (see [`stakeholders.md`](stakeholders.md)).
+- **Civil society:** a joint **People vs Big Tech / noyb / EDRi / ekō** campaign (petition + 6-country
+  YouGov poll, **2 Dec 2026**) urges MEPs to **reject Art 88c** outright — polling **73–87%** of Europeans
+  opposed to AI training on their personal data without prior consent (even with a later opt-out), and
+  **52–72%** distrustful of Big Tech to protect that data. This aligns civil society with the IMCO/JURI
+  deletions and sits **against** the industry lobby push to keep the AI legitimate-interest ground
+  (see [`stakeholders.md`](stakeholders.md)).
 - → [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md),
   [`provisions/gdpr-art9-special-categories-ai.md`](provisions/gdpr-art9-special-categories-ai.md)
 

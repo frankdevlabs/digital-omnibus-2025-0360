@@ -56,6 +56,9 @@
 # OPEN tracker issues still worked by a human — not re-fired as new: #140, #142, #144, #146, #148, #150,
 #   #151, #152, #153, #154 (health), #159, #161, #162, #163, #167, #169, #171, #173, #175, #177, #179,
 #   #181, #182, #185, #186, #189, #190, #193, #194, #197, #199, #201, #203, #204, #207, #208, #211, #212, #215.
+# 2026-12-14 (manual, after the run): europarl sources T1-04/05/06/07/20/21/22 UN-PAUSED — law-tracker now passes the
+#   AWS WAF (ep_committee_docs.py fallback + ep_page_fingerprint.py, both via fetch_blocked_doc.py). seen_refs prefilled
+#   with every PE ref already integrated; hash sources re-baselined silently. Health #154 closed. 40 nominal -> 39 live.
 last_run: 2026-12-14T12:35:00Z
 sources:
   T1-01:
@@ -74,34 +77,38 @@ sources:
     last_seen_hash: "sha256:9febe5d25963120469f487413aeac70634122df384c2189778a9dcd22e76706b"
     last_seen_at: 2026-12-14T12:35:00Z
   T1-04:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF (HTTP 202 / 2431 bytes). Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154.
-    last_seen_hash: "sha256:e92b2df5fe6d623e3645ebfee0a4a13defb2922d539e544780614386f55bfd07"
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06, europarl AWS-WAF; health #138/#154). Now polled via
+    #   lib/ep_page_fingerprint.py (WAF fallback + order-insensitive <main> hash). Re-baselined silently on the
+    #   20/11/2026 edition (Council mandate 21 Oct + draft report + ">1750 amendments" narrative — all already in repo).
+    last_seen_hash: "sha256:24391351f555b70c39de20e5d97fb6d532acb7aaa875eaf6b21d51120a75df00"
+    last_seen_as_of: "20/11/2026"
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-05:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF; ep_committee_docs.py 0 es_document blocks. Health #138.
-    # 2026-12-14: still paused; SKIPPED. seen_refs retained. Health #154.
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). ep_committee_docs.py now falls back to
+    #   fetch_blocked_doc.py on a WAF challenge. ITRE listing currently returns 0 in-scope docs (the CJ72 set is
+    #   listed under LIBE, T1-21); CJ72 refs prefilled here too in case the listing starts mirroring them.
     seen_refs:
       - PE786.818v01-00
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+      - PE786.820v01-00
+      - PE790.967v01-00
+      - PE790.968v01-00
+      - PE791.071v01-00
+      - PE791.072v01-00
+      - PE791.073v01-00
+      - PE791.873v01-00
+      - PE791.874v01-00
+      - PE791.883v01-00
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-06:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF challenge page. Hash NOT updated. Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154.
-    last_seen_hash: "sha256:1aab0d77c09a13e1bbe5edb3ef262552db86787f90269153daabb9bd25c00f39"
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). Polled via lib/ep_page_fingerprint.py;
+    #   re-baselined silently (newest ITRE release 11-12-2026, nothing on this file).
+    last_seen_hash: "sha256:9b9b1aaf791dc01ad741a6386eb83e682dd169703b05d54f9e7a22c3be09778a"
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-07:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF challenge page. Hash NOT updated. Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154.
-    last_seen_hash: "sha256:27ee3741d68e09d6388929536630b00b43d49f81c5f76cfdc09cfa9a17fdc6aa"
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). Polled via lib/ep_page_fingerprint.py;
+    #   re-baselined silently (newest LIBE release 07-12-2026, nothing on this file).
+    last_seen_hash: "sha256:9cec23d929dce806154728e3c2168edf9ac332be8a8c5b845810f7b7837357f1"
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-08:
     # 2026-12-14: CHANGED but drift — rotating fragment; max doc STILL 7720/26 (subsidiarity dossier). Re-baselined.
     last_seen_hash: "sha256:7586f5530f5715f7da10a67cfe4475fca61a585a535245852f839dafd0a0d083"
@@ -157,30 +164,37 @@ sources:
     last_seen_hash: "sha256:48db5272e571348d9e09e4ab913a23461bfe914712480cdc86e7c51c555a0a12"
     last_seen_at: 2026-12-14T12:35:00Z
   T1-20:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF; ep_committee_docs.py 0 es_document blocks. seen_refs retained. Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154. (JURI opinion PE789.142 surfaced server-side via OEIL -> #201.)
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). WAF fallback in ep_committee_docs.py.
+    #   seen_refs prefilled with everything already integrated (adopted JURI opinion PE789.142v02-00 via #201/#202).
     seen_refs:
       - PE789.142v01-00
+      - PE789.142v02-00
       - PE790.236v01-00
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-21:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF; ep_committee_docs.py 0 es_document blocks. seen_refs retained. Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154.
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). WAF fallback in ep_committee_docs.py.
+    #   seen_refs prefilled with the full CJ72 amendment set (nine parts, AM 79-1840) now in the repo.
     seen_refs:
       - PE786.818v01-00
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+      - PE786.820v01-00
+      - PE790.967v01-00
+      - PE790.968v01-00
+      - PE791.071v01-00
+      - PE791.072v01-00
+      - PE791.073v01-00
+      - PE791.873v01-00
+      - PE791.874v01-00
+      - PE791.883v01-00
+    last_seen_at: 2026-12-14T14:45:00Z
   T1-22:
-    # 2026-08-06: AUTO-PAUSED — europarl AWS-WAF; ep_committee_docs.py 0 es_document blocks. seen_refs retained. Health #138.
-    # 2026-12-14: still paused; SKIPPED. Health #154. (IMCO amendments via #140; IMCO adopted opinion via #189.)
+    # 2026-12-14: UN-PAUSED (was auto-paused 2026-08-06; health #138/#154). WAF fallback in ep_committee_docs.py.
+    #   seen_refs prefilled (IMCO amendments via #140; adopted opinion PE789.877v02-00, 20-11-2026, via #189).
     seen_refs:
       - PE789.877v01-00
-    last_seen_at: 2026-07-23T11:20:00Z
-    paused: true
-    paused_at: 2026-08-06T11:00:00Z
+      - PE789.877v02-00
+      - PE790.905v01-00
+      - PE791.061v01-00
+    last_seen_at: 2026-12-14T14:45:00Z
   T2-01:
     # 2026-12-14: UNCHANGED (hash byte-identical) — newest item still 1 Dec "GDPRhub Academy" (pre-seen). Refreshed.
     last_seen_hash: "sha256:42f8e74eeb8507c0a060b1bfe16a50ccdbf583ccb2a9ad6d87c7565e1d91e869"

@@ -211,7 +211,23 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   (2025/0360)** — the page discusses GDPR/ePrivacy changes and the "Digital Omnibus on Data", **not** the
   AI-Act file 2025/0359 (the 2025/0360 procedure number is not cited on the page; scope inferred from
   content). Widens and reinforces the existing EDRi/noyb opposition line as the file moves through Council
-  and Parliament.
+  and Parliament. **Signatories and asks** (letter text; re-flagged via *heise online*, Marie-Claire Koch,
+  30 Nov 2026, [*"Bündnis warnt vor massiven Einschnitten in Privatsphäre"*](https://www.heise.de/news/Digitaler-Omnibus-Buendnis-warnt-vor-massiven-Einschnitten-in-Privatsphaere-11541286.html)
+  — [triage #204](triage/2026-12-01-issue-204.md)): the named signatories include **Access Now,
+  AlgorithmWatch, BEUC, Bits of Freedom, CDT Europe, Check My Ads, Corporate Europe Observatory,
+  Digitalcourage, EDRi, La Quadrature du Net, LDH, Liberties, LobbyControl, noyb, Panoptykon, Privacy
+  International, Statewatch, vzbv**, alongside trade unions (Eurocadres, EPSU), academics and privacy-first
+  businesses (Cryptee, Element, Freedom Internet, Tuta). Its **six asks** track the trilogue fault lines:
+  **(i)** no redefinition of personal data via Art 4 *or indirectly by blurring pseudonymised vs anonymised
+  data* ([fault-line #1](fault-lines.md); [provision](provisions/gdpr-art4-personal-data.md)); **(ii)** no
+  privileged legitimate-interest route for AI reuse — keep an effective three-step test, purpose limitation
+  and an **unconditional right to object**; **(iii)** maintain **sensitive/biometric** protection
+  ([provision](provisions/gdpr-art9-special-categories-ai.md)); **(iv)** keep automated-decision safeguards
+  and effective **access/information rights** ([fault-line #4](fault-lines.md);
+  [provision](provisions/gdpr-art12-57-abusive-requests.md)); **(v)** limit the research exception to
+  public-good science; and **(vi)** preserve device confidentiality while **making automated privacy signals
+  binding** — the civil-society Art 88b line ([fault-line #3](fault-lines.md);
+  [provision](provisions/gdpr-art88a-88b-cookies.md)).
 - **German consumer & digital-rights groups (vzbv, Digitale Gesellschaft).** German tech-press
   *netzpolitik.org* ([*"Online-Tracking: Deutschland und Google wollen Cookie-Banner retten"*](https://netzpolitik.org/2026/online-tracking-deutschland-und-google-wollen-cookie-banner-retten/),
   Ingo Dachwitz, **24 Jun 2026**) reports the **Verbraucherzentrale Bundesverband (vzbv)** —

@@ -703,7 +703,8 @@ independent confirmation):
   (ST 10677/26)**, discussed at the **Antici Group (Simplification), AGS, on 11 Sep 2026**, and **leaked via
   Agence Europe**. The rapporteurs say the **bulk of the Cypriot compromise survives**; the new changes
   concentrate on the politically sensitive AVG/ePrivacy points. Their characterisation of those changes
-  (**not** repo operative text — the ST 12535/26 text is not in hand):
+  (**not** repo operative text — the ST 12535/26 text was not in hand when this was written; see the
+  14 Dec 2026 update below):
   - **Pseudonymisation / personal data** — the Irish text clarifies that where pseudonymised data are passed
     to a party that **can** identify the data subject, for that party the data **are** personal data and
     further processing falls under the AVG (building on the June compromise's "out of scope for a party that
@@ -718,6 +719,16 @@ independent confirmation):
     prevent tracking or retention for later use; the Commission's automated consent-signal proposal (already
     dropped by Cyprus) does **not** return. → [`provisions/gdpr-art88a-88b-cookies.md`](provisions/gdpr-art88a-88b-cookies.md),
     [`instruments/eprivacy-2002-58.md`](instruments/eprivacy-2002-58.md)
+
+  *Update (14 Dec 2026) — checked against the text:* ST 12535/26 is now held and transcribed
+  ([`extracts/council/ST-12535-2026_*`](../extracts/council/); delta in
+  [`what-changed.md`](what-changed.md#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926)).
+  The rapporteurs' pseudonymisation and cookie summaries **match** it (Art 25a(5) on onward transfer to a
+  recipient who can identify, EDPB opinion retained in Art 25a(6)–(7); new ePrivacy Art 5(3)(f)
+  contextual-advertising measurement; Art 88b automated consent signal still struck). Their AI summary **does not**: the text **restores an operative article,
+  "Article 88 bis"** ([text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing)), rather than
+  leaving the AI point to the recitals. The document itself states it is redlined against **ST 10677/26**,
+  consistent with the rapporteurs treating that text as the last Cypriot compromise.
 
   *Faithfulness / reconciliation:* the ST 12535/26 operative text is **not committed or transcribed** (LIMITE,
   register-gated, known here only via a national-parliament summary of a leak) — it is left as a **pending

@@ -269,6 +269,46 @@ So on P2B the Council splits: **most delegations want the protections retained**
 
 ---
 
+## Irish-Presidency delegation-comments round (August 2026) — screenshot-only lead
+
+> **Status: lead, not yet in hand.** The underlying Council `WK` compilation is **LIMITE** and has
+> **not** been retrieved; **no WK number is confirmed**. This section records what is visible in a
+> Bluesky/LinkedIn **screenshot** only — no per-delegation position is asserted as authoritative.
+> Verify against the register document before relying on it. See [`../NOTICE`](../NOTICE).
+
+A **fresh consolidated round of delegation written comments** on the Digital Omnibus is circulating
+under the **Irish Presidency (H2 2026)** — later than, and distinct from, the Cyprus-era
+[WK 3735/26 & WK 3736/26](#further-delegations) round (Feb–Mar 2026) above. It is consistent with the
+file being back at **working-party level** after the 16 July Antici (Simplification) exchange of views
+([STATUS](../STATUS.md) · [triage #107](triage/2026-07-10-issue-107.md)).
+
+Surfaced **19 Aug 2026** via a Bluesky thread by L. Montezuma (`T3-01`,
+[post](https://bsky.app/profile/montezumachavez.bsky.social/post/3mtguddwfe22b)) reposting a LinkedIn
+cover note. Per that cover note, comments were received from **CZ, DK, DE, EE, EL, ES, FR, IT, LU, NL,
+AT, PL, PT, FI** on *"Omnibus VII (Digital rules)"*, with a **second document adding LV and SE** —
+treat the delegation list as a lead pending the register document.
+
+**One concrete datapoint** is visible in the screenshots: **NL's proposed drafting for GDPR
+Article 29a** — *"Application of pseudonymisation and identification of a natural person"*, the
+Council's EDPB-centred route that replaced Art 41a (see the
+[pseudonymisation provision](provisions/gdpr-pseudonymisation-by-design.md)). NL keeps the (1)–(5)
+structure and highlights a new **(2a)**: where a person *other than* the controller transmits such
+data to a third party and it cannot be ruled out that the third party possesses or can obtain means
+reasonably likely to identify the data subject, that onward transmission and the third party's
+subsequent processing are to be treated as **processing of personal data** (with an optional recital-27a
+addition that data "impersonal" in themselves may become personal when put at the disposal of persons
+with such means). *Screenshot-only — not confirmed against the source `WK` text.*
+
+The same thread also carries Montezuma's **own** commentary distinguishing "human intervention" /
+"human involvement" / "human oversight" (bearing on the Art 22 ADM strand) — his analysis, not a
+member-state document, so not integrated here.
+
+→ Follow-up: when a Council-register `WK` compilation of these Irish-Presidency delegation comments
+appears (or a committable mirror of the NL/other comments), integrate the per-delegation positions and
+clear this lead — [triage #148](triage/2026-08-20-issue-148.md).
+
+---
+
 ## Netherlands (NL) — national non-paper (8 April 2026)
 
 A **national-government position**, distinct from the `WK` Council-delegation stream above: the
@@ -356,6 +396,21 @@ but the **Eerste Kamer counterpart of the [6 July Tweede Kamer Kamerbrief *Voort
 (same letter to both chambers, the 18 Jun / 19 Jun `36.890, EK, W` pattern again) — cited here, not
 separately registered.
 → [`../TIMELINE.md`](../TIMELINE.md) (2026-07-06, 2026-07-14) · [triage #131](triage/2026-07-28-issue-131.md)
+
+**Autumn scrutiny (September 2026):** the *nader schriftelijk overleg* that was pending since June is now
+**concluded** — on **17 September 2026** the DIGI and EZ/KGG committees **established** (*vastgesteld*) the
+*verslag van een nader schriftelijk overleg* with the State Secretaries of EZ and J&V **"over de Omnibus
+Digitaal"** (**36.890, EK, AB**), i.e. the cabinet's reply to the 30 June groups' *inbreng*. The dossier
+then opened a **further** round: at the **22 September 2026** DIGI/EZ-KGG meeting the committees decided
+to offer, **on 29 September**, an opportunity to deliver *inbreng* for another *nader schriftelijk overleg*
+with the State Secretaries; at the **29 September 2026** meeting they decided to send a **commissiebrief**
+enclosing the **information-sharing arrangements (*informatieafspraken*)** agreed with the committees, the
+draft circulated to members by email with separate *inbreng* from **Fiers** (GroenLinks-PvdA) and
+**Van de Sanden**. All three items are **procedural** and carry **no new government position**; the
+substantive answer text of the 17 Sep *verslag* is **not transcribed here** — verify against the source
+before citing. (Both September *korte aantekeningen* record decisions on the **Omnibus Digitaal** only,
+not the AI Omnibus 2025/0359.)
+→ [`../TIMELINE.md`](../TIMELINE.md) (2026-09-17, 2026-09-22, 2026-09-29) · [triage #161](triage/2026-09-30-issue-161.md)
 
 **Tweede Kamer tweeminutendebat (3 June 2026, pre-Council):** A plenary two-minute debate took place on 3 June 2026 ahead of the formal Telecom Council of 9 June. Two motions were submitted: 21501-33-1205 (Kathmann — positive stance toward EU ICT-supplier preference; outcome TBC) and 21501-33-1206 (Van den Berg — keep fundamental GDPR changes out of the Omnibus; **withdrawn** at the 4 June vote). The ongecorrigeerd debate report (2026D27237) and stemmingsuitslagen (2026P09467) are published.
 → [`../TIMELINE.md`](../TIMELINE.md) (2026-06-03, 2026-06-09)
@@ -583,61 +638,78 @@ its line on minors, contextual advertising and possible **national** measures:
 
 ---
 
-## Netherlands (NL) — Tweede Kamer DiZa rapporteurs' report (25 September 2026)
+## Netherlands (NL) — Tweede Kamer EU-rapporteurs' report on the Omnibus Digitaal (25 September 2026)
 
-A **parliamentary scrutiny** document, distinct from the cabinet's own position instruments above: the
-Tweede Kamer's **vaste commissie voor Digitale Zaken (DiZa)** EU-rapporteurs advise their committee on how
-to steer the government in the next phase. It is the Tweede Kamer analogue of a committee working paper —
-**not a government position** — but it is the repo's first (secondary) window onto a **new Irish Presidency
-compromise text**, so it is registered and committed for offline diffing.
+A **Tweede Kamer parliamentary-scrutiny document**, distinct from the cabinet's own position instruments
+above: the EU-rapporteurs of the standing committee for Digital Affairs (DiZa) report to their committee on
+the file's state of play and advise how to steer the cabinet in the next phase. The rapporteurs are
+**El Boujdaini (D66)** and **Van den Berg (JA21)** (appointed for *both* omnibus files; the **Omnibus AI**
+rapporteurship is now **finished** — COM(2025) 836 adopted as **Reg (EU) 2026/1744** — so this report is on
+the **Omnibus Digitaal (2025/0360)** only).
 
-> **Source:** *"Verslag van de rapporteurs over de Omnibus Digitaal"* — kamerstukdossier **22112** (Nieuwe
-> Commissievoorstellen), nr. **4433**; zaak `2026Z20014` / document `2026D46227`, **vastgesteld 25 September
-> 2026**; rapporteurs **El Boujdaini (D66)** and **Van den Berg (JA21)**. Register entry
-> [`NL-RAPPORTEURS-2026-09-25`](../sources/README.md#advisory-bodies--national-parliaments); committed DOCX
-> [`../sources/member-states/NL-RAPPORTEURS-2026-09-25_verslag-rapporteurs-omnibus-digitaal_2026-09-25.docx`](../sources/member-states/NL-RAPPORTEURS-2026-09-25_verslag-rapporteurs-omnibus-digitaal_2026-09-25.docx);
-> authoritative copy at [tweedekamer.nl detail](https://www.tweedekamer.nl/kamerstukken/detail?id=2026Z20014&did=2026D46227).
-> Working summary of a parliamentary document — **not legal advice**; verify against the source. See
-> [`../NOTICE`](../NOTICE).
+> **Source:** *Verslag van de Rapporteurs*, kamerstuk **22 112, Nr. 4433** ("Nieuwe Commissievoorstellen en
+> initiatieven van de lidstaten van de Europese Unie"), document id **2026D46227**, **vastgesteld 25 Sep 2026** —
+> registered as [`TK-22112-4433`](../sources/README.md#advisory-bodies--national-parliaments); committed copy
+> [`../sources/member-states/TK-22112-4433_rapporteurs-verslag-omnibus-digitaal_2026-09-25.docx`](../sources/member-states/TK-22112-4433_rapporteurs-verslag-omnibus-digitaal_2026-09-25.docx) (DOCX);
+> authoritative copy at [tweedekamer.nl download](https://www.tweedekamer.nl/downloads/document?id=2026D46227).
+> The report scopes itself to COM(2025) 837 (Dataverordening/datawetgeving, AVG, ePrivacy, cybersecurity­meldingen,
+> P2B). This is a working summary of a parliamentary document, **not legal advice**; verify against the source
+> before relying on any drafting point. See [`../NOTICE`](../NOTICE).
 
-**A new Irish Presidency compromise — ST 12535/26 (3 September 2026).** The report's headline intelligence:
-under the Cypriot Presidency no majority was found for a Council mandate (the [6 July Kamerbrief](#netherlands-nl--government-kamerbrief-voortgang-onderhandelingen--online-tracking-6-july-2026)),
-and the **Irish Presidency has since issued a new compromise text, ST 12535/26 (3 Sep 2026), building on the
-last Cyprus text ST 10677/26**; it was discussed in the **Antici Group (Simplification / AGS) on 11 September
-2026** and has **leaked via Agence Europe**. The rapporteurs report that a large part of the Cyprus compromise
-survives and that the main new changes concentrate on the politically sensitive GDPR/ePrivacy parts. **The
-operative text is not in hand** — the ST 12535/26 entry is [registered metadata-only](../sources/README.md#council-documents)
-(`pending_operative_text`); the summary below is the rapporteurs' *reading* of the text, **not** transcribed
-operative text, so no per-provision claims are asserted here or in the comparison tables (baseline stays
-ST 10729/26 / ST 9547/26).
+**Recommendations (the actionable core).** The rapporteurs advise the DiZa committee, in its **29 September
+2026 schriftelijk overleg** ahead of the **informal Telecom Council (12–13 Oct 2026)**, to press the cabinet
+for: (i) an **appreciatie of the new Irish compromise text**, with emphasis on the **definition of personal
+data and pseudonymisation, data processing for AI, cookies/ePrivacy, incident reporting, and the effect on
+the P2B rules and data legislation**; (ii) an assessment of **whether the new proposals change the level of
+protection of the AVG and ePrivacy**, and if so what safeguards are needed; and (iii) whether the cabinet is
+willing to **await, or at least take into account, the European Parliament's impact assessment** before the
+Netherlands agrees a Council position on the parts touching the AVG, ePrivacy and fundamental rights. This
+continues the NL line from the [8 April non-paper](#netherlands-nl--national-non-paper-8-april-2026) — the
+protection of fundamental rights and personal data must hold — anchored in the **BNC-fiche** (22112-4223,
+12 Dec 2025).
 
-| Strand | Rapporteurs' read of the Irish text vs the Cyprus compromise |
-|---|---|
-| **Pseudonymisation / personal data** | The June text already said pseudonymised data can fall outside the AVG *for a party that cannot identify the person*. The Irish text **clarifies the onward-transfer case**: where pseudonymised data is passed to a party that **can** identify the data subject, it is personal data **for that party** and its further processing falls under the AVG. The EDPB pseudonymisation/anonymisation opinion (post-entry-into-force) is **retained**. → [`provisions/gdpr-art4-personal-data.md`](provisions/gdpr-art4-personal-data.md), [`provisions/gdpr-pseudonymisation-by-design.md`](provisions/gdpr-pseudonymisation-by-design.md) |
-| **AI data processing** | Keeps the earlier approach — the **standalone GDPR AI provision stays deleted**; the recitals clarify (more explicitly) that AI development/deployment can, under conditions, be a legitimate interest. → [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md) |
-| **Cookies / user control** | **Widens** the cases where information may be stored/read on a device **without prior consent** to include **contextual advertising** (ads matched to the content/context of the service in use), under safeguards meant to prevent using the exemption to track users or store data for later use. The Commission's original **automated consent-signal** proposal (machine-readable privacy preferences) — already dropped by Cyprus — **does not return**. → [`provisions/gdpr-art88a-88b-cookies.md`](provisions/gdpr-art88a-88b-cookies.md), [`instruments/eprivacy-2002-58.md`](instruments/eprivacy-2002-58.md) |
+**What the report tells us that the repo did not yet record** (all as *reported by the rapporteurs*, pending
+independent confirmation):
 
-**European Parliament — an EPRS impact assessment and a later committee vote.** Relaying Brussels media, the
-rapporteurs report that the lead committees **LIBE/ITRE have asked the EP research service (EPRS) to carry out
-a broad impact assessment** of the Digital Omnibus — a response to the Commission's decision not to do a formal
-one — **expected November/December 2026**, and that the **LIBE/ITRE committee final vote is now scheduled for
-February 2027** (the repo's earlier estimate was ~Q4 2026). If the mandate for trilogues follows, trilogues can
-begin once the Council too has fixed its position. *(These are secondary, media-relayed facts, not a primary EP
-act — treat as an outlook update.)*
+- **A new Irish Presidency compromise — ST 12535/26 (3 Sep 2026).** Per the report the **Irish Presidency
+  issued a new compromise on 3 Sep 2026 (ST 12535/26)**, building on the **last Cypriot compromise
+  (ST 10677/26)**, discussed at the **Antici Group (Simplification), AGS, on 11 Sep 2026**, and **leaked via
+  Agence Europe**. The rapporteurs say the **bulk of the Cypriot compromise survives**; the new changes
+  concentrate on the politically sensitive AVG/ePrivacy points. Their characterisation of those changes
+  (**not** repo operative text — the ST 12535/26 text is not in hand):
+  - **Pseudonymisation / personal data** — the Irish text clarifies that where pseudonymised data are passed
+    to a party that **can** identify the data subject, for that party the data **are** personal data and
+    further processing falls under the AVG (building on the June compromise's "out of scope for a party that
+    cannot identify" line; the post-entry-into-force **EDPB opinion** on pseudonymisation/anonymisation is
+    retained). → [`provisions/gdpr-art4-personal-data.md`](provisions/gdpr-art4-personal-data.md),
+    [`provisions/gdpr-pseudonymisation-by-design.md`](provisions/gdpr-pseudonymisation-by-design.md)
+  - **AI data processing** — follows the earlier compromise: the standalone GDPR-for-AI article stays
+    deleted, with recitals clarifying AI development/deployment can, under conditions, be a legitimate
+    interest. → [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md)
+  - **Cookie exceptions** — the Irish text **broadens** the cases where information may be stored/read on a
+    user's device without prior consent, **now including contextual advertising** under safeguards meant to
+    prevent tracking or retention for later use; the Commission's automated consent-signal proposal (already
+    dropped by Cyprus) does **not** return. → [`provisions/gdpr-art88a-88b-cookies.md`](provisions/gdpr-art88a-88b-cookies.md),
+    [`instruments/eprivacy-2002-58.md`](instruments/eprivacy-2002-58.md)
 
-**Recommendations to the committee.** The rapporteurs advise the DiZa committee, in its **29 September 2026
-inbreng schriftelijk overleg** ahead of the **informal Telecomraad of October 2026**, to ask the cabinet for:
-(i) a **stand van zaken and an *appreciatie* of the new Irish compromise text**, with emphasis on the definition
-of personal data and pseudonymisation, AI data processing, cookies/ePrivacy, incident reporting and the
-consequences for the P2B rules and data legislation; (ii) an assessment of **whether the new proposals change
-the AVG/ePrivacy protection level and, if so, what safeguards are needed**; and (iii) **whether the cabinet is
-willing to await, or at least take into account, the EP's impact assessment before the Netherlands agrees to a
-Raadsakkoord** on the parts touching the AVG, ePrivacy and fundamental rights. The report notes the Omnibus AI
-(2025/0359) rapporteurschap is **concluded** (final regulation published), while the Omnibus Digitaal
-rapporteurschap **continues until a Raadsakkoord**.
+  *Faithfulness / reconciliation:* the ST 12535/26 operative text is **not committed or transcribed** (LIMITE,
+  register-gated, known here only via a national-parliament summary of a leak) — it is left as a **pending
+  `council-text` follow-up**. Note the ST-number nuance: the repo's latest committed Council text is
+  **ST 10729/26** (22 Jun negotiating mandate, never put to Coreper), with **ST 10677/26** the 18 Jun interim;
+  the rapporteurs treat **ST 10677/26** as "the last Cypriot compromise" (the 10729 mandate wrapper having
+  been withdrawn). Verify the chain against the Council register before relying on it.
 
-→ [`../STATUS.md`](../STATUS.md), [`../TIMELINE.md`](../TIMELINE.md) (2026-09-03, 2026-09-11, 2026-09-25) ·
-[triage #153](triage/2026-09-25-issue-153.md).
+- **European Parliament — LIBE/ITRE, an EPRS impact assessment, and a February 2027 vote.** Per the report
+  the Digital Omnibus is handled **jointly by LIBE and ITRE**, which have **asked the EP research service
+  (EPRS) to carry out a broad impact assessment** of the Digital Omnibus (a response to the Commission's
+  decision not to produce a formal one), **expected November/December 2026**; and the committees' **final
+  vote is now scheduled for February 2027** — after which, if a trilogue mandate is given, trilogues can
+  begin (provided the Council has fixed its position). This is **later than** the repo's prior "~Q4 2026"
+  committee-vote estimate and is recorded as reported (rapporteurs citing Brussels media + their own
+  inquiry), pending OEIL/EP corroboration. → [`../STATUS.md`](../STATUS.md) (European Parliament),
+  [`institutional-positions.md`](institutional-positions.md).
+
+→ [`../TIMELINE.md`](../TIMELINE.md) (2026-09-25) · [`../STATUS.md`](../STATUS.md) · [triage #162](triage/2026-09-30-issue-162.md)
 
 ---
 

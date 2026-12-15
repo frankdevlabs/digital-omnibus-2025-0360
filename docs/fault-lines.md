@@ -26,6 +26,13 @@ in [`provisions/`](provisions/).
     pseudonymised data *"shall not be considered personal data for a person if that person is unable to identify
     the natural person"*, and a person *"is not identifiable where the likelihood of identification is
     insignificant in practice"* — [operative text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation).
+- **Council — negotiating mandate (ST 14756/26, 22 Oct 2026):** Art 4(1) stays untouched and Art 41a stays deleted. The
+  pseudonymisation article is now **Art 25a** and is a rule, not only a request for an opinion: pseudonymised
+  data *"shall not be considered personal data for third party if that third party is unable to identify"* the
+  person; passing the data on to someone who can identify is processing; for the controller and its processor
+  the data always stay personal. The "insignificant in practice" wording of ST 12535/26 has moved out of the
+  article into recital 27b. The EDPB opinion (Art 64(2)) is kept —
+  [Art 25a](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation) · [recitals 27a–27b](../extracts/council/ST-14756-2026_recitals.md#recital-27a--27b-pseudonymisation).
 - **EDPB–EDPS:** strongly oppose any redefinition as inconsistent with CJEU case law, and would delete
   the Art 41a implementing-act power
   ([digest](advisory/edpb-edps-jo-2-2026.md#personal-data)).
@@ -78,6 +85,12 @@ in [`provisions/`](provisions/).
     controller must still choose a lawful ground, and "appropriate technical and organisational measures and
     safeguards" apply; the Commission's enumerated safeguards and unconditional right to object stay struck —
     [operative text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing).
+- **Council — negotiating mandate (ST 14756/26, 22 Oct 2026):** an operative **Art 88 bis** — processing for AI development and
+  operation *"may be carried out for a legitimate interest … in accordance with Article 6(1)(f)"*; the controller
+  must choose an appropriate ground; safeguards include the ordinary Art 21 right to object. Recital 33a: AI
+  *"does not in itself constitute a legitimate interest"*. Art 9(2)(k) is kept, limited to *"incidental processing
+  of residual data, where not intended by the controller"* —
+  [Art 88 bis](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing) · [Art 9](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories) · [recital 33a](../extracts/council/ST-14756-2026_recitals.md#recital-33a-ai-legitimate-interest).
 - **EDPB–EDPS:** the standalone article is unnecessary (Opinion 28/2024 already covers AI LI); they would
   bound the Art 9(2)(k) carve-out to *incidental and residual* processing
   ([digest](advisory/edpb-edps-jo-2-2026.md#ai-legitimate-interest)).
@@ -128,6 +141,11 @@ in [`provisions/`](provisions/).
     **Now verified against the text (ST 12535/26 transcribed 14 Dec 2026):** Arts 88a/88b stay struck and
     ePrivacy Art 5(3) gains a new point (f) for contextual-advertising measurement plus a recast media
     audience-measurement point (d) — [operative text](../extracts/council/ST-12535-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent).
+- **Council — negotiating mandate (ST 14756/26, 22 Oct 2026):** Arts 88a and 88b both stay deleted; the rule stays in
+  **ePrivacy Art 5(3)**: consent, plus **six consent-free purposes** (now including media audience measurement
+  and contextual-advertising measurement), single-click refusal *"or equivalent means"*, no new request for
+  *"at least four months"* (was six). No automated consent signal —
+  [ePrivacy Art 5(3)](../extracts/council/ST-14756-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent) · [recital 44g](../extracts/council/ST-14756-2026_recitals.md#recital-44g--contextual-advertising-measurement).
 - **Parliament (committee opinions, provisional):** **Update — adopted opinion (10 Nov 2026):** none of this survived. IMCO's
   [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) has **no GDPR or
   ePrivacy amendment** — outside its remit, expressly without endorsing the Commission text. What follows is
@@ -183,6 +201,9 @@ in [`provisions/`](provisions/).
   made for a purpose other than data protection.
 - **Council:** **retained but reformulated** — an **"abusive intention"** must be demonstrated, with
   the controller bearing the burden.
+- **Council — negotiating mandate (ST 14756/26, 22 Oct 2026):** the "abusive intention" ground is again limited to **access requests
+  under Art 15** (ST 10729/26 had applied it to all requests); the controller bears the burden of showing it —
+  [Art 12(5)](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-4--article-12-5-abusive-requests) · [recital 35](../extracts/council/ST-14756-2026_recitals.md#recital-35--abusive-requests).
 - **EDPB–EDPS:** object to tying "abuse" to the *purpose* of the access request (link it to an *abusive
   intention* instead) and want Art 12(5) kept mirrored in Art 57(4)
   ([digest](advisory/edpb-edps-jo-2-2026.md#access-requests)); noyb's empirical "reality check" found
@@ -205,13 +226,18 @@ in [`provisions/`](provisions/).
   [`stakeholders.md`](stakeholders.md) (hedged pending the primary text).
 - → [`provisions/gdpr-art12-57-abusive-requests.md`](provisions/gdpr-art12-57-abusive-requests.md)
 
-## 5. Third-country tax-data transfers (FATCA) — **new in the negotiating mandate**
+<a id="5-third-country-tax-data-transfers-fatca--new-in-the-negotiating-mandate"></a>
+## 5. Third-country tax-data transfers (FATCA) — added in ST 10729/26, reduced to a recital in the mandate
 - **Commission:** silent — the proposal did **not** touch GDPR Chapter V or Article 49.
 - **Council (ST 10729/26):** **adds** a derogation pathway — a "slight amendment" to **Article 49(1)(d)/(4)**
   plus interpretive **recital 40b** — characterising **periodic/automated transfers of personal data to third
   countries for tax cooperation** (FATCA-style) as falling within the Art 49(1)(d) **public-interest**
   derogation. Added at "several delegations'" request via the Antici Group, **with no impact assessment**
   (NOTE ¶¶12–13).
+- **Council — negotiating mandate (ST 14756/26, 22 Oct 2026):** the operative Art 49 amendment is **gone** — dropped in ST 12535/26
+  (3 Sep 2026) and not restored. Only **recital 40b** remains: transfers under Art 49(1)(d) and (f)–(g) need not
+  be non-repetitive, and tax-administration exchanges are named *"even where those transfers are repetitive"* —
+  [Art 49 note](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers) · [recital 40b](../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers).
 - **Civil society:** **Fabien Lehagre / Association of Accidental Americans** condemns it as smuggling
   FATCA-enabling language into the mandate through an "innocuous" recital, bypassing debate and an impact
   assessment, and pre-empting the courts (see [`stakeholders.md`](stakeholders.md#association-of-accidental-americans-aaa--fatca)).

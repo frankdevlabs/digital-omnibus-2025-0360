@@ -39,7 +39,9 @@ in [`provisions/`](provisions/).
   legal advantage"* — and insists PETs cannot establish necessity, lawful basis or fairness:
   *"A company cannot – and should not – encrypt its way out of the GDPR"*. It reads the **21 Oct 2026
   Council position** as encouraging PETs and adding an ePrivacy clause for a 12-month Commission review
-  of PET efficacy (EDRi's characterisation — the mandate is not yet transcribed in-repo). See
+  of PET efficacy — **confirmed in the mandate ST 14756/26**: a Commission report on privacy-enhancing
+  technologies *"no later than [12 months after the adoption of this Regulation]"*
+  ([ePrivacy Art 18](../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2c--article-18-review-report)). See
   [`stakeholders.md`](stakeholders.md).
 - **Why it matters:** the redefinition would have taken whole categories of data outside the GDPR for
   some actors. Its deletion is the single biggest substantive retreat in the Council text.
@@ -84,10 +86,10 @@ in [`provisions/`](provisions/).
   privilege". JURI silent; joint ITRE/LIBE report pending.
 - **Civil society (EDRi, 4 Nov 2026):** EDRi reads the Council's **21 Oct agreed position** as **retaining a
   standalone Art 88bis** AI legitimate-interest provision (the Commission's Art 88c) and the **Art 9(2)(k)**
-  sensitive-data carve-out, and asks MEPs to **delete both**. ⚠ *EDRi's reading that Art 88bis **survives**
-  would differ from the repo's primary-text record — the 22 Jun **ST 10729/26** deleted standalone Art 88c,
-  leaving the AI-LI reading only in recital 33a. The 21 Oct text is **not yet transcribed here**; flagged for
-  confirmation against the operative extract once obtained, not asserted* (see [`stakeholders.md`](stakeholders.md)).
+  sensitive-data carve-out, and asks MEPs to **delete both**. *Confirmed against the primary text:
+  the mandate **ST 14756/26** has an operative **Art 88 bis** ([text](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing))
+  and keeps Art 9(2)(k) ([text](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories)). The 22 Jun
+  ST 10729/26 had deleted the article; it came back in ST 12535/26 (3 Sep)* (see [`stakeholders.md`](stakeholders.md)).
 - **Civil society:** a joint **People vs Big Tech / noyb / EDRi / ekō** campaign (petition + 6-country
   YouGov poll, **2 Dec 2026**) urges MEPs to **reject Art 88c** outright — polling **73–87%** of Europeans
   opposed to AI training on their personal data without prior consent (even with a later opt-out), and

@@ -194,9 +194,9 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   With the file **moving to the European Parliament for first reading** (EDRi: "more than 1,800 amendments
   tabled"), it calls on MEPs to **reject the weakening of GDPR safeguards for AI and pseudonymised data**,
   defend ePrivacy, and preserve access/transparency/automated-decision rights. EDRi's per-provision reading
-  is of the **21 Oct agreed text, which is not yet transcribed in this repo** (the latest primary text here is
-  the 22 Jun [ST 10729/26](../extracts/council/)); treat the following as *EDRi's characterisation pending the
-  operative text*:
+  is of the **21 Oct agreed text — since transcribed here as the mandate
+  [ST 14756/26](../extracts/council/)**; the Council-text facts EDRi relies on below **check out against the
+  operative text** (the assessments remain EDRi's):
   - **Welcomes** — the Council **rejected the Art 4(1) personal-data redefinition** and **dropped the Art 41a**
     pseudonymisation implementing power (EDRi: "likely an unconstitutional move"), and **kept device-access
     rules in the ePrivacy Directive** rather than the GDPR — all consistent with the repo's ST 10729/26 record
@@ -210,10 +210,11 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
     repo's record that ST 10729/26 deletes Art 88b); narrowed **access / Art 13 transparency / Art 22
     automated-decision** protections; a new **biometric-verification** exception; and a broadened **Art 4(38)**
     research definition it fears could cover "routine product optimisation or commercial AI development".
-    *EDRi's reading that **Art 88bis survives** in the 21 Oct text would **differ from the repo's 22 Jun
-    ST 10729/26 record**, where standalone Art 88c was deleted and the AI-LI reading left only in recital 33a —
-    flagged for confirmation against the eventual primary text, not asserted here* (see
-    [fault-lines #1–#4](fault-lines.md)).
+    *Confirmed: **Art 88 bis is in the mandate**
+    ([text](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing)) — deleted in the 22 Jun
+    ST 10729/26, restored in ST 12535/26 and kept on 21 Oct, now with a reference to the Art 21 right to
+    object; Art 25a, the Art 5(3) exemptions and the four-month rule are likewise in the text
+    ([Δ table](what-changed.md#st-14756-delta))* (see [fault-lines #1–#4](fault-lines.md)).
   via the Omnibus. As the EP amendments wave matured, EDRi returned on **16 Nov 2026** with
   **[*"1,840 amendments, one basic question: will the Data Omnibus simplify EU digital rules or weaken
   people's rights?"*](https://edri.org/our-work/1840-amendments-one-basic-question-will-the-data-omnibus-simplify-eu-digital-rules-or-weaken-peoples-rights/)**
@@ -281,9 +282,9 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   position**, which (per EDRi) encourages pseudonymisation/PETs and adds an **ePrivacy clause obliging
   the Commission to review PET efficacy within 12 months** of adoption — a review EDRi fears could be
   used to weaken device-access rules. This connects to the pseudonymisation fault line
-  ([#1](fault-lines.md)) and the ePrivacy device-access debate ([#3](fault-lines.md)). *(The
-  Council-text specifics are EDRi's characterisation; the 21 Oct mandate is not yet transcribed in-repo
-  — see [what-changed](what-changed.md).)*
+  ([#1](fault-lines.md)) and the ePrivacy device-access debate ([#3](fault-lines.md)). *(Confirmed in the
+  mandate ST 14756/26: [ePrivacy Art 18 report](../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2c--article-18-review-report),
+  recital 44 — see [what-changed](what-changed.md#st-14756-delta).)*
 - **German consumer & digital-rights groups (vzbv, Digitale Gesellschaft).** German tech-press
   *netzpolitik.org* ([*"Online-Tracking: Deutschland und Google wollen Cookie-Banner retten"*](https://netzpolitik.org/2026/online-tracking-deutschland-und-google-wollen-cookie-banner-retten/),
   Ingo Dachwitz, **24 Jun 2026**) reports the **Verbraucherzentrale Bundesverband (vzbv)** —

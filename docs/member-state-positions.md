@@ -539,8 +539,8 @@ Digitaal"* (**Kamerstuk 22112-4452**) — SO input delivered **3 Nov 2026** (`20
 issued a **rappel on open committee requests** (`2026D55917`, zaak `2026Z23012`) asking the cabinet to answer
 **before the formal (CD) Telecomraad**. A procedural scrutiny step, **not a new government position**. The same
 TK feed also lists a *"Raadscompromis Omnibus Digitaal oktober 2026"* (`2026D54946`, 2 Nov, + Beslisnota
-`2026D54947`) — a possible new Irish-Presidency **October Council compromise text**, flagged for separate triage
-(not integrated here). → [`../TIMELINE.md`](../TIMELINE.md) (2026-11-05) · [triage #186](triage/2026-11-10-issue-186.md).
+`2026D54947`) — the cabinet's letter on the **Council mandate of 21 October**, covered
+[below](#nl-kamerbrief-2026-11-02). → [`../TIMELINE.md`](../TIMELINE.md) (2026-11-05) · [triage #186](triage/2026-11-10-issue-186.md).
 
 ---
 
@@ -748,6 +748,64 @@ independent confirmation):
   [`institutional-positions.md`](institutional-positions.md).
 
 → [`../TIMELINE.md`](../TIMELINE.md) (2026-09-25) · [`../STATUS.md`](../STATUS.md) · [triage #162](triage/2026-09-30-issue-162.md)
+
+---
+
+<a id="nl-kamerbrief-2026-11-02"></a>
+## Netherlands (NL) — government Kamerbrief *Raadscompromis Omnibus Digitaal oktober 2026* (2 November 2026)
+
+The cabinet's account of the **Council negotiating mandate** and of its own vote: Kamerstuk **22 112,
+nr. 4477**, letter of 2 November 2026 from the Staatssecretarissen of Economic Affairs and Climate
+(**Aerdts**) and of Justice and Security (**Van Bruggen**), also on behalf of the Minister and
+Staatssecretaris of the Interior. Held in [`sources/member-states/`](../sources/README.md) (letter +
+Beslisnota); the same letter went to the Eerste Kamer (36.890, EK, AG). Quotes below are from the Dutch
+original; the mandate text itself is [ST 14756/26](what-changed.md#st-14756-delta).
+
+**The vote.** The mandate was adopted at the **Coreper II meeting of 21 October 2026**, and the Netherlands
+voted in favour: *"Het kabinet heeft daarom ingestemd met het mandaat."* The cabinet's overall reading is
+that on every point where it was critical of the Commission proposal the text moved towards the Dutch line,
+*"ondanks dat het krachtenveld in de Raad niet altijd gunstig leek"*, and that the compromise is now
+*"voldoende in lijn met de kabinetsinzet"*.
+
+**The declaration.** The Netherlands attached a **declaration** to its vote. It has two elements, both
+reported by the letter (the declaration's own text is not held):
+
+- the omnibus must not lower the GDPR's level of protection — *"De omnibus mag geen afbreuk doen aan het
+  niveau van gegevensbescherming dat de AVG biedt"* — which stays a cabinet priority in the trilogues;
+- the existing conditions for relying on a legitimate interest *"ook in AI-context volledig van toepassing
+  blijven"*. The cabinet presents this as carrying out the **motie Kathmann/Dassen** (AI training on European
+  data only under conditions).
+
+**Per strand, as the cabinet reports it:**
+
+| Strand | What the Netherlands wanted | What it says the mandate does | Mandate text |
+|---|---|---|---|
+| **GDPR — Commission power on what counts as personal data** (pseudonymisation) | Delete | Deleted. *"Hier is het kabinet positief over."* | [Art 4](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions) |
+| **GDPR — AI legitimate interest (Art 88 bis)** | Delete the article | *"Onvoldoende steun"* for deletion. On Dutch proposals the text now says: processing must be *in accordance with Article 6(1)(f)* (Art 88 bis(1)); other GDPR provisions remain unaffected, AI development and operation *"op zichzelf geen gerechtvaardigd belang opleveren"*, and the basis must be assessed case by case (recital 33a). The cabinet reads this as the ordinary three-step test applying in full. It would have preferred the possibility for Union or national law to require consent in the article itself, as in the Commission proposal, rather than only in recital 33a | [Art 88 bis](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing) · [recital 33a](../extracts/council/ST-14756-2026_recitals.md#recital-33a-ai-legitimate-interest) |
+| **GDPR — residual special-category data in AI (Art 9(2)(k), 9(5))** | Delete | *"Onvoldoende steun"* for deletion; conditions tightened on proposals by NL, the EDPB and the EDPS: only *"incidentele en residuele verwerking"*, and only where unintended; filtering at the collection stage named as an example of the required measures (recital 33); a higher threshold for retaining such data | [Art 9](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories) · [recital 33](../extracts/council/ST-14756-2026_recitals.md#recital-33--ai-special-categories) |
+| **GDPR — definition of personal data / pseudonymisation (Art 25a)** | Delete the amended definition | Definition change deleted, but *"een groep lidstaten"* insisted on a pseudonymisation article. Dutch drafting proposals taken over *"in belangrijke mate"*: the recipient must have no means to reverse the pseudonymisation; data can become personal data when passed to others expected to hold or obtain means of identification | [Art 25a](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation) · [recitals 27a–27b](../extracts/council/ST-14756-2026_recitals.md#recital-27a--27b-pseudonymisation) |
+| **GDPR — automated decisions (Art 22)** | Keep the right not to be subject to such decisions | The article again states that right, as in current Art 22; the letter says the compromise contains *"geen inhoudelijke wijziging meer van artikel 22 AVG"* | [Art 22](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions) |
+| **GDPR — scientific research (Art 4(38))** | Clarify with objective elements | Definition now includes methodological and systematic approach, scientific and ethical standards, verifiable and transparent results, autonomy and independence | [Art 4](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions) |
+| **GDPR — access requests (Art 12(5))** | Critical of the Commission's "abuse for other purposes" ground | Replaced, on a Dutch proposal, by refusal in case of an *"abusive intention"* | [Art 12(5)](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-4--article-12-5-abusive-requests) |
+| **ePrivacy — cookies** | Supported automated consent/refusal signals (e.g. via the browser) | *"Onvoldoende steun"* in the Council for the automated signal. Instead: refusal of online tracking with a **single click**, and **four months** before consent may be asked again; consent exemptions updated and widened to anonymous aggregated audience measurement, contextual advertising and specific security purposes — the Dutch effort went into delimiting them | [Art 5(3)](../extracts/council/ST-14756-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent) |
+| **Data Act — trade secrets** | Keep the Data Act balance; positive on stronger protection, especially against leaks to third countries | Final compromise *"behoudt de balans uit de Dataverordening"* and gives data holders more certainty. Positive | [Art 4(8)](../extracts/council/ST-14756-2026_dataact-art1.md#point-3a--article-4-8) · [Art 5(11)](../extracts/council/ST-14756-2026_dataact-art1.md#point-4a--article-5-11) |
+| **Data Act — cloud switching exemptions** | Delete or limit | *"Onvoldoende steun"*; the exemptions stay | [recital 17](../extracts/council/ST-14756-2026_recitals.md#recital-17--switching-adapted-services) |
+| **Incident reporting — single entry point** | Concerned about a central EU reporting point | National reporting structures stay; an EU **information point** is added; Member States must set up a national entry point, with enough flexibility to fit existing structures. Positive | [Art 23a](../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23a-information-point) · [Art 23b](../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point) |
+| **P2B Regulation** | Critical of full repeal | Essential parts kept. Positive | [Art 10](../extracts/council/ST-14756-2026_final-art10-11.md#article-10-amendments-repeals-transitory) |
+
+**Where the Netherlands did not get its way** (the letter is explicit on each): deletion of Art 88 bis,
+deletion of Art 9(2)(k), the pseudonymisation article, the cloud-switching exemptions, the automated
+cookie-consent signal, and the consent reservation in the operative AI article.
+
+**Next steps per the letter.** Trilogues start once the Parliament has fixed its position — *"De verwachting
+is dat het Europees Parlement in maart haar positie zal bepalen"* (March 2027). The cabinet will keep
+pressing on the GDPR parts and fundamental-rights protection.
+
+*Caveat.* This is one government's account of what it obtained. The attributions ("on a Dutch proposal")
+are the cabinet's own; the working-party record that would confirm them is the delegation-comment
+compilations (WK 3735/26, WK 3736/26, [WK 11020/26](#wk-11020)).
+
+→ [`../TIMELINE.md`](../TIMELINE.md) (2026-10-21, 2026-11-02) · [`what-changed.md`](what-changed.md#st-14756-delta)
 
 ---
 

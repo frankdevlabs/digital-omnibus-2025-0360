@@ -5,13 +5,85 @@ what moved**: for every tracked provision it traces **current law → Commission
 2025) → Council compromise text → Parliament committee opinions**, so it is clear *which institution changed
 what*.
 
-> **Council texts held, newest first:** the Irish Presidency revised compromise **ST 12535/26** (3 September
-> 2026) and the Cyprus Presidency draft mandate **[ST 10729/26](../extracts/council/)** (22 June 2026, never
-> put to Coreper). The provision tables below establish the baseline **through ST 9547/26 (21 May)**; the two
-> delta sections immediately after this intro record what each later text carried over vs changed — read
-> **[ST 12535/26 Δ](#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926)** first, then
-> **[ST 10729/26 Δ](#st-1072926--the-22-june-negotiating-mandate-δ-vs-st-954726)**. *(The Council's negotiating
-> mandate ST 14756/26, 22 Oct 2026, is the next text to be integrated here.)*
+> **Council texts held, newest first:** the Council's **negotiating mandate ST 14756/26** (22 October 2026,
+> agreed by Coreper on 21 October — public), the Irish Presidency revised compromise **ST 12535/26**
+> (3 September 2026) and the Cyprus Presidency draft mandate **[ST 10729/26](../extracts/council/)** (22 June
+> 2026, never put to Coreper). The provision tables below establish the baseline **through ST 9547/26
+> (21 May)**; the three delta sections immediately after this intro record what each later text carried over
+> vs changed — read **[ST 14756/26 Δ](#st-14756-delta)** first (it is the Council's position for the
+> trilogue), then **[ST 12535/26 Δ](#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926)**
+> and **[ST 10729/26 Δ](#st-1072926--the-22-june-negotiating-mandate-δ-vs-st-954726)**.
+
+<a id="st-14756-delta"></a>
+## ST 14756/26 — the Council's negotiating mandate, 22 October (Δ vs ST 12535/26)
+
+ST 14756/26 (**public**, 22 October 2026, 179 pp) is the **"Mandate for negotiations with the European
+Parliament"** *"as agreed by the Permanent Representatives Committee at its meeting on 21 October 2026"* —
+the Council's position for the trilogue. Its redline marks changes vs the **Commission proposal only** (bold /
+strikethrough). The comparison below is therefore **this repo's own diff** of the two transcribed texts
+(ST 12535/26 → ST 14756/26); every row links to the operative transcription
+([`extracts/council/ST-14756-2026_*`](../extracts/council/)). Working transcriptions — verify against the
+source PDF before relying on them.
+
+**Three interim texts sit between the two** and are held as register copies without their own extracts
+([`sources/`](../sources/README.md)): **ST 13112/26** (21 Sep, for the Antici Group of 25 Sep), **ST 13886/26
++ REV 1** (2 / 5 Oct, the first mandate request — Coreper discussed it on 7 Oct and the Presidency allowed
+more time) and **ST 14532/26** (19 Oct, the Coreper note on which the mandate was agreed). Their cover notes
+say which Presidency move produced which change; the "when" column below cites them.
+
+**Carried over unchanged from ST 12535/26:** the Art 4(1) personal-data redefinition stays **deleted**; Art 22
+stays close to current law; the **96-hour / high-risk-only** breach regime, notified *"with the support of"*
+the national entry point; breach and DPIA templates on an EDPB proposal adopted by Commission implementing
+act; **Arts 88a and 88b stay deleted** (cookies remain in ePrivacy Art 5(3), with **no automated consent
+signal**); no operative Art 49 amendment; the SDG amendment (Omnibus Art 2); the cyber architecture (ENISA
+information point + national entry points — Omnibus Arts 6–9 carry **no material change**); the Data Act
+B2G rules, the cloud-switching exemptions (Art 31(1a)–(1c)) and the restored Art 37(3); P2B amended rather
+than repealed.
+
+**Changed in ST 14756/26:**
+
+| Item | ST 12535/26 (3 September) | **ST 14756/26 (mandate, 22 October)** | When (cover notes) |
+|---|---|---|---|
+| **AI legitimate interest (Art 88 bis)** | AI processing *"may be carried out for a legitimate interest … in accordance with Article 6(1)(f)"*; safeguards paragraph without any objection right | paragraphs (1)–(2) unchanged; **(3) now ends *"…in accordance with this Regulation, including the right to object under Article 21"*** (the ordinary Art 21 right — the Commission's *unconditional* right to object stays struck). **Recital 33a** adds that AI development and operation *"does not in itself constitute a legitimate interest"* and that Art 6(1)(f) *"is to be assessed on a case-by-case basis"*; recalls Art 6(1)(e) for public authorities; adds data minimisation at source selection — [Art 88 bis](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing), [recital 33a](../extracts/council/ST-14756-2026_recitals.md#recital-33a-ai-legitimate-interest) | ST 13886/26 (right to object; recital) |
+| **Pseudonymisation (Art 25a)** | *"shall not be considered personal data for a person if that person is unable to identify …"*; a person *"is not identifiable where the likelihood of identification is insignificant in practice"* | still seven paragraphs, reworked: new sentence making pseudonymisation *"subject to appropriate technical and organisational measures, including security measures"*; the rule now runs *"for third party if that third party is unable to identify"*; onward disclosure to another third party who can identify = processing of personal data; the **"insignificant in practice" sentence leaves the article** and reappears, hedged, in recital 27b (*"if the likelihood of identification appears in reality to be insignificant"*, impossibility / disproportionate effort / legal prohibition) — [Art 25a](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation), [recitals 27a–27b](../extracts/council/ST-14756-2026_recitals.md#recital-27a--27b-pseudonymisation) | ST 13886/26 (security measures) |
+| **AI / special categories (Art 9(2)(k), 9(5))** | "unintentional and residual processing"; "disproportionate effort" | ***"incidental processing of residual data, where not intended by the controller"***; 9(5) *"incidentally and residually involved"*; **"manifestly disproportionate effort"** restored (as in ST 10729/26); recital 33 aligned — [Art 9](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories), [recital 33](../extracts/council/ST-14756-2026_recitals.md#recital-33--ai-special-categories) | — |
+| **Scientific research (Art 4(38))** | commercial-interest sentence struck | restored: *"This does not exclude that the research may also aim to further a commercial interest."* — [Art 4](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions) | ST 13886/26 |
+| **Abusive requests (Art 12(5))** | "abusive intention" limb applies to data-subject requests generally | the abusive-intention limb is **limited to access requests under Art 15**; recital 35 aligned — [Art 12(5)](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-4--article-12-5-abusive-requests), [recital 35](../extracts/council/ST-14756-2026_recitals.md#recital-35--abusive-requests) | — |
+| **Information duties (Art 13(5))** | rebuilt, partly bracketed | streamlined into two cumulative conditions — (a) reasonable grounds to believe the data subject already has the Art 13(1)(a) and (c) information, (b) processing not likely to result in a high risk — with an unbracketed carve-out (complex processing, large amounts of data, Art 9/10 data; recital 36) — [Art 13(5)](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-5--article-13-5-information-obligations), [recital 36](../extracts/council/ST-14756-2026_recitals.md#recital-36--information-duties) | ST 13886/26 |
+| **SME / low-risk review (new Art 97(5a))** | — | **new point 16:** by *[six months after entry into force]* the Commission issues *"a dedicated report with recommendations on Chapter IV on controller and processor"*, on the proportionality of obligations for SMEs and non-commercial organisations with low-risk processing — [Art 97(5a)](../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-16--article-97-chapter-iv-report). No GDPR Art 30 change in this file (the Art 30(5) threshold runs through Omnibus IV) | ST 14532/26 |
+| **Third-country transfers (recital 40b)** | recital says the Art 49(1)(a)–(g) derogations need not be non-repetitive | narrowed to *"Article 49(1), points (d) and (f) to (g)"*; tax-administration exchanges *"even where those transfers are repetitive"* ("or systematic" dropped). Still no operative Art 49 amendment — [recital 40b](../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers) | ST 13886/26 |
+| **ePrivacy Art 5(3) consent-free purposes** | six purposes (a)–(f); refusal → no new request for "at least six months" | still (a)–(f), redrafted: (c) own audience measurement — data not *"shared with third parties or combined with data from third parties"*; (d) media audience measurement — *"pseudonymised after collection"* ("immediately" dropped), no tracking outside the measured service; (e) security for *"a service requested by the subscriber or user"*; (f) **contextual-advertising measurement** rewritten (content shown *"during an individual visit or on the basis of a single search query"*, no profiling). Refusal by ***"single-click button or equivalent means"***; **no new request for "at least four months"** (was six); recital 45 lists when a new request is allowed sooner — [Art 5(3)](../extracts/council/ST-14756-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent), [recital 44g](../extracts/council/ST-14756-2026_recitals.md#recital-44g--contextual-advertising-measurement), [recital 45](../extracts/council/ST-14756-2026_recitals.md#recital-45--repeated-consent-requests) | ST 13886/26 (whitelist, four months); ST 14532/26: unchanged |
+| **ePrivacy review (new Art 18 amendment)** | — | **new point 2c:** a Commission report on **privacy-enhancing technologies** *"no later than [12 months after the adoption of this Regulation]"* — [Art 18](../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2c--article-18-review-report), [recital 44](../extracts/council/ST-14756-2026_recitals.md#recital-44--single-framework-pets) | ST 13886/26 |
+| **EUDPR mirror** | Art 37(2)–(6) (terminal equipment) restored for EU institutions; Art 39 point struck | **Art 37 amendment struck in full again** (Art 37 EUDPR stays as in current law); the **Art 39 DPIA-lists amendment is live again**; Art 30a mirrors the Art 25a redraft; Arts 10, 14(5) and the research definition follow the GDPR changes — [Art 37](../extracts/council/ST-14756-2026_eudpr-art4.md#point-8--article-37-terminal-equipment-consent), [Art 39](../extracts/council/ST-14756-2026_eudpr-art4.md#point-9--article-39-dpia-lists), [Art 30a](../extracts/council/ST-14756-2026_eudpr-art4.md#point-6b--article-30a-pseudonymisation) | — |
+| **Data Act — trade secrets ("handbrake", Arts 4–5)** | Art 4(8) / 5(11): refusal where a "high risk" of unlawful acquisition persists despite the user's measures | **new points amending Art 4(6) and 5(9):** trade secrets *"shall be preserved and do not have to be disclosed, unless the data holder and the user have taken all necessary measures prior to the disclosure to preserve their confidentiality"*. **Art 4(8) / 5(11):** threshold lowered to a ***"significant risk"***, with the illustration *"trade secrets representing industrial manufacturing know-how"* for entities in the NIS2 Annex I and Annex II (points 3, 5a, 5d, 5e) sectors; refusals notified to the competent authority *"every 3 months"*; Commission guidelines extended to critical economic sectors, third-country disclosure and third-country control; recitals 12 and 14 shortened, **new recital 14a** — [Art 4(6)](../extracts/council/ST-14756-2026_dataact-art1.md#point-3--article-4-6), [Art 4(8)](../extracts/council/ST-14756-2026_dataact-art1.md#point-3a--article-4-8), [Art 5(9)](../extracts/council/ST-14756-2026_dataact-art1.md#point-4--article-5-9), [Art 5(11)](../extracts/council/ST-14756-2026_dataact-art1.md#point-4a--article-5-11), [recitals](../extracts/council/ST-14756-2026_recitals.md#recital-11-14--trade-secrets) | ST 13886/26 (Arts 4(6)/5(9), threshold, guidelines, recital 14a); ST 14532/26 ("industrial manufacturing know-how") |
+| **Data Act — public-sector data re-use (Chapter VIIc)** | Art 32la two request tracks with EU-level deadlines | Art 32la(2) deadlines apply *"Unless shorter time limits have been established in accordance with national law"*; the open-ended extension sentence in (2)(b) is gone; INSPIRE (Directive 2007/2/EC) added to Art 32v(2); Art 1(2)(f) (scope of Chapter VII) replaced — [Art 32la](../extracts/council/ST-14756-2026_dataact-art1.md#article-32la), [Art 32v](../extracts/council/ST-14756-2026_dataact-art1.md#article-32v), [Art 1](../extracts/council/ST-14756-2026_dataact-art1.md#point-1--article-1) | ST 13886/26 (Art 32la) |
+| **Data Act — switching and supervision (recitals)** | recital 17 "adapted" services; recital 26a lists Art 37(3) for deletion | recital 17 back to **"custom-made"** (operative Art 31 exemptions unchanged); recital 26a now matches the operative text (GDPR supervisory authorities monitor the Data Act as regards personal data; only Art 40(4)–(5) deleted) — [recital 17](../extracts/council/ST-14756-2026_recitals.md#recital-17--switching-adapted-services), [recital 26a](../extracts/council/ST-14756-2026_recitals.md#recital-26a--data-protection-supervisory-authorities) | — |
+| **Final provisions (Omnibus Arts 10–11)** | DGA Chapters I–II / Open Data Directive repealed after "[18 months]"; Art 11 gives ePrivacy Art 5(2) a 6-month application date | repeal deferred to ***"[24 months after the publication in the Official Journal]"***; the **Art 11 sentence on Art 5(2) is struck** — the ePrivacy changes are dated only by the Directive's own Art 17(3) (*"[24 months after the adoption of this Regulation]"*) — [Arts 10–11](../extracts/council/ST-14756-2026_final-art10-11.md#article-10-amendments-repeals-transitory), [ePrivacy Art 17](../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2b--article-17-transposition) | — |
+| **Cyber reporting (recitals only)** | — | operative Arts 6–9 unchanged; recitals 49, 54 and 55 reworded ("national entry point"; sector-specific adaptation of templates; data flows between authorities) — [text](../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point), [recital 54](../extracts/council/ST-14756-2026_recitals.md#recital-54--reporting-templates) | — |
+
+**Open brackets left in the mandate** (undecided in the source): Data Act Art 32i(10) (`[24 months …]`) and
+Art 49(2a) (`[date = entry into force plus 5 years]`); the repeal date in Omnibus Art 10(3); the Art 97(5a)
+report deadline; the ePrivacy dates in Arts 17(3) and 18; several cyber deadlines (Arts 23b–23c).
+
+**What the Council did *not* take up**, per the ST 14532/26 cover note and the Dutch government's 2 November
+letter: a sector-wide *presumption* of leak risk for trade secrets ("did not find broad support"); an
+**automated, centralised cookie-consent signal** (insufficient support — the one-click refusal plus the
+four-month rule is the substitute); deleting Art 88 bis or the Art 9 residual-data rule (insufficient support
+— both tightened instead). The Netherlands voted for the mandate with a declaration — see
+[`member-state-positions.md`](member-state-positions.md).
+
+**Source slips in the mandate** (transcribed as printed, flagged in the extracts): Art 25a(7) still refers to
+"paragraph 4" for the Board opinion that sits in (6); Art 5(11) reads "poses a significant of unlawful
+acquisition"; three consecutive Data Act points are numbered "4a"; recital label (44g) is printed twice;
+Annex II's heading cites a non-existent "Article 32ab(1)".
+
+**How earlier reports of the mandate held up:** EDRi's reading that an AI legitimate-interest article
+survives in the Council position **matches** (Art 88 bis); the Commission report on GDPR
+obligations for small businesses, reported secondhand before the vote (triage
+[#179](triage/2026-10-21-issue-179.md)), is **Art 97(5a)**; the 12-month review of privacy-enhancing
+technologies EDRi described is the **ePrivacy Art 18** report; the contextual-advertising measurement
+exemption is **Art 5(3)(f)**; the four-month re-prompt and the absence of a machine-readable consent signal
+are as reported.
 
 ## ST 12535/26 — the 3 September Irish Presidency compromise (Δ vs ST 10729/26)
 

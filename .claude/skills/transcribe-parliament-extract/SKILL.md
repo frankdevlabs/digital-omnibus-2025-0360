@@ -35,9 +35,10 @@ All paths below are relative to the **repo root**.
 
 ## Prerequisites
 
-```bash
-pip install pymupdf cffi   # same as transcribe-council-extract; render_pdf needs fitz
-```
+- `ep_amendments.py` (the amendment parser, below) needs only poppler's `pdftotext` — no Python packages.
+- `render_pdf.py` (page images for the spot-check) needs PyMuPDF: `pip install pymupdf cffi`, same as
+  `transcribe-council-extract`. On a machine without pip, unpack a manylinux PyMuPDF wheel into a directory
+  on `PYTHONPATH`, or cross-check against `pdftotext -layout` instead.
 
 ## The doceo bot-block (read before you fetch)
 
@@ -59,6 +60,31 @@ journalist's post) and **not** the operative text: **do not create an extract.**
 Register metadata only and set `pending_operative_text: true` (see
 `register-document` and `resolve-tracker-issue`), so the tracker re-surfaces it.
 
+## `ep_amendments.py` — parse the two-column amendment tables
+
+Reads the PDF's word boxes (`pdftotext -bbox`), splits the two columns at the table gutter and emits one
+guide-format block per amendment (heading, `<a id="amendment-N">`, Target, Action, both columns,
+Justification; Author on AM documents). For two-column amendment tables it **replaces the manual
+transcription in step 3** — never retype amendment text.
+
+```bash
+PA=.claude/skills/transcribe-parliament-extract/ep_amendments.py
+python3 $PA "<source.pdf>" --stats               # JSON: count, range, gaps, actions — compare with the cover/PDF
+python3 $PA "<source.pdf>" --sections --strict --out /tmp/body.md   # body with "## …" headings per part
+python3 $PA "<source.pdf>" --json                # parsed amendments (n, page, target, action, left, right)
+```
+
+`--first/--last` limit the page range. `--strict` exits 2 on a numbering gap, duplicate, empty Amendment
+column or missing target (exit 2 also when nothing parses; 3 = usage). What it does **not** do:
+- **No bold/italic.** EP emphasis marking is not reproduced; the two columns diff against each other.
+- **No header, short justification, procedure page or cross-references** — write those by hand (step 5).
+- **It can be wrong.** Always spot-check a sample against the PDF (first, last, a deletion, a new
+  provision, a long list, one with footnotes, one across a page break) with `render_pdf.py` or
+  `pdftotext -layout`.
+- **Run-on at the end of AD/PA documents.** The last amendment can swallow the annex / procedure / roll-call
+  pages that follow it (seen on JURI-AD-789142 Am 69 and IMCO-AD-789877 Am 113): cut it at the end of the
+  table and re-check its Action.
+
 ## Run — agent path (this is the workflow)
 
 1. Confirm the committed source exists: `ls sources/parliament/`. If it is not
@@ -72,9 +98,10 @@ Register metadata only and set `pending_operative_text: true` (see
      "sources/parliament/<DOC-ID>_<slug>_<date>.pdf" --pages 1,2
    ```
    Read the `/tmp/*.png` with the Read tool.
-3. **Render the amendment pages** and transcribe each amendment's two-column table
-   faithfully (Commission text + Amendment), plus its target reference and
-   *Justification*. Use `--crop` for dense tables.
+3. **Generate the amendment bodies with `ep_amendments.py`** (above) and spot-check them against
+   rendered pages. Only where the parser cannot be used (a non-tabular text), render the pages and
+   transcribe each amendment's two-column table faithfully (Commission text + Amendment), plus its
+   target reference and *Justification*. Use `--crop` for dense tables.
 4. **Read the matching `../commission/` (and `../council/`) anchors** for the same
    articles so you can cross-link and so the diff lines up.
 5. Write `extracts/parliament/<DOC-ID>_<short-desc>.md` per the guide: header
@@ -114,6 +141,7 @@ render + link-check steps still gate the result.
   here will mis-read clean two-column tables. Use `render_pdf.py`.
 
 ## Files used by this skill
+- `ep_amendments.py` — two-column amendment-table parser (poppler `pdftotext` only).
 - `../transcribe-council-extract/render_pdf.py` — render pages / crops to `/tmp`.
 - `../transcribe-council-extract/linkcheck.py` — internal link + `#anchor` checker.
 (There is intentionally no `pdf_changes.py` step — see above.)

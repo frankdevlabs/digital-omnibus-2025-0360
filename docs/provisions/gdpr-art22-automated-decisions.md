@@ -18,8 +18,11 @@ could be taken otherwise than by solely automated means", among other clarificat
 - → [Operative text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)
 
 ## Parliament (provisional)
-No committee amendment touches Art 22: neither the JURI (PE789.142) nor the IMCO (PE789.877) draft opinion
-tabled one, and the lead joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee decision"). On the
+No committee amendment touches Art 22: neither the JURI (PE789.142) nor the IMCO (PE789.877) opinion — as
+drafted or as adopted in November 2026
+([JURI extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md),
+[IMCO extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) — contains one, and the lead
+joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee decision"). On the
 merits Parliament is expected to side with the Council's de-escalation (the Council largely restored the
 current Art 22), but this is an expectation pending the joint report, not a tabled position.
 

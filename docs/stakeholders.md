@@ -56,7 +56,7 @@ Positions of regulators, civil society and industry. Links resolve via [`../sour
   settings to apply across all sites. This backs the **substance of the Art 88b** machine-readable-signal
   element the **Council deleted** in ST 10729/26 — putting the German **supervisory authority opposite
   the German _government_'s Council line** (DE pressed to delete Art 88b, WK 3736/26; noyb/Politico
-  reports), alongside IMCO, EDRi/noyb and German civil society (vzbv, Digitale Gesellschaft). *(The
+  reports), alongside the IMCO draft opinion, EDRi/noyb and German civil society (vzbv, Digitale Gesellschaft). *(The
   report argues in terms of binding consent signals / consent-managers; it does **not** cite "Art 88b"
   by number — that mapping is this repo's.)* → [fault-line #3](fault-lines.md);
   [provision](provisions/gdpr-art88a-88b-cookies.md); register:
@@ -146,8 +146,8 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   noyb's Bluesky thread, 2 Dec 2026 ([poll post](https://bsky.app/profile/noyb.eu/post/3n3oawymxmk2b) ·
   [petition post](https://bsky.app/profile/noyb.eu/post/3n3oax25gfk2b)). This targets the AI-training strand
   of [fault-line #2](fault-lines.md#2-legitimate-interest-for-ai-development-and-the-sensitive-data-carve-out)
-  ([provision](provisions/gdpr-art88c-ai-legitimate-interest.md)) — aligning civil society with the **IMCO**
-  (and Greens/Left/Renew-JURI) deletions of Art 88c and **opposite** the **industry lobby campaign** on the
+  ([provision](provisions/gdpr-art88c-ai-legitimate-interest.md)) — aligning civil society with the **IMCO draft-opinion**
+  (and Greens/Left/Renew-JURI) deletions of Art 88c (not carried into IMCO's adopted opinion, which is silent on the GDPR) and **opposite** the **industry lobby campaign** on the
   same file. Distinct from the #KillTheCookieBanner campaign above (which backs Art 88**b**, the cookie
   signal) and from the EDRi coalition-of-100 letter (19 Nov 2025).
 - **EDRi.** After the February compromise: *"A step back from the brink, the risks remain"* — welcomes

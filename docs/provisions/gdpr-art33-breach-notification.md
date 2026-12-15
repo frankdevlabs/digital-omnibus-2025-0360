@@ -20,6 +20,24 @@ point; EDPB common template + high-risk lists.
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
+> dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
+> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no amendment to GDPR Art
+> 33**. It amends only the Data Act (Article 1), NIS2 (Article 6) and P2B (new Article 9a, Article 10) parts of
+> the proposal; its
+> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". The EDPB-template changes (draft Am 108–109) and the
+> single-entry-point non-regression safeguard in a new Art 33(7a) (draft Am 110) — described below — were **not
+> carried over**
+> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion));
+> the text below is kept as the record of the 8 Jun 2026 **draft**. JURI's adopted opinion (PE789.142v02-00,
+> adopted 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) is likewise
+> data-acquis-only. IMCO's adopted single-entry-point amendments are on the NIS2 side only
+> ([Am 106](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)–[Am 109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-109);
+> see the [single-entry-point page](cyber-single-entry-point.md#parliament-imco-draft-opinion)). Neither opinion
+> is Parliament's position; the lead joint ITRE/LIBE committee vote has not happened.
+
 No joint ITRE/LIBE draft report yet, but the **IMCO draft opinion** strengthens the EDPB's role and adds a
 non-regression safeguard around the single entry point. (a) The EDPB shall **"prepare, make public and
 transmit"** the breach-notification template + high-risk list

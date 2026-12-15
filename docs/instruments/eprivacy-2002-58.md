@@ -20,6 +20,15 @@ The machine-readable consent **signals** article, by contrast, sits in the **GDP
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
+> dated 20 Nov 2026 — [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no
+> amendment to Article 5 of the proposal** (ePrivacy Directive): draft Am 122 has no counterpart
+> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion)).
+> Its [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". The paragraph below is kept as the record of the 8 Jun
+> 2026 **draft**.
+
 The Omnibus (its **Article 5, point 1**) deletes **ePrivacy Art 4** (security of processing). The **IMCO
 draft opinion** marks that amendment as **"deleted"**
 ([Am 122](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-122)) — i.e. it **opposes the

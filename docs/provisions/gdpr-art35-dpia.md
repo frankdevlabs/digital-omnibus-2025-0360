@@ -31,8 +31,10 @@ establishes and publishes its own national list** of operations requiring a DPIA
 
 ## Parliament (provisional)
 No committee amendment touches the Art 35 DPIA lists: neither the JURI (PE789.142) nor the IMCO (PE789.877)
-draft opinion tabled one, and the lead joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee
-decision"). Parliament is expected to support the EDPB-led list model — consistent with the centre-left's
+opinion — as drafted or as adopted in November 2026
+([JURI extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md),
+[IMCO extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) — contains one, and the lead
+joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee decision"). Parliament is expected to support the EDPB-led list model — consistent with the centre-left's
 pro-EDPB stance and with the EDPB-EDPS ask below — but this is an expectation pending the joint report, not a
 tabled position.
 

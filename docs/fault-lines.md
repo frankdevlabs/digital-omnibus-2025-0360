@@ -29,7 +29,10 @@ in [`provisions/`](provisions/).
 - **EDPB–EDPS:** strongly oppose any redefinition as inconsistent with CJEU case law, and would delete
   the Art 41a implementing-act power
   ([digest](advisory/edpb-edps-jo-2-2026.md#personal-data)).
-- **Parliament (committee opinions, provisional):** **IMCO** lines up with the Council/EDPB — it deletes
+- **Parliament (committee opinions, provisional):** **Update — adopted opinion (10 Nov 2026):** none of this survived. IMCO's
+  [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) has **no GDPR or
+  ePrivacy amendment** — outside its remit, expressly without endorsing the Commission text. What follows is
+  the rapporteur's **draft** line (8 Jun), kept for the record. **IMCO** lined up with the Council/EDPB — it deleted
   the Art 4(1) redefinition ([Am 98](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98))
   and the Commission's Art 41a pseudonymisation power
   ([Am 111](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-111)). JURI silent
@@ -76,7 +79,10 @@ in [`provisions/`](provisions/).
 - **EDPB–EDPS:** the standalone article is unnecessary (Opinion 28/2024 already covers AI LI); they would
   bound the Art 9(2)(k) carve-out to *incidental and residual* processing
   ([digest](advisory/edpb-edps-jo-2-2026.md#ai-legitimate-interest)).
-- **Parliament (committee opinions, provisional):** **IMCO goes further than the Council** — it deletes
+- **Parliament (committee opinions, provisional):** **Update — adopted opinion (10 Nov 2026):** none of this survived. IMCO's
+  [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) has **no GDPR or
+  ePrivacy amendment** — outside its remit, expressly without endorsing the Commission text. What follows is
+  the rapporteur's **draft** line (8 Jun), kept for the record. **IMCO went further than the Council** — it deleted
   the standalone Art 88c and recitals 30/31
   ([Am 121](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-121)) *and* deletes the
   Art 9(2)(k)/9(5) special-category carve-out and recital 33
@@ -91,8 +97,8 @@ in [`provisions/`](provisions/).
 - **Civil society:** a joint **People vs Big Tech / noyb / EDRi / ekō** campaign (petition + 6-country
   YouGov poll, **2 Dec 2026**) urges MEPs to **reject Art 88c** outright — polling **73–87%** of Europeans
   opposed to AI training on their personal data without prior consent (even with a later opt-out), and
-  **52–72%** distrustful of Big Tech to protect that data. This aligns civil society with the IMCO/JURI
-  deletions and sits **against** the industry lobby push to keep the AI legitimate-interest ground
+  **52–72%** distrustful of Big Tech to protect that data. This aligns civil society with the deletions tabled in Parliament
+  (IMCO draft opinion; Greens/Left/Renew amendments) and sits **against** the industry lobby push to keep the AI legitimate-interest ground
   (see [`stakeholders.md`](stakeholders.md)).
 - → [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md),
   [`provisions/gdpr-art9-special-categories-ai.md`](provisions/gdpr-art9-special-categories-ai.md)
@@ -120,7 +126,10 @@ in [`provisions/`](provisions/).
     **Now verified against the text (ST 12535/26 transcribed 14 Dec 2026):** Arts 88a/88b stay struck and
     ePrivacy Art 5(3) gains a new point (f) for contextual-advertising measurement plus a recast media
     audience-measurement point (d) — [operative text](../extracts/council/ST-12535-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent).
-- **Parliament (committee opinions, provisional):** **IMCO sits opposite France/industry on Art 88b** — it
+- **Parliament (committee opinions, provisional):** **Update — adopted opinion (10 Nov 2026):** none of this survived. IMCO's
+  [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) has **no GDPR or
+  ePrivacy amendment** — outside its remit, expressly without endorsing the Commission text. What follows is
+  the rapporteur's **draft** line (8 Jun), kept for the record. **IMCO sat opposite France/industry on Art 88b** — it
   **strengthens and broadens** the machine-readable-signal duty (tech-neutral "software to access online
   interfaces", drops the SME carve-out, accelerates the browser/OS duty 48 → 18 months, adds anti-dark-
   pattern + third-party-software duties)
@@ -176,7 +185,10 @@ in [`provisions/`](provisions/).
   intention* instead) and want Art 12(5) kept mirrored in Art 57(4)
   ([digest](advisory/edpb-edps-jo-2-2026.md#access-requests)); noyb's empirical "reality check" found
   83.5% of access requests already go unanswered or are answered incompletely.
-- **Parliament (committee opinions, provisional):** **IMCO pushes the opposite way to the Commission/
+- **Parliament (committee opinions, provisional):** **Update — adopted opinion (10 Nov 2026):** none of this survived. IMCO's
+  [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) has **no GDPR or
+  ePrivacy amendment** — outside its remit, expressly without endorsing the Commission text. What follows is
+  the rapporteur's **draft** line (8 Jun), kept for the record. **IMCO pushed the opposite way to the Commission/
   Council** — it removes the abuse-of-rights restriction entirely (deletes the added ground, the fee and
   refusal options and the burden clause) and adds an anti-circumvention / anti-dark-pattern duty inspired
   by DMA Art 13 ([Am 103–107](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-103)).
@@ -210,12 +222,15 @@ in [`provisions/`](provisions/).
 
 ## Secondary tensions
 - **Single-entry point** architecture and ENISA resourcing (broadly supported, but operational doubts);
-  **IMCO** adds a non-regression safeguard that the single entry point must not lower protection or limit
-  supervisory powers ([Am 110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110))
+  the **IMCO draft** added a non-regression safeguard that the single entry point must not lower protection or limit
+  supervisory powers ([draft Am 110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110)) — not carried
+  over; the adopted opinion instead amends the NIS2 side (guidance, confirmation of submission, mandatory
+  single notification, common template: [Am 106–109](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106))
   → [`provisions/cyber-single-entry-point.md`](provisions/cyber-single-entry-point.md).
 - **Repeal scope** of the data acquis — P2B is only **partially** amended in the May text, and
   data-altruism provisions (DGA) attract Member State defence. **Both Parliament committees (JURI + IMCO)
-  oppose the P2B repeal** and largely reverse the data-acquis deregulation (smart contracts, cloud
-  switching, DGA registration/neutrality) — the strand where the committee drafts concentrate
+  oppose the P2B repeal** — confirmed in both adopted opinions (Nov 2026) — and push back on the data-acquis
+  deregulation (smart contracts and cloud switching: kept in amended form rather than struck outright; DGA
+  registration/neutrality) — the strand where the committee drafts concentrate
   ([what-changed: data acquis](what-changed.md#data-acquis-data-act-20232854--dga--parliament-committee-focus))
   → [`provisions/final-repeals-p2b.md`](provisions/final-repeals-p2b.md).

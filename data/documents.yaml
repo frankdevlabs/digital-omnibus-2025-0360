@@ -206,6 +206,52 @@ documents:
     local: sources/council/ST-9547-2026_council-presidency-compromise_2026-05-21.pdf
     notes: Superseded by ST 10729/26 (22 Jun 2026). For AGS 27 May 2026. PDF committed; operative text in extracts/council/.
 
+  - id: ST-10677-2026
+    title: "Presidency revised compromise text (Cyprus Presidency) — interim text ahead of the 26 June 2026 Coreper"
+    body: Council
+    date: 2026-06-18
+    limite: true
+    access: public-via-register   # LIMITE marking on the document; the register copy downloads (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/ST-10677-2026-INIT/en/pdf
+    local: sources/council/ST-10677-2026_council-presidency-compromise_2026-06-18.pdf
+    notes: >-
+      Interim Cyprus Presidency compromise (General Secretariat -> Delegations, 18 Jun 2026, 151 pp),
+      issued after the AGS meeting of 15 Jun "to facilitate their preparation" of the 26 Jun Coreper;
+      changes vs the previous compromise (ST 10426/26, not held) are underlined. The cover announces the
+      Coreper note for 22 Jun — that is ST 10729/26, the mandate wrapper that was never put to Coreper.
+      ST 10677/26 is the text the Irish Presidency built on: the July 2026 delegation-comments round
+      (WK 11020/26) and the redlines of ST 12535/26 both target it. Register copy committed for offline
+      diffing; no separate extract (the 22 Jun ST 10729/26 extracts carry the same compromise).
+
+  - id: WK-11020-2026
+    title: "Delegations' written comments and drafting suggestions on the Presidency revised compromise text ST 10677/26 — INIT + ADD 1–7"
+    body: Council
+    date: 2026-07-31
+    limite: true
+    access: public-via-register   # LIMITE working documents; all eight parts download from the register (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/WK-11020-2026-INIT/en/pdf
+    mirror: https://noyb.eu/sites/default/files/2026-09/Omnibus_VII_-_comments_by_DE.pdf   # noyb copy of ADD 4 (DE, Art 88c) only
+    local_init: sources/council/WK-11020-2026-INIT_delegation-comments-st10677_2026-07-31.pdf
+    local_add1: sources/council/WK-11020-2026-ADD1_delegation-comments-be_2026-07-31.pdf
+    local_add2: sources/council/WK-11020-2026-ADD2_delegation-comments-el_2026-07-31.pdf
+    local_add3: sources/council/WK-11020-2026-ADD3_delegation-comments-de-pt_2026-08-17.pdf
+    local_add4: sources/council/WK-11020-2026-ADD4_delegation-comments-de-art88c_2026-08-17.pdf
+    local_add5: sources/council/WK-11020-2026-ADD5_delegation-comments-se_2026-08-19.pdf
+    local_add6: sources/council/WK-11020-2026-ADD6_delegation-comments-be_2026-08-24.pdf
+    local_add7: sources/council/WK-11020-2026-ADD7_delegation-comments-de_2026-08-24.pdf
+    lead_source: >-
+      L. Montezuma (Bluesky, T3-01, 19 Aug 2026 — screenshots of the cover note, triage #148) and noyb
+      (article of 21 Sep 2026, which published ADD 4). The committed PDFs are the Council-register copies.
+    notes: >-
+      "Omnibus VII (Digital): Written comments and drafting suggestions from Member States on the Presidency
+      revised compromise text" — working documents for the Antici Group (Simplification), comment deadline
+      28 Jul 2026, on ST 10677/26 (the last Cyprus compromise). INIT (31 Jul, 353 pp): CZ, DK, EE, EL, ES,
+      FR, IT, LV, LU, HU, NL, AT, PL, SI, SK, FI in one consolidated table. ADD 1 (31 Jul, BE), ADD 2
+      (31 Jul, EL), ADD 3 (17 Aug, DE + PT), ADD 4 (17 Aug, DE free-format redraft of the AI
+      legitimate-interest article "Art 88c"), ADD 5 (19 Aug, SE), ADD 6 (24 Aug, BE), ADD 7 (24 Aug, DE).
+      Replaces the "screenshot-only lead" of triage #148. Per-delegation summary in
+      docs/member-state-positions.md.
+
   - id: ST-10729-2026
     title: "Mandate for negotiations with the European Parliament (Presidency compromise — GDPR, ePrivacy/cookies, EUDPR, P2B, Data Act, cyber)"
     body: Council
@@ -226,7 +272,7 @@ documents:
       The Cyprus Presidency's mandate for trilogue negotiations (General Secretariat -> Permanent
       Representatives Committee, 22 Jun 2026), to be confirmed at Coreper-II — the realisation of the
       milestone flagged in STATUS.md. Fifth and latest Presidency compromise, superseding ST 9547/26
-      (21 May) and consolidating the interim ST 10677/26 (18 Jun, not held in the repo). Per the
+      (21 May) and consolidating the interim ST 10677/26 (18 Jun; register copy held since Dec 2026). Per the
       Presidency NOTE it amends fourteen GDPR articles; the Annex redlines mark changes vs the
       Commission proposal (bold/strikethrough) and vs ST 10677/26 (underline). Headline new item: a
       slight amendment to GDPR Article 49 plus an interpretive recital 40b (NOTE ¶13 calls it 40a)
@@ -264,9 +310,104 @@ documents:
       templates move to EDPB proposal + Commission implementing act; ePrivacy Art 5(3) gains media
       audience-measurement and contextual-advertising-measurement exceptions; EUDPR Art 37(2)-(6) restored;
       Data Act Art 32la split into open-data and protected-data tracks, Art 37(3) restored. Superseded by
-      the Presidency compromise of 19 Oct (ST 14532/26) and the Council mandate ST 14756/26 (22 Oct 2026).
+      ST 13112/26 (21 Sep), the Coreper notes ST 13886/26 (2/5 Oct) and ST 14532/26 (19 Oct), and the
+      Council mandate ST 14756/26 (22 Oct 2026).
       Operative text in extracts/council/ST-12535-2026_* (eight files); change analysis in
       docs/what-changed.md.
+
+  - id: ST-13112-2026
+    title: "Presidency revised compromise text (Irish Presidency, second) — Digital Omnibus, in view of the AGS meeting of 25 September 2026"
+    body: Council
+    date: 2026-09-21
+    limite: true
+    access: public-via-register   # LIMITE marking on the document; the register copy downloads (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/ST-13112-2026-INIT/en/pdf
+    local: sources/council/ST-13112-2026_council-presidency-compromise_2026-09-21.pdf
+    notes: >-
+      Second Irish Presidency compromise (General Secretariat -> Delegations, 21 Sep 2026, 158 pp), for the
+      Antici Group (Simplification) of 25 Sep 2026. Redlined against the Commission proposal
+      (bold/strikethrough) and against ST 12535/26 (bold underlined). Interim text between ST 12535/26
+      (3 Sep) and the Coreper notes ST 13886/26 (2/5 Oct) and ST 14532/26 (19 Oct). Register copy committed
+      for offline diffing; no separate extract — the repo transcribes ST 12535/26 and the mandate
+      ST 14756/26 and diffs those two (docs/what-changed.md).
+
+  - id: ST-13886-2026
+    title: "Coreper note — Mandate for negotiations with the European Parliament (Irish Presidency compromise for the 7 October 2026 Coreper) — INIT + REV 1"
+    body: Council
+    date: 2026-10-05
+    limite: true
+    access: public-via-register   # LIMITE marking on the documents; both register copies download (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/ST-13886-2026-REV-1/en/pdf
+    register_init: https://data.consilium.europa.eu/doc/document/ST-13886-2026-INIT/en/pdf
+    local_init: sources/council/ST-13886-2026_council-presidency-compromise_2026-10-02.pdf
+    local: sources/council/ST-13886-1-26-REV1_council-presidency-compromise_2026-10-05.pdf
+    notes: >-
+      First Coreper note asking for the mandate (General Secretariat -> Permanent Representatives
+      Committee; INIT 2 Oct 2026, REV 1 = ST 13886/1/26 REV 1 of 5 Oct 2026, 163 pp each). Redlined against
+      the Commission proposal (bold/strikethrough), against ST 13112/26 of 21 Sep (underlined), and — in
+      REV 1 — against the INIT (yellow highlight). The cover note records the Presidency's changes after
+      the AGS of 25 Sep: Data Act — recital 14 aligned, Art 32la time limits, the trade-secrets
+      "handbrake" strengthened (Arts 4(6)/5(9) disclosure only once all necessary confidentiality measures
+      are taken; Arts 4(8)/5(11) risk threshold lowered; Commission guidelines with the EDIB on critical
+      sectors and third-country control; new recital 14a); ePrivacy — the consent-free "whitelist"
+      clarified (audience measurement), a new purpose for measuring contextual advertising, a Commission
+      review of privacy-enhancing technologies, and the no-re-ask period after a refusal set at "at least
+      four months"; GDPR — the AI article gains an explicit reference to the right to object and its
+      recital covers legitimate interest and public-interest grounds for public authorities, the
+      'scientific research' definition regains the commercial-interest sentence, the Art 13 exemption is
+      streamlined, the third-country-transfer recital (tax administrations) is clarified, and Art 25a
+      (pseudonymisation) gets a security-measures reference. Coreper discussed it on 7 Oct 2026 and the
+      Presidency allowed more time for consultations (per ST 14532/26). Register copies committed for
+      offline diffing; no separate extract.
+
+  - id: ST-14532-2026
+    title: "Coreper note — Mandate for negotiations with the European Parliament (final Irish Presidency compromise for the 21 October 2026 Coreper)"
+    body: Council
+    date: 2026-10-19
+    limite: true
+    access: public-via-register   # LIMITE marking on the document; the register copy downloads (HTTP 200, checked 2026-12-14)
+    register: https://data.consilium.europa.eu/doc/document/ST-14532-2026-INIT/en/pdf
+    local: sources/council/ST-14532-2026_council-presidency-compromise_2026-10-19.pdf
+    notes: >-
+      The Coreper note on which the mandate was agreed (General Secretariat -> Permanent Representatives
+      Committee, 19 Oct 2026, 166 pp; SIMPL 229, CODEC 1914). Redlined against the Commission proposal
+      (bold/strikethrough) and against the 5 Oct text ST 13886/1/26 REV 1 (underlined). Its cover note is
+      the primary state-of-play record: AGS meetings on 16 Jan, 13 Feb, 27 Feb, 24 Apr, 8 May, 27 May,
+      15 Jun, 16 Jul, 11 Sep and 25 Sep 2026; Coreper guidance on 8 Jun (trade secrets, the automated
+      centralised cookie-consent signal, flexibility for the national entry point); Coreper discussion on
+      7 Oct, after which the Presidency allowed more time for consultations, in particular on trade
+      secrets. Main changes vs the 5 Oct text: (i) Data Act Art 4(8) (mirrored in Art 5(11)) refers to
+      trade secrets "representing industrial manufacturing know-how" for entities in the NIS2 Annex I and
+      Annex II (points 3, 5a, 5d, 5e) sectors, and the Commission guidelines mention critical economic
+      sectors and third-country disclosure risk — a presumption of leak risk for certain sectors did not
+      find broad support; (ii) GDPR Art 97: a dedicated Commission report and recommendation on Chapter IV
+      (proportionality for SMEs and non-commercial organisations with low-risk processing). Cookie rules
+      maintained unchanged. Agreed by Coreper on 21 Oct 2026 and issued publicly as ST 14756/26. Register
+      copy committed for offline diffing; no separate extract (the operative text is transcribed from
+      ST 14756/26).
+
+  - id: ST-14756-2026
+    title: "Mandate for negotiations with the European Parliament — Digital Omnibus (Council position as agreed by Coreper on 21 October 2026)"
+    body: Council
+    date: 2026-10-22
+    limite: false
+    access: public
+    register: https://data.consilium.europa.eu/doc/document/ST-14756-2026-INIT/en/pdf
+    local: sources/council/ST-14756-2026_council-negotiating-mandate_2026-10-22.pdf
+    lead_source: >-
+      Tweede Kamer feed (kamerstuk 22112-4477, "Raadscompromis Omnibus Digitaal oktober 2026", triage #186)
+      and the EP Legislative Train (edition 20 Nov 2026); the document itself is public on the Council
+      register.
+    notes: >-
+      THE COUNCIL'S NEGOTIATING MANDATE (Outcome of proceedings, General Secretariat -> Delegations,
+      Brussels 22 Oct 2026, 179 pp; SIMPL 235, CODEC 1945): the "Mandate for negotiations with the European
+      Parliament" "as agreed by the Permanent Representatives Committee at its meeting on 21 October 2026".
+      Public (not LIMITE). Single redline — changes compared to the Commission proposal in bold, deletions
+      in strikethrough; previous document ST 14532/26. This is the Council side of the future trilogue and
+      the repo's baseline Council text. Operative text in extracts/council/ST-14756-2026_* (eight files);
+      delta vs ST 12535/26 in docs/what-changed.md. Tooling note: because partly-struck lines carry both
+      retained and deleted words, the span-level pdf_changes.py dump drops words on this PDF — the extracts
+      were checked against a character-level dump.
 
   - id: CM-2918-2026
     title: "AGS meeting agenda (exchange of views on ST 9547/26)"
@@ -957,6 +1098,39 @@ documents:
       national WETSVOORSTEL in preparation concentrates cookie/online-tracking supervision at the Autoriteit
       Persoonsgegevens (AP). Substance routed to docs/member-state-positions.md (Netherlands section).
       Fetchable (no WAF); committed for offline diffing.
+
+  - id: NL-KAMERBRIEF-2026-11-02
+    title: "Netherlands government Kamerbrief 'Raadscompromis Omnibus Digitaal oktober 2026' (kamerstuk 22 112, nr. 4477) + Beslisnota"
+    body: Netherlands
+    date: 2026-11-02
+    limite: false
+    access: public-via-national-parliament
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D54946
+    url_beslisnota: https://www.tweedekamer.nl/downloads/document?id=2026D54947
+    local: sources/member-states/NL-KAMERBRIEF-2026-11-02_raadscompromis-omnibus-digitaal_2026-11-02.docx
+    local_beslisnota: sources/member-states/NL-KAMERBRIEF-2026-11-02_beslisnota_2026-11-02.pdf
+    lead_source: >-
+      Tweede Kamer search feed (watchlist T1-16) — listed in tracker issue #186
+      (docs/triage/2026-11-10-issue-186.md) as "Raadscompromis Omnibus Digitaal oktober 2026".
+    notes: >-
+      NL cabinet letter to the Tweede Kamer, 2 Nov 2026 (kamerstuk 22 112, nr. 4477; document id 2026D54946;
+      Beslisnota 2026D54947 dated 26 Oct), from Staatssecretaris W.J.M. Aerdts (Economische Zaken en
+      Klimaat) and Staatssecretaris K.T. van Bruggen (Justitie en Veiligheid), mede namens the minister and
+      staatssecretaris of BZK. PRIMARY national-government confirmation that the Council mandate was adopted
+      at Coreper II on 21 Oct 2026 and that the Netherlands AGREED to it ("ingestemd met het mandaat"), with
+      a DECLARATION that the omnibus must not reduce the GDPR level of protection and that the existing
+      legitimate-interest conditions apply in full in the AI context (implements the motie
+      Kathmann/Dassen). Gives the cabinet's appraisal per strand: Data Act (critical of the cloud-switching
+      exemptions — insufficient support to delete them; trade-secrets compromise keeps the balance); GDPR
+      (Commission power to define personal data deleted; insufficient support to delete the AI
+      legitimate-interest article "88 bis" or the residual special-categories rule, both tightened on NL
+      proposals; Art 25a pseudonymisation aligned with CJEU case law; no substantive change to Art 22;
+      "abusive intention" for access requests); ePrivacy (automated consent signals lacked support; one-click
+      refusal + four-month no-re-ask; exemptions extended); incident reporting (national structures kept +
+      EU information point + national entry point); P2B (essential parts retained). Expects the EP to fix
+      its position "in maart" (2027), trilogues thereafter. An identical letter went to the Eerste Kamer.
+      Substance routed to docs/member-state-positions.md (Netherlands section). Fetchable (no WAF);
+      committed for offline diffing.
 
   - id: ah-tk-20252026-792
     title: "Kamervragen (lid Kathmann) over het slopen van de privacybescherming in de nieuwe Europese Omnibus-wetgeving — antwoord"

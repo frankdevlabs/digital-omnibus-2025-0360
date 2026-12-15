@@ -22,6 +22,26 @@ Art 9(1) prohibits processing special categories; Art 9(2)(a)–(j) exhaustive d
 - → [Operative text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Art 9(2)(k)** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories)): *"incidental processing of residual
+  data, where not intended by the controller, in the context of the development and technical operation of an
+  AI system … or an AI model"*, subject to Art 9(5).
+- **Art 9(5) — avoid, erase, protect:** measures to avoid collecting special-category data; where such data are
+  found *"incidentally and residually"* in datasets, erase them without undue delay; if erasure is technically
+  impossible or requires *"manifestly disproportionate effort"*, protect the data from further processing, from
+  use to produce outputs and from disclosure.
+- **Art 9(2)(l) — biometric verification:** allowed where *"necessary"* to confirm identity and the biometric
+  data or the means for one-to-one verification are under the data subject's sole control, with safeguards in
+  Union or Member State law.
+- [Recital 33](../../extracts/council/ST-14756-2026_recitals.md#recital-33--ai-special-categories) and [recital 34](../../extracts/council/ST-14756-2026_recitals.md#recital-34--biometric-verification)
+  are aligned. Against the 3 September text the wording is tightened ("incidental … not intended";
+  "manifestly" back).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -76,6 +96,13 @@ preserved and the Recital 34 "not likely to create significant risks" line remov
   Surfaced via a Tier-3 Bluesky signal ([triage #110](../triage/2026-07-15-issue-110.md)).
 
 ## Status
+**Update — Council mandate (21 October 2026).** Retained in the mandate, with the avoid–erase–protect sequence
+and a "manifestly disproportionate effort" fallback. Deleting the rule did not find enough support in the
+Council. The joint ITRE/LIBE draft report amends the biometric limb (Art 9(2)(l)); the lead committees have not
+voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **Retained on a tightening trajectory.** Less contested than Art 88c, but the boundary between
 "incidental/residual" and "necessary" sensitive-data processing will be litigated in trilogue.
 

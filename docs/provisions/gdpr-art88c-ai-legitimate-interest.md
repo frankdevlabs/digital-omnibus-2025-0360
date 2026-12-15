@@ -22,6 +22,26 @@ the three-part balancing test), per EDPB **Opinion 28/2024**.
 - → [Recital 33a operative text](../../extracts/council/ST-9547-2026_recitals.md#recital-33a-ai-legitimate-interest)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **An operative article is back.** The Commission's Art 88c returns as **"Article 88 bis"**
+  ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing)) — the May text described above had deleted it; the
+  3 September text restored it.
+- **(1)** Processing for the development and operation of an AI system or model *"may be carried out for a
+  legitimate interest of the controller or a third party in accordance with Article 6(1)(f)"*.
+  **(2)** The controller must still choose an appropriate lawful ground. **(3)** Whatever the ground, the
+  processing is subject to appropriate measures and safeguards *"in accordance with this Regulation, including
+  the right to object under Article 21"*.
+- **Struck from the Commission text:** the necessity limb, the consent carve-out, the child clause, the
+  enumerated safeguards and the *unconditional* right to object.
+- [Recital 33a](../../extracts/council/ST-14756-2026_recitals.md#recital-33a-ai-legitimate-interest): developing or operating AI *"does not in itself
+  constitute a legitimate interest"*; Art 6(1)(f) *"is to be assessed on a case-by-case basis"*; public
+  authorities are pointed to Art 6(1)(e).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -58,6 +78,15 @@ measures, and **define "operation"** of an AI system (¶41–45).
 → [JO 2/2026 digest: AI legitimate interest](../advisory/edpb-edps-jo-2-2026.md#ai-legitimate-interest)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council has reversed its May position: the mandate contains
+an AI legitimate-interest article, in a form that adds little to ordinary Art 6(1)(f) (case-by-case balancing,
+ordinary right to object). The Netherlands voted for the mandate with a declaration on this point ([member-state
+positions](../member-state-positions.md#nl-kamerbrief-2026-11-02)). Deleting the article did not find enough
+support in the Council. IMCO's adopted opinion is silent on the GDPR (its draft had deleted Art 88c); the lead
+committees have not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **Major battle.** The Council removed the operative article but kept the interpretive recital; the
 Parliament may seek to delete even the recital, or conversely industry may seek to re-elevate it to an
 article. Net practical effect today: rely on **ordinary Art 6(1)(f) + Opinion 28/2024**, not on Art 88c.

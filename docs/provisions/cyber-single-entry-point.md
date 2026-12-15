@@ -21,6 +21,24 @@ DORA, CER and eIDAS. Application 18 months (extendable to 24).
 - → [Operative text](../../extracts/council/ST-9547-2026_cyber-art6-9.md)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Two tiers, as before.** An ENISA *incident reporting information point* that informs and directs
+  ([NIS2 Art 23a](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23a-information-point)) and Member-State-run **national entry points** that
+  receive the reports ([Art 23b](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point)).
+- **Channel wording differs by instrument.** NIS2 Arts 23(1) and 30(1): reports go *"via"* the national entry
+  point; eIDAS: notifications *"shall be supported through"* it; DORA, CER and GDPR Art 33(1): *"with the
+  support of"* it.
+- **Dates** ([Omnibus Art 11](../../extracts/council/ST-14756-2026_final-art10-11.md#article-10-amendments-repeals-transitory)): the institutional build-out applies
+  **18 months** after entry into force, the duty to report through the national entry point **30 months** after.
+  Several deadlines inside Arts 23b–23c are still in square brackets.
+- Between the 3 September compromise and the mandate only recitals 49, 54 and 55 were reworded
+  ([recital 54](../../extracts/council/ST-14756-2026_recitals.md#recital-54--reporting-templates)); the operative Articles 6–9 did not move.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026).** IMCO's adopted opinion (PE789.877v02-00, cover dated 20 Nov 2026;
 > 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -84,6 +102,13 @@ harmonisation** with the shorter NIS2/DORA/eIDAS/CER deadlines (¶79).
 - → [`../member-state-positions.md`](../member-state-positions.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council position is now fixed in the mandate: two-tier
+architecture, 18-month build-out, 30-month reporting switch-over. On the Parliament side IMCO's adopted opinion
+amends the NIS2 part (guidance, a confirmation of submission, a common notification template); the lead
+committees have not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **Likely consensus.** Priority workstream for financial institutions: map current GDPR/NIS2/DORA reporting
 channels to the future national entry point; note the 30-month horizon and the fallback (alternative means
 where the entry point is technically unavailable).

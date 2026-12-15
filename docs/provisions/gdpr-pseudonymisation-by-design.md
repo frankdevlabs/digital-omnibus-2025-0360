@@ -39,6 +39,28 @@ data effectively prevents re-identification — the Commission, or the EDPB.
   [point 7a (Art 25)](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7a--article-25-data-protection-by-design-and-by-default)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **The article is now numbered 25a** (Art 29a in the May text) and has seven paragraphs
+  ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation)).
+- **(1)** Controllers and processors *may* pseudonymise; doing so is *"subject to appropriate technical and
+  organisational measures, including security measures"*. **(2)** Pseudonymised data *"shall not be considered
+  personal data for third party if that third party is unable to identify the natural person"*. **(3)** If a
+  third party passes the data to another third party that has or can obtain the means to identify, both the
+  transfer and the later processing are processing of personal data. **(4)** For a processor the data remain
+  personal. **(5)** Identifiability: *"all the means reasonably likely to be used"*.
+  **(6)–(7)** An EDPB opinion under Art 64(2) on pseudonymisation and anonymisation, requested within six
+  months.
+- The sentence *"A natural person is not identifiable where the likelihood of identification is insignificant
+  in practice"* (3 September text) has left the article; a hedged version sits in
+  [recital 27b](../../extracts/council/ST-14756-2026_recitals.md#recital-27a--27b-pseudonymisation).
+- **Art 25** binds *"the controller and the processor"* and refers to the Art 35 lists. The Commission's
+  Art 41a implementing power is not in the text.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -82,6 +104,14 @@ data may be treated as anonymised for other entities, as important for AI traini
 safeguards (i.e. closer to the Commission's original Art 41a route). → [digest](../advisory/eesc-int1108.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council has gone beyond a procedural EDPB opinion: Art 25a
+now states in the enacting terms when pseudonymised data are not personal for a third party, alongside an EDPB
+opinion under Art 64(2). This is where the dropped Art 4(1) redefinition partly returns. According to the Dutch
+government a group of Member States insisted on the article ([member-state
+positions](../member-state-positions.md#nl-kamerbrief-2026-11-02)).
+
+*Assessment before the mandate, kept for the record:*
+
 **Re-cast, not settled.** The Council's EDPB-opinion mechanism aligns with the EDPB–EDPS; but the *form* is
 contested from two sides — PL wants the Commission's Art 41a implementing power kept, and FR wants the EDPB
 output to be a **binding opinion**, not soft guidance.

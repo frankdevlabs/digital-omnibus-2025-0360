@@ -38,6 +38,27 @@ A point-for-point mirror of the [GDPR (Article 3) amendments](../../extracts/com
   cookie regime kept in ePrivacy, Art 22 restored, EDPB-led lists/templates).
 - → [Council GDPR text (the parent track)](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md)
 
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **The operative mirror is back.** Omnibus Article 4 again amends the EUDPR article by article (restored in
+  ST 10729/26 after the May text had deferred alignment to a later act): the research definition
+  ([Art 3](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-1--article-3-definitions)), purpose limitation, the AI residual-data rule
+  ([Art 10](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-3--article-10-special-categories)), abusive access requests
+  ([Art 14(5)](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-4--article-14-requests)), automated decisions
+  ([Art 24](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-6--article-24-automated-decisions)), data protection by design (Art 27), a new
+  **Art 30a** on pseudonymisation mirroring GDPR Art 25a ([text](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-6b--article-30a-pseudonymisation))
+  and breach notification to the EDPS ([Art 34(1)](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-7--article-34-breach-notification)).
+- **Art 39 is amended** ([text](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-9--article-39-dpia-lists)): the EDPB lists, template and methodology
+  under GDPR Art 35 *"should apply"* to EU institutions; Art 39(5) and (6) are deleted. This point was struck
+  in the 3 September text and is live again.
+- **Not mirrored:** the **Art 37** amendment (terminal-equipment consent) is struck in full, so Art 37 EUDPR
+  stays as in current law ([text](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-8--article-37-terminal-equipment-consent)); the Commission's new
+  Art 45a is struck ([text](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-10--article-45a-deleted)).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament (provisional)
 No committee amendment touches the EUDPR mirror (Omnibus Art 4): neither the JURI (PE789.142) nor the IMCO
 (PE789.877) opinion — as drafted or as adopted in November 2026
@@ -65,6 +86,13 @@ coherence, and recommends **including the EUDPR among the acts for which the sin
 (today the ECB still reports breaches to the EDPS via the EUDPR channel). → [digest](../advisory/ecb-con-2026-9.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** No longer in limbo on the Council side: the mandate carries an
+operative EUDPR mirror, minus the terminal-equipment article (Art 37) and the Commission's Art 45a. The
+GDPR/EUDPR coherence gap described below is closed for everything except terminal equipment. The joint ITRE/LIBE
+draft report also carries EUDPR amendments; the lead committees have not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **In limbo.** The Commission proposed a full EUDPR mirror; the Council dropped the operative article and
 deferred alignment, opening a temporary GDPR/EUDPR coherence gap that the ECB (parallel amendment; EUDPR in
 the SEP) and the EDPB–EDPS (Art 39; Art 34(1); Art 15(4)) want closed.

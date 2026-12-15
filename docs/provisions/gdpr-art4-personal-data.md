@@ -24,6 +24,25 @@ criteria, with an EDPB opinion. Recitals 27a/27b. Cites CJEU *EDPS v SRB* (C-413
   for the mechanics of new Art 29a and Art 25.
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **The redefinition stays deleted** ([point 1](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)): the Commission's
+  sentences making personal data relative to the entity holding it are struck, so Art 4(1) is unchanged from
+  current law. The cookie-related definitions (32)–(37) are struck too; only the scientific-research
+  definition (38) is added.
+- **The identifiability question moved to a new Art 25a** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation)):
+  pseudonymised data *"shall not be considered personal data for third party if that third party is unable to
+  identify the natural person"*; passing the data on to someone who can identify is processing of personal
+  data; for the controller and its processor the data remain personal. Detail on the
+  [pseudonymisation page](gdpr-pseudonymisation-by-design.md).
+- [Recital 27b](../../extracts/council/ST-14756-2026_recitals.md#recital-27a--27b-pseudonymisation) carries the test: a third party is not considered to
+  have the means to identify *"if the likelihood of identification appears in reality to be insignificant"*
+  (impossibility, disproportionate effort or a legal prohibition).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -88,6 +107,12 @@ addresses) and sits alongside **EDPS v SRB** (C-413/23 P), the case law the Art 
 codify. Surfaced via Bluesky (`T3-01`, 29 Sep 2026, with the OJ notice screenshot) — [triage #163](../triage/2026-09-30-issue-163.md).
 
 ## Status
+**Update — Council mandate (21 October 2026).** Art 4(1) itself is safe in the Council mandate, but a relative
+reading returns in narrower form through Art 25a for pseudonymised data in the hands of third parties. That
+article, not Art 4, is where the argument now sits.
+
+*Assessment before the mandate, kept for the record:*
+
 **Council has dropped it.** Likely cross-institutional consensus *not* to redefine. Watch for any attempt
 to reintroduce a softer Art 4 clarification under the Irish Presidency or by industry amendment. The
 absolute-vs-relative identifiability question also sits before the CJEU in **C-654/25** (above).

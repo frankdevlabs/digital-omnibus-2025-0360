@@ -213,6 +213,24 @@ gh issue comment <n> --body "Triage plan drafted: <PR link>."
 All plan PRs share the single `docs/triage/` folder. The `plan-drafted` label is what makes
 the cron loop and `--list` skip already-handled issues, so always apply it on `--pr`/`--fix`.
 
+## After the PR — auto-merge, and merging by hand
+
+Right after each `--fix` run the cron calls `~/law-tracker/lib/automerge_triage.py <repo> <n>`. It
+squash-merges the PR (title `<PR title> (#<pr>)`), closes the issue and deletes the branch **only if** every
+changed file is in the low-risk allowlist — `docs/triage/*`, `docs/stakeholders.md`, `docs/fault-lines.md` —
+and GitHub reports the PR mergeable with no failed check. Anything touching `extracts/`, `sources/`, `data/`,
+`STATUS.md`, `TIMELINE.md` or `docs/provisions/` stays a draft for a human. So: when a flag is noise or only
+adds a stakeholder / fault-line note, keep the `--fix` edits inside the allowlist and the PR lands by itself;
+do not pad such a PR with a `STATUS.md` or `TIMELINE.md` line it does not need.
+
+Merging a held PR by hand: `gh pr edit` and `gh pr view` fail on this repo (Projects-classic GraphQL
+deprecation), so use REST — `gh api -X PUT repos/<owner>/<repo>/pulls/<pr>/merge -f merge_method=squash
+-f commit_title="triage: … (#<pr>)"`, then `gh api -X PATCH repos/<owner>/<repo>/issues/<n> -f state=closed`
+and `gh api -X DELETE repos/<owner>/<repo>/git/refs/heads/<branch>`. A draft is marked ready with the GraphQL
+`markPullRequestReadyForReview` mutation. If the branch is behind `main`, merge `origin/main` into it and
+push normally (the branch ruleset rejects force-pushes); on a `TIMELINE.md` conflict keep both rows in date
+order.
+
 ## Conventions (inherited from the repo)
 - Relative links only inside the repo; deep-link to `extracts/*.md#anchor`, not PDF pages.
 - The link check must pass ("0 broken") before any `--fix` commit.

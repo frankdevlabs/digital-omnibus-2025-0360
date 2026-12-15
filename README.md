@@ -10,9 +10,10 @@ Platform-to-Business (P2B), and cyber incident-reporting** rules.
 > separate, faster track. See [`docs/instruments/repealed.md`](docs/instruments/repealed.md) and
 > [`STATUS.md`](STATUS.md) for why the two are kept apart.
 
-**Current status (high level):** Council finalising its negotiating mandate (fifth Cyprus Presidency
-compromise, ST 10729/26, 22 June 2026, put to Coreper-II); European Parliament at committee referral only — Oeil status
-*Awaiting committee decision*, no draft report. Full snapshot in **[`STATUS.md`](STATUS.md)**.
+**Current status (high level):** the Council has its negotiating mandate (agreed by Coreper on 21 October
+2026, ST 14756/26); the European Parliament has no position yet — joint ITRE/LIBE draft report and 1,762
+tabled amendments, JURI and IMCO opinions adopted, lead-committee vote reported for early 2027. No trilogue
+yet. Full snapshot in **[`STATUS.md`](STATUS.md)**.
 
 ---
 
@@ -23,7 +24,7 @@ The repo deliberately separates three layers so that links stay stable over time
 | Layer | Folder | What it is | Mutable? |
 |---|---|---|---|
 | **Primary sources** | [`sources/`](sources/) | Register of every official document, with links to authoritative copies | append-only |
-| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the operative articles, for `git diff` across versions — [`commission/`](extracts/commission/) is the Commission base text, [`council/`](extracts/council/) the compromise texts | versioned |
+| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the operative articles, for `git diff` across versions — [`commission/`](extracts/commission/) is the Commission base text, [`council/`](extracts/council/) the compromise texts, [`parliament/`](extracts/parliament/) the EP committee texts | versioned |
 | **Analysis** | [`docs/`](docs/) | The human-readable analysis that links *to* the layers above | living |
 
 ### Navigation
@@ -35,20 +36,22 @@ The repo deliberately separates three layers so that links stay stable over time
 - **[`docs/gdpr-delta.md`](docs/gdpr-delta.md)** — per-article GDPR delta sheet: today's obligation vs the proposal vs the Council text, with the practical effect for a controller and whether it is settled.
 - **[`docs/advisory/`](docs/advisory/)** — digests of the advisory-body opinions: EDPB–EDPS Joint Opinion 2/2026, ECB Opinion CON/2026/9, EESC opinion INT/1108.
 - **[`docs/institutional-positions.md`](docs/institutional-positions.md)** — Commission vs Council vs Parliament comparison table.
-- **[`docs/member-state-positions.md`](docs/member-state-positions.md)** — what individual Council delegations (FR, PL, RO, DE, EE, CZ, AT, DK) are saying.
+- **[`docs/member-state-positions.md`](docs/member-state-positions.md)** — what individual Council delegations are saying: the Cyprus-round comments (WK 3735/26, WK 3736/26), the summer 2026 round on the Irish compromise (WK 11020/26, twenty delegations) and the Dutch government papers.
 - **[`docs/fault-lines.md`](docs/fault-lines.md)** — the contested issues likely to dominate trilogue.
 - **[`docs/stakeholders.md`](docs/stakeholders.md)** — EDPB/EDPS, noyb, EDRi, BEUC, industry.
 - **[`docs/provisions/`](docs/provisions/)** — one file per tracked provision: GDPR Art 4, 9, 12/57, 22, 33,
-  49 (third-country tax transfers — new in ST 10729/26), 88a/88b, 88c, the cyber single-entry point, plus the
+  49 (third-country tax transfers — added in ST 10729/26, dropped again since ST 12535/26), 88a/88b, 88c, the cyber single-entry point, plus the
   research/secondary-use package (Arts 4(38), 5(1)(b),
-  13(4)–(5)), pseudonymisation & data-protection-by-design (Arts 29a, 25), Art 35 DPIA, EDPB
+  13(4)–(5)), pseudonymisation & data-protection-by-design (Arts 25a — ex 29a — and 25), Art 35 DPIA, EDPB
   tasks/consistency & DPO contact (Arts 64, 70, 37(7)), the EUDPR mirror (Omnibus Art 4), and the
   repeals/final provisions (Omnibus Arts 10–11, incl. P2B). Data Act (Art 1) and SDG (Art 2) carry no
-  operative amendment in ST 9547/26, so they have instrument pages rather than provision files.
+  operative amendment in ST 9547/26, so they have instrument pages rather than provision files (from
+  ST 10729/26 on, the Council extract sets do carry Data Act, SDG and EUDPR files).
 - **[`docs/instruments/`](docs/instruments/)** — what changes per amended/repealed instrument.
 - **[`sources/README.md`](sources/README.md)** — the document register.
 - **[`extracts/commission/`](extracts/commission/)** — base-text extracts of the Commission proposal COM(2025) 837 (the diff baseline).
-- **[`extracts/council/`](extracts/council/)** — operative-text extracts of the Council compromise texts.
+- **[`extracts/council/`](extracts/council/)** — operative-text extracts of the Council compromise texts, up to the negotiating mandate ST 14756/26.
+- **[`extracts/parliament/`](extracts/parliament/)** — EP committee texts as tabled or adopted: the joint ITRE/LIBE draft report, the amendments tabled to it (nine parts), and the JURI and IMCO opinions.
 
 ---
 

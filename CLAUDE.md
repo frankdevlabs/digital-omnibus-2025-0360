@@ -27,6 +27,8 @@ The repo deliberately separates three layers so links stay stable as the file ev
 `extracts/council/` holds one five-file set **per Council compromise version** (`ST-6406`, `ST-8261-1-26-REV1`,
 `ST-9547` …), structured identically so `git diff` between versions is meaningful. The five files per
 version are always: `_gdpr-art3-amendments`, `_eprivacy-art5`, `_cyber-art6-9`, `_final-art10-11`, `_recitals`.
+From **ST 10729/26** on (incl. `ST-12535`, and the negotiating mandate `ST-14756`) the set has **eight** files —
+the five above plus `_dataact-art1`, `_sdg-art2`, `_eudpr-art4`.
 `extracts/parliament/` holds **EP committee texts** (draft opinions, draft reports, tabled amendments),
 **one file per committee document** (`JURI-PA-789142_draft-opinion.md`, …). These are *not* consolidated
 like the Council texts — they are discrete numbered amendments in two-column tables, transcribed as

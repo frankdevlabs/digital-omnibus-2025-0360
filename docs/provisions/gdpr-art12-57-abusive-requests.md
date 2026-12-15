@@ -19,6 +19,21 @@ purpose **other than** data protection; gives examples of "abuse".
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
+> dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
+> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no amendment to GDPR Art
+> 12(5)**. It amends only the Data Act (Article 1), NIS2 (Article 6) and P2B (new Article 9a, Article 10) parts
+> of the proposal; its
+> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". The deletion of the abuse-of-rights restriction (draft
+> Am 103–106) and the added anti-circumvention duty (draft Am 107) — described below — were **not carried over**
+> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion));
+> the text below is kept as the record of the 8 Jun 2026 **draft**. JURI's adopted opinion (PE789.142v02-00,
+> adopted 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) is likewise
+> data-acquis-only. Neither opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not
+> happened.
+
 No joint ITRE/LIBE draft report yet, but the **IMCO draft opinion** pushes the **opposite way** to the
 Commission/Council — it removes the abuse-of-rights restriction and adds consumer-protection
 anti-circumvention duties. It **deletes** the added ground that an Art 15 request can be refused because the

@@ -40,8 +40,11 @@ A point-for-point mirror of the [GDPR (Article 3) amendments](../../extracts/com
 
 ## Parliament (provisional)
 No committee amendment touches the EUDPR mirror (Omnibus Art 4): neither the JURI (PE789.142) nor the IMCO
-(PE789.877) draft opinion addresses it, and the lead joint ITRE/LIBE draft report is pending (Oeil: "Awaiting
-committee decision"). The provision is therefore open. Note the EDPB-EDPS position below that, unless otherwise
+(PE789.877) opinion — as drafted or as adopted in November 2026
+([JURI extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md),
+[IMCO extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) — addresses it (IMCO's adopted
+opinion leaves the GDPR, EUDPR and ePrivacy provisions untouched as outside its remit, no endorsement implied),
+and the lead joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee decision"). The provision is therefore open. Note the EDPB-EDPS position below that, unless otherwise
 stated, their GDPR comments apply equally to the corresponding EUDPR amendments (¶10) — so the Parliament
 outcome on the EUDPR mirror should track whatever the joint report does on the parent GDPR track.
 

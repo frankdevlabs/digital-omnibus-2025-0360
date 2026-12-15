@@ -22,6 +22,27 @@ DORA, CER and eIDAS. Application 18 months (extendable to 24).
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026).** IMCO's adopted opinion (PE789.877v02-00, cover dated 20 Nov 2026;
+> 113 amendments; 28 for / 11 against / 7 abstentions —
+> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) **does not carry over the GDPR Art
+> 33(7a) non-regression safeguard** described below (draft Am 110): it contains no GDPR amendment at all, its
+> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> stating that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". New against the draft, it amends the **NIS2** side of
+> the single-entry point (Article 6 of the proposal): Commission guidance on harmonised application of NIS2 (new
+> Art 14a, [Am 106](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)); "entities
+> using the single-entry point receive an electronic confirmation of submission" (Art 23a(3)(ea),
+> [Am 107](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-107)); a single notification
+> "shall be used" — Commission: "can be used" — to fulfil the other Union reporting obligations (Art 23a(3)(f),
+> [Am 108](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-108)); and a common
+> notification template adopted by implementing act (Art 23a(3a),
+> [Am 109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-109)). Recitals 50–51 are
+> amended ([Am 21](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-21),
+> [Am 22](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-22)). JURI's adopted opinion
+> (PE789.142v02-00, 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) has
+> no amendment on Articles 6–9. The text below is kept as the record of the 8 Jun 2026 **draft**. Neither
+> opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not happened.
+
 The joint ITRE/LIBE draft report is still **pending**. The **IMCO draft opinion** is broadly supportive of the
 single reporting point but adds a non-regression safeguard — the same new GDPR Art 33(7a) — that the single
 entry point **"shall not result in lowering the level of security, privacy, consumer and data protection nor

@@ -567,46 +567,60 @@ documents:
       which point run transcribe-parliament-extract to build the extract and fill the cells. Surfaced via
       triage #146 (docs/triage/2026-08-19-issue-146.md).
 
-  - id: IMCO-AD-2025-0360
-    title: "IMCO adopted opinion on the Digital Omnibus (rapporteur Agius Saliba) — final compromise amendments, adopted 10 Nov 2026 (operative text pending)"
+  - id: IMCO-AD-789877
+    title: "IMCO committee OPINION (adopted) on the Digital Omnibus (rapporteur Agius Saliba) — for ITRE/LIBE — 113 amendments"
     body: Parliament
-    date: 2026-11-10
+    date: 2026-11-20
     limite: false
-    pending_operative_text: true
-    access: screenshot-only
-    url: https://www.europarl.europa.eu/committees/en/imco/documents/latest-documents
+    access: public-released
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-AD-789877_EN.pdf
+    local: sources/parliament/IMCO-AD-789877_committee-opinion_2026-11-20.pdf
     lead_source: >-
       Luis Alberto Montezuma (@montezumachavez.bsky.social, watchlist T3-01) — Bluesky post
       2026-11-10, https://bsky.app/profile/montezumachavez.bsky.social/post/3mzxgkni55c2q
       ("IMCO ... adopted its opinion on the Digital Omnibus (Data Act, GDPR and ePrivacy
       Directive)"), carrying a single image = a screenshot of the cover page of the document voted.
     notes: >-
-      The Committee on the Internal Market and Consumer Protection (IMCO), committee-for-opinion on
-      file 2025/0360 (COD) — the data/cyber Digital Omnibus COM(2025) 837, NOT the AI Act file
-      2025/0359 — ADOPTED its opinion on 10 Nov 2026 (rapporteur Alex Agius Saliba, S&D). CONFIRMED
-      from the cover-page screenshot: "Committee on the Internal Market and Consumer Protection —
-      Final Compromise amendments / On the draft Opinion", interinstitutional reference 2025/0360(COD),
-      rapporteur AGIUS SALIBA, cover dated 05/11/2026 (reference PS/DS/cg). Vote date corroborated by
-      I-Com's Brussels weekly agenda (IMCO scheduled to vote its Digital Omnibus draft opinions on
-      Tuesday 10 Nov 2026). This adopts/consolidates the draft opinion PE789.877 (IMCO-PA-789877) and
-      the MEP amendments tabled to it (PE790.905 + PE791.061, issue #140).
-      OPERATIVE TEXT NOT YET RETRIEVABLE at triage: the europarl IMCO documents listing still shows
-      only the draft opinion (IMCO_PA(2026)789877 PE789.877v01-00); no consolidated adopted opinion
-      (AD) / "Final Compromise amendments" PE document is published on doceo yet, and OEIL is still
-      behind (latest IMCO event 20/10/2026, status "Awaiting committee decision", no adoption Key
-      event). Only the cover page is seen — NO per-provision claim is made from the screenshot; the
-      per-provision IMCO cells elsewhere in the repo remain those of the DRAFT opinion (IMCO-PA-789877)
-      until the adopted text is transcribed. When the consolidated AD / compromise document reaches
-      doceo or a mirror, retrieve via ~/law-tracker/lib/fetch_blocked_doc.py, hand to
-      transcribe-parliament-extract, fill the adopted IMCO cells and clear pending_operative_text.
-      Surfaced via triage #189 (docs/triage/2026-11-11-issue-189.md).
+      The ADOPTED opinion of the Committee on the Internal Market and Consumer Protection (IMCO),
+      committee-for-opinion on file 2025/0360 (COD) — the data/cyber Digital Omnibus COM(2025) 837,
+      NOT the AI Act file 2025/0359 — superseding the Agius Saliba DRAFT opinion (IMCO-PA-789877, 8
+      Jun 2026, 124 amendments). Cover: "OPINION of the Committee on the Internal Market and
+      Consumer Protection for the Committee on Industry, Research and Energy and the Committee on
+      Civil Liberties, Justice and Home Affairs", COM(2025)0837 – C10-0303/2025 – 2025/0360(COD),
+      rapporteur for opinion Alex Agius Saliba (S&D), PE789.877v02-00 (AD\1354512EN.docx), cover
+      dated 20.11.2026 (the `date` of this entry), 74 pages, 113 amendments (numbered 1-113). Per
+      the procedure page: ADOPTED IN COMMITTEE 10.11.2026, final vote 28 in favour, 11 against, 7
+      abstentions (roll call on p. 74); discussed in committee 24.6.2026 and 10.9.2026; rapporteur
+      appointed 2.3.2026. Coverage: recitals (24 amendments), Article 1 Data Act (81), Article 6
+      NIS2 (4), a new Article 9a amending the review clause of the P2B Regulation (EU) 2019/1150 (1)
+      and Article 10 repeals (3, incl. deletion of Article 10(1) and (2), i.e. the P2B repeal is
+      rejected). The adopted opinion contains NO amendment to Article 3 (GDPR), Article 4 (EUDPR) or
+      Article 5 (ePrivacy) and none to the GDPR/cookie recitals: all 25 GDPR amendments, the
+      ePrivacy amendment and the recital 27/30/31/33/44/45/46 amendments of the draft are gone. The
+      short justification states that GDPR, EUDPR and ePrivacy "generally fall outside the remit of
+      IMCO (Annex VI to the EP Rules of Procedure)" and that those provisions are "left untouched by
+      the Opinion, without this implying any endorsement of, or position on, their substance" — so
+      the silence is NOT an IMCO position on the GDPR/ePrivacy changes. An adopted committee opinion
+      is input for the lead committees, not the Parliament's position; the lead joint ITRE/LIBE
+      committee vote had not taken place when this entry was updated (14 Dec 2026). OPERATIVE TEXT
+      TRANSCRIBED 14 Dec 2026: extracts/parliament/IMCO-AD-789877_committee-opinion.md (all 113
+      amendments, short justification, procedure page, roll-call vote and a draft-vs-adopted delta);
+      amendment bodies generated with .claude/skills/transcribe-parliament-extract/ep_amendments.py
+      and spot-checked against the PDF. HISTORY: this document was first registered on 11 Nov 2026
+      as a metadata-only placeholder under the id IMCO-AD-2025-0360 (pending_operative_text: true,
+      access: screenshot-only, dated 2026-11-10), from the Bluesky lead above — a screenshot of the
+      cover page of the "Final Compromise amendments / On the draft Opinion" voting document (cover
+      dated 05/11/2026, reference PS/DS/cg), with the vote date corroborated by I-Com's Brussels
+      weekly agenda; no per-provision claim was made from the screenshot. The placeholder id was
+      replaced by IMCO-AD-789877 and the pending flag cleared once the adopted text
+      (PE789.877v02-00) was in hand. Surfaced via triage #189 (docs/triage/2026-11-11-issue-189.md),
+      which still uses the placeholder id.
 
   - id: JURI-AD-789142
     title: "JURI committee OPINION (adopted) on the Digital Omnibus (rapporteur Benifei) — for ITRE/LIBE — 69 amendments"
     body: Parliament
     date: 2026-11-11
     limite: false
-    pending_operative_text: true
     access: public-released
     url: https://www.europarl.europa.eu/doceo/document/JURI-AD-789142_EN.pdf
     local: sources/parliament/JURI-AD-789142_committee-opinion_2026-11-11.pdf
@@ -632,19 +646,31 @@ documents:
       principles (no new disclosure obligations on public bodies; non-discriminatory re-use;
       interoperability; open licences), maintain balanced B2G public-interest access (preserve a
       non-emergency access framework; narrow emergency mechanisms; remove the broad "mitigation"
-      concept), add trade-secret safeguards (refusal of access as a measure of last resort), preserve
-      the P2B Regulation (concerns on the repeal; ranking transparency, complaint-handling,
+      concept), add trade-secret safeguards (refusal of access as a measure of last resort),
+      preserve the P2B Regulation (concerns on the repeal; ranking transparency, complaint-handling,
       anti-unfair-suspension), preserve cloud-switching/interoperability (anti-lock-in; caution on
-      broad SME exemptions), keep smart contracts (minimum security/interoperability/controllability/
-      auditability safeguards), and strengthen legal certainty and the coordinating role of the
-      European Data Innovation Board (EDIB). OEIL still shows the procedure status as "Awaiting
-      committee decision" with no new Key event (the lead joint ITRE/LIBE committee vote is still
-      pending ~Q4 2026). pending_operative_text is kept true because the source is in hand but the
-      per-amendment EXTRACT is not yet built: the 69 adopted amendments have NOT been transcribed —
-      hand off to the transcribe-parliament-extract skill to produce
-      extracts/parliament/JURI-AD-789142_committee-opinion.md, then fill the per-provision cells
-      (Data Act / P2B pages) and clear the flag. No per-amendment claims are asserted from the
-      cover/justification alone. Surfaced via triage #201 (docs/triage/2026-11-20-issue-201.md).
+      broad SME exemptions), keep smart contracts (minimum
+      security/interoperability/controllability/ auditability safeguards), and strengthen legal
+      certainty and the coordinating role of the European Data Innovation Board (EDIB). At
+      registration (20 Nov 2026) OEIL still showed the procedure status as "Awaiting committee
+      decision" with no new Key event. Per the procedure page of the opinion: ADOPTED IN COMMITTEE
+      4.11.2026, final vote 17 in favour, 7 against, 0 abstentions (roll call on p. 46); discussed
+      in committee 23.6.2026; rapporteur appointed 24.2.2026. An adopted committee opinion is input
+      for the lead committees, not the Parliament's position; the lead joint ITRE/LIBE committee
+      vote had not taken place when this entry was updated (14 Dec 2026). OPERATIVE TEXT TRANSCRIBED
+      14 Dec 2026 (pending_operative_text cleared):
+      extracts/parliament/JURI-AD-789142_committee-opinion.md (all 69 amendments, short
+      justification, procedure page, roll-call vote and a draft-vs-adopted delta); amendment bodies
+      generated with .claude/skills/transcribe-parliament-extract/ep_amendments.py and spot-checked
+      against the PDF. Coverage is that of the draft: recitals (11 amendments), Article 1 Data Act
+      (56) and Article 10 repeals (2: Article 10(1) and (2) deleted, i.e. the P2B repeal is
+      rejected); nothing on Articles 2-9. Against the draft: 33 amendments carried over with
+      identical text, 1 renumbered only, 22 changed, 13 new; 12 draft amendments have no counterpart
+      — among them the draft's new Article 15b (public-interest data requests outside emergencies),
+      although the short justification still speaks of preserving "a framework for public-interest
+      access to data outside emergency situations" (the deletion of the Commission's repeal of
+      Articles 14 and 15 Data Act is kept, Amendment 28). Surfaced via triage #201
+      (docs/triage/2026-11-20-issue-201.md).
 
   - id: EP-LEGTRAIN
     title: "Legislative Train — Digital Omnibus Regulation Proposal"

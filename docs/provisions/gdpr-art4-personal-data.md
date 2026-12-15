@@ -25,6 +25,21 @@ criteria, with an EDPB opinion. Recitals 27a/27b. Cites CJEU *EDPS v SRB* (C-413
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
+> dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
+> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no amendment to GDPR Art
+> 4(1) or recital 27**. It amends only the Data Act (Article 1), NIS2 (Article 6) and P2B (new Article 9a,
+> Article 10) parts of the proposal; its
+> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". The deletion of the added Art 4(1) sentences (draft Am
+> 98) and the rewording of recital 27 (draft Am 17) — described below — were **not carried over**
+> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion));
+> the text below is kept as the record of the 8 Jun 2026 **draft**. JURI's adopted opinion (PE789.142v02-00,
+> adopted 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) is likewise
+> data-acquis-only. Neither opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not
+> happened.
+
 No joint ITRE/LIBE draft report yet, but the **IMCO draft opinion** opposes the redefinition: it **deletes**
 the Commission's added relative/controller-centric sentences in **Art 4(1)** — the amendment is "deleted"
 ([Am 98](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98)). The rapporteur's
@@ -63,8 +78,9 @@ asks whether, for the **automated transfer of a dynamic IP address**, that addre
 personal data because a *third party* holds the additional knowledge needed to identify the individual —
 **or** whether personal-data status is instead conditional on the **controller/recipient** having means
 reasonably likely to be used to identify (with a third party's aid). That is exactly the "absolute vs
-relative" line the **Commission's Art 4(1) addition sought to codify** and that the **Council, IMCO and
-EDPB–EDPS deleted**. (Questions 2–3 concern **Art 82(1)** non-material damage for "abusive" documentation
+relative" line the **Commission's Art 4(1) addition sought to codify** and that the **Council deleted** and the
+**EDPB–EDPS** — and IMCO in its June 2026 *draft* opinion only (not in the opinion it adopted) — **opposed**.
+(Questions 2–3 concern **Art 82(1)** non-material damage for "abusive" documentation
 claims — not this file.) A ruling for the **relative** reading would vindicate the deleted clause; a ruling
 that a **third party's knowledge** suffices would cut against it — so the Court may settle, after this file
 concludes, the very question the co-legislators chose to drop. Builds on **Breyer** (C-582/14, dynamic IP

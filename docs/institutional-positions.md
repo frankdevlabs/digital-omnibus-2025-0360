@@ -7,7 +7,8 @@ is the **ST 10729/26 (22 Jun 2026)** negotiating mandate; the table remains base
 for its delta — including the **new Art 49 / recital 40b third-country tax-transfer derogation** added in
 the row below — see [`what-changed.md`](what-changed.md). The **Parliament**
 column now carries the **lead committees' joint ITRE/LIBE draft report** (PE786.818v01-00, 22 Jun 2026)
-— Parliament's **first cross-strand position** — alongside the two committee-**for-opinion** drafts. Where a committee has **tabled an amendment** the cell
+— Parliament's **first cross-strand position** — alongside the two committee-**for-opinion** texts (JURI and IMCO, both adopted in November 2026 — see
+below). Where a committee has **tabled an amendment** the cell
 cites it; where neither committee has, the cell reflects rapporteur statements, committee debate and
 group signals only. The first committee-for-opinion text — the
 **JURI draft opinion** (rapporteur Benifei, S&D, PE789.142v01-00, 5 Jun 2026;
@@ -18,7 +19,8 @@ provisions in the table below. The JURI position is captured on the affected pag
 [Data Act](instruments/data-act-2023-2854.md#parliament--juri-draft-opinion) and the
 [P2B repeal](provisions/final-repeals-p2b.md#parliament--juri-draft-opinion).
 
-**JURI has now adopted its opinion (11 Nov 2026).** The Committee on Legal Affairs adopted its
+**JURI has adopted its opinion (vote 4 Nov 2026; text dated 11 Nov 2026).** The Committee on Legal Affairs
+adopted its
 formal **OPINION** for the lead joint ITRE/LIBE — **PE789.142v02-00** (`JURI-AD-789142`,
 AD\1354165EN, [register](../sources/README.md#european-parliament)), **69 amendments**, dated
 11.11.2026 — superseding the 5 Jun draft opinion. This is JURI's **first adopted position** (no longer
@@ -31,11 +33,25 @@ narrowing emergency mechanisms, add **trade-secret** safeguards (refusal of acce
 **preserve the P2B Regulation** (ranking transparency, complaint-handling, anti-unfair-suspension),
 **preserve cloud switching**/interoperability, **keep smart contracts** (minimum security, interoperability,
 controllability and auditability safeguards), and **strengthen the coordinating role of the European Data
-Innovation Board (EDIB)**. The source is committed under `sources/parliament/`, but the **per-amendment
-extract is not yet built** (`pending_operative_text`): the 69 adopted amendments remain to be transcribed
-(hand-off to `transcribe-parliament-extract`), so the per-provision cells below still cite the **draft**
-opinion's amendment numbers, and **no per-amendment adopted outcomes are asserted** here beyond the
-committee's justification — see [triage #201](triage/2026-11-20-issue-201.md). Procedurally the lead
+Innovation Board (EDIB)**. The opinion was adopted on 4 Nov 2026 by 17 votes to 7 with no abstentions.
+The adopted text is **now
+transcribed** ([extract, 69 amendments](../extracts/parliament/JURI-AD-789142_committee-opinion.md); source
+registered via [triage #201](triage/2026-11-20-issue-201.md)) and the references below use the **adopted**
+numbering. Against the draft: 33 amendments carried over unchanged (one more only renumbered), 22 changed, 13
+new, and 12 draft amendments dropped
+([draft → adopted comparison](../extracts/parliament/JURI-AD-789142_committee-opinion.md#what-changed-against-the-draft-opinion)).
+The P2B repeal is struck exactly as in the draft
+([Am 11](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-11),
+[Am 68–69](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-68)); Data Act Art 36 on smart
+contracts is kept but limited by a new paragraph -1
+([Am 35](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-35)); on cloud switching only
+the new Art 31(1a) is struck
+([Am 34](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-34); the draft struck (1a) and
+(1b)); registration of data-intermediation services stays mandatory, with a new notification duty
+([Am 47–51](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-47)); Data Act Arts 14–15 are
+kept ([Am 28](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-28)) but the draft's new
+Art 15b on public-interest requests outside emergencies was dropped. An adopted committee opinion is input for
+the lead committees, **not Parliament's position**. Procedurally the lead
 joint **ITRE/LIBE committee vote** — which fixes Parliament's position — is still pending (~Q4 2026); OEIL
 still shows status *"Awaiting committee decision"*.
 
@@ -52,17 +68,44 @@ transparency and enforcement/supervision safeguards. **Unlike JURI, IMCO also op
 GDPR strand** (on the internal-market / consumer angle of its competence): it deletes the Art 4(1)
 redefinition, the Art 9(2)(k) AI carve-out, Art 88c and the Art 12(5) abuse-of-rights restriction,
 **strengthens** the Art 88b machine-readable-signal regime, and extends DPA enforcement to software
-providers — so the **GDPR-strand cells below now carry IMCO's tabled positions**, not just group
-signals. Data-acquis substance is captured on
+providers — so at draft stage the GDPR-strand cells below carried IMCO's tabled positions, not just group
+signals; **none of those GDPR-strand amendments is in the opinion IMCO adopted** (next paragraph).
+Data-acquis substance is captured on
 [Data Act](instruments/data-act-2023-2854.md#parliament-imco-draft-opinion) and the
 [P2B repeal](provisions/final-repeals-p2b.md#parliament-imco-draft-opinion); GDPR-strand detail on
 the per-provision pages in [`provisions/`](provisions/).
-On **10 November 2026 IMCO adopted its opinion** (vote on a *Final Compromise amendments* document,
-cover dated 5 Nov 2026) — the first committee on the file to conclude its opinion stage, ahead of the
-Oeil procedure file. The adoption is **registered metadata-only** ([register](../sources/README.md#european-parliament),
-[triage #189](triage/2026-11-11-issue-189.md)): the consolidated adopted-opinion operative text is **not
-yet published on doceo**, so the per-provision IMCO cells above remain those of the **draft** opinion
-(PE789.877) pending transcription of the adopted compromise text (`pending_operative_text`).
+
+**IMCO adopted its opinion on 10 November 2026** by 28 votes to 11 with 7 abstentions — **PE789.877v02-00**
+(`IMCO-AD-789877`, AD\1354512EN, cover dated 20 Nov 2026;
+[register](../sources/README.md#european-parliament), [triage #189](triage/2026-11-11-issue-189.md)), **113
+amendments**, now transcribed ([extract](../extracts/parliament/IMCO-AD-789877_committee-opinion.md)). (JURI
+had voted six days earlier, on 4 Nov.) The adopted text differs sharply from the draft: it contains **no
+amendment to the GDPR, the EUDPR or the ePrivacy Directive**. All 25 draft amendments to Article 3 and the one
+to Article 5 of the proposal (draft Am 97–122) and the GDPR/cookie recital amendments (draft Am 17–24) are
+absent. The
+[short justification](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) gives
+the reason and limits what may be read into it: these matters "generally fall outside the remit of IMCO", so
+the Commission's provisions "are left untouched by the Opinion, without this implying any endorsement of, or
+position on, their substance". The **GDPR-strand cells below therefore no longer carry an IMCO position** —
+they record the draft as history only. What the adopted opinion does contain: the P2B repeal is still struck
+([Am 23](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-23),
+[Am 112–113](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-112)), now with a **new
+Article 9a** rewriting the P2B review clause
+([Am 110](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-110); recital 59a,
+[Am 24](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-24)); Data Act Art 36 on smart
+contracts is kept with amended essential requirements
+([Am 61](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-61)); the new cloud-switching
+paragraphs Art 31(1a)/(1b) are amended rather than struck
+([Am 56–60](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-56)); the Commission's
+trade-secret refusal ground, struck in the draft, is kept with added conditions
+([Am 38–41](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-38),
+[Am 43–44](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-43)); data expert
+representatives are consolidated in a single new Art 32ca
+([Am 77](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-77)); and — new against the
+draft — four amendments on the NIS2 side of the single-entry point
+([Am 106–109](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)). Full
+[draft → adopted comparison](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion).
+An adopted committee opinion is input for the lead committees, **not Parliament's position**.
 
 The **lead committees' joint draft report** — the **joint ITRE/LIBE draft report** (Rule 59,
 co-rapporteurs **Aura Salla**, ITRE/EPP, and **Marina Kaljurand**, LIBE/S&D, PE786.818v01-00, 22 Jun
@@ -138,23 +181,23 @@ also **reiterated its call for a legal basis for cross-regulatory information sh
 
 | Topic | Commission (COM(2025) 837) | Council (ST 9547/26) | Parliament (provisional) | EDPB–EDPS |
 |---|---|---|---|---|
-| **Personal-data definition (Art 4(1))** | Adds relative/controller-centric clause; codifies *EDPS v SRB* (C-413/23 P) | **Deleted** — Art 4(1) unchanged ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)) | **IMCO deletes** the redefinition ([Am 98](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98)); JURI silent | **Strongly opposes** redefinition |
-| **Pseudonymisation & by-design (Art 29a, Art 25)** | Commission implementing power (Art 41a) | **Art 41a deleted** → EDPB-opinion **Art 29a**; Art 25 extended to processors ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-10--article-29a-pseudonymisation)) | **IMCO deletes** Art 41a ([Am 111](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-111)) | Supports deleting Art 41a; scope-rules in primary law |
+| **Personal-data definition (Art 4(1))** | Adds relative/controller-centric clause; codifies *EDPS v SRB* (C-413/23 P) | **Deleted** — Art 4(1) unchanged ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)) | No committee-opinion amendment — IMCO's **draft** deleted the redefinition ([draft Am 98](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98)), but its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) has no GDPR amendment (left untouched as outside its remit; no endorsement implied); JURI silent | **Strongly opposes** redefinition |
+| **Pseudonymisation & by-design (Art 29a, Art 25)** | Commission implementing power (Art 41a) | **Art 41a deleted** → EDPB-opinion **Art 29a**; Art 25 extended to processors ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-10--article-29a-pseudonymisation)) | No committee-opinion amendment — IMCO's **draft** deleted Art 41a ([draft Am 111](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-111)); not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Supports deleting Art 41a; scope-rules in primary law |
 | **Scientific-research definition (Art 4(38))** | New definition | **Re-included, reworked** in May text | No committee amendment; open | Cautious; wants tighter wording |
-| **AI special-category derogation (Art 9(2)(k), 9(5))** | New derogation for incidental processing | **Retained, tightened** (avoid → erase → safeguard, with documentation) | **IMCO deletes** 9(2)(k) + 9(5) ([Am 100–101](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-100)) — stronger than Council | Wants strict necessity |
+| **AI special-category derogation (Art 9(2)(k), 9(5))** | New derogation for incidental processing | **Retained, tightened** (avoid → erase → safeguard, with documentation) | No committee-opinion amendment — IMCO's **draft** deleted 9(2)(k) + 9(5) ([draft Am 100–101](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-100)), stronger than Council; not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Wants strict necessity |
 | **Biometric verification (Art 9(2)(l))** | New derogation under sole control | **Retained with safeguards** (one-to-one, possession, MS/Union legal basis) | **Joint report tightens** — "one-to-one" verification + Union-law safeguards ([Am 46](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-46), recital 34 [Am 4](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-4)) | Welcomed |
-| **Abuse-of-rights / DSAR (Art 12(5), 57)** | Refuse where reasonable grounds of other purpose | **Retained but reformulated** — "abusive intention" must be demonstrated | **Joint report reverses the "abuse" reframe** — "choice between" fee or refusal, controller bears the burden ([Am 48–49](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-48), recital 35 [Am 5](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-5)); **IMCO removes** the restriction + adds an anti-circumvention duty ([Am 103–107](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-103)) | Criticises link to *purpose* of request |
-| **Transparency exemptions (Art 13(4)/(5))** | Broad exemption in "clear and circumscribed" relationships | **Retained, narrowed** to low-risk, limited-purpose contexts | No operative amendment; IMCO recital 44 tightens ([Am 21](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-21)) | Cautious |
+| **Abuse-of-rights / DSAR (Art 12(5), 57)** | Refuse where reasonable grounds of other purpose | **Retained but reformulated** — "abusive intention" must be demonstrated | **Joint report reverses the "abuse" reframe** — "choice between" fee or refusal, controller bears the burden ([Am 48–49](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-48), recital 35 [Am 5](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-5)); IMCO's **draft** removed the restriction and added an anti-circumvention duty ([draft Am 103–107](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-103)) — not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Criticises link to *purpose* of request |
+| **Transparency exemptions (Art 13(4)/(5))** | Broad exemption in "clear and circumscribed" relationships | **Retained, narrowed** to low-risk, limited-purpose contexts | No operative amendment; the IMCO **draft**'s recital 44 tightening ([draft Am 21](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-21)) is not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Cautious |
 | **Automated decisions (Art 22)** | Rewrite weakening contractual-necessity test | **Largely restored to current GDPR**; "regardless of whether…" clause in (a) deleted | **Joint report restores** the *right not to be subject* to solely automated decisions ([Am 51](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-51)) and **defines meaningful human intervention** (Art 22(3), [Am 53](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-53); recital 38 [Am 6](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-6)) — goes beyond Council | Welcomed |
-| **Breach notification (Art 33)** | High-risk threshold; **72h**; EDPB template | High-risk threshold; **96h**; via national entry point; EDPB lists/template | **Joint report keeps 96h** ([Am 54](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-54)) and has the **EDPB establish/publish** the template + high-risk list ([Am 56–57](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-56), recital 39 [Am 7](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-7)); **IMCO**: EDPB publishes the template + non-regression safeguard on the SEP ([Am 108–110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-108)) | **Welcomed** threshold + 96h |
+| **Breach notification (Art 33)** | High-risk threshold; **72h**; EDPB template | High-risk threshold; **96h**; via national entry point; EDPB lists/template | **Joint report keeps 96h** ([Am 54](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-54)) and has the **EDPB establish/publish** the template + high-risk list ([Am 56–57](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-56), recital 39 [Am 7](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-7)); IMCO's **draft** had the EDPB publish the template and added a non-regression safeguard on the SEP ([draft Am 108–110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-108)) — not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | **Welcomed** threshold + 96h |
 | **DPIA EU-list (Art 35)** | Commission implementing acts | **Retained, power moved to EDPB** | **Joint report**: **EDPB establishes and makes public** the lists, template and methodology; Commission only "may" adopt the template ([Am 58–63](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-58), recital 40 [Am 8](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-8)) | Supports EDPB role |
-| **EDPB tasks/consistency & DPO contact (Art 64, 70, 37(7))** | EDPB prepares proposals; Art 64(1)(a)/70(1)(h) deleted | **EDPB establishes** lists/templates + Art 32 guidance + Art 29a opinion ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#points-1214--articles-64--70-edpb-tasks-and-consistency)) | **Joint report**: Art 70 tasks have the **EDPB *establish*** (not merely propose) the DPIA lists, DPIA template and breach template ([Am 64–67](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-64)); **IMCO**: EDPB publishes lists/templates; DPA powers + fines extended to software providers ([Am 112–114](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-112)) | Wants EDPB to prepare *and approve* |
-| **Cookies / terminal equipment** | Move consent into GDPR (**Art 88a**); 6-month no-repeat; consent-exempt purposes | **GDPR Art 88a deleted** — consent **kept in ePrivacy Dir Art 5(3)** (amended), with 6-month rule & exempt purposes ([extract](../extracts/council/ST-9547-2026_eprivacy-art5.md)) | **IMCO** caps gatekeeper re-prompts + voids re-requested consent ([Am 115–116](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-115)); opposes deleting ePrivacy Art 4 ([Am 122](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-122)) | Mixed |
+| **EDPB tasks/consistency & DPO contact (Art 64, 70, 37(7))** | EDPB prepares proposals; Art 64(1)(a)/70(1)(h) deleted | **EDPB establishes** lists/templates + Art 32 guidance + Art 29a opinion ([extract](../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#points-1214--articles-64--70-edpb-tasks-and-consistency)) | **Joint report**: Art 70 tasks have the **EDPB *establish*** (not merely propose) the DPIA lists, DPIA template and breach template ([Am 64–67](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-64)); IMCO's **draft** had the EDPB publish lists/templates and extended DPA powers + fines to software providers ([draft Am 112–114](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-112)) — not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Wants EDPB to prepare *and approve* |
+| **Cookies / terminal equipment** | Move consent into GDPR (**Art 88a**); 6-month no-repeat; consent-exempt purposes | **GDPR Art 88a deleted** — consent **kept in ePrivacy Dir Art 5(3)** (amended), with 6-month rule & exempt purposes ([extract](../extracts/council/ST-9547-2026_eprivacy-art5.md)) | No committee-opinion amendment — IMCO's **draft** capped gatekeeper re-prompts, voided re-requested consent ([draft Am 115–116](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-115)) and opposed deleting ePrivacy Art 4 ([draft Am 122](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-122)); none is in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Mixed |
 | **Third-country tax transfers (Art 49 / recital 40b)** | Silent — Chapter V / Art 49 untouched | **NEW in ST 10729/26 (22 Jun)** — Art 49(1)(d) replaced + (4) deleted + interpretive recital 40b → periodic/automated FATCA-style tax-data transfers under the public-interest derogation; no impact assessment ([extract](../extracts/council/ST-10729-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)) | No committee opinion | Not consulted on this addition |
-| **Machine-readable consent signals (Art 88b)** | New browser/OS duties | **Retained** (renumbered; numbering unsettled) | **IMCO strengthens** — tech-neutral, drops SME carve-out, 48 → 18 mo, anti-dark-pattern ([Am 117–120](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-117)) | Supports stronger signals |
-| **AI legitimate interest (Art 88c)** | New standalone Art 6(1)(f) article | **Deleted** — basis carried only by **recital 33a**; recitals 30 & 31 also deleted | **IMCO deletes** Art 88c + recitals 30/31 ([Am 121](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-121)); EDRi/noyb push deletion, EPP/Renew more open to a recital | **Opposes** standalone article |
-| **Single-entry point (NIS2 Art 23a-d; DORA/CER/eIDAS)** | ENISA SEP; report once, share many; 18–24 months | **Retained** — ENISA info point + Member State national entry points; 30-month reporting switch-over | Broadly supported; **joint report** adds **'report-once' harmonised-application guidance** (new NIS2 Art 14a [Am 75](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-75)) + a **common SEP notification template** (Art 23a(3a) [Am 76](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-76), recital 49a [Am 11](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-11)); **IMCO** adds a non-regression safeguard ([Am 110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110)) | Supports with safeguards |
-| **Repeals (DGA / P2B / FFNPD / Open Data)** | Repeal + consolidate into Data Act | **DGA, FFNPD, Open Data repealed; P2B partially amended** (key articles deleted, not wholly repealed) | **Joint report restores P2B in full** — deletes the repeal of Reg (EU) 2019/1150 and its derogation ([Am 77–78](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-77), repeal recital 59 [Am 12](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-12)); **JURI + IMCO** likewise oppose the P2B repeal ([IMCO Am 123–124](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-123)) | Out of remit |
+| **Machine-readable consent signals (Art 88b)** | New browser/OS duties | **Retained** (renumbered; numbering unsettled) | No committee-opinion amendment — IMCO's **draft** strengthened Art 88b (tech-neutral, no SME carve-out, 48 → 18 mo, anti-dark-pattern — [draft Am 117–120](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-117)); not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) | Supports stronger signals |
+| **AI legitimate interest (Art 88c)** | New standalone Art 6(1)(f) article | **Deleted** — basis carried only by **recital 33a**; recitals 30 & 31 also deleted | No committee-opinion amendment — IMCO's **draft** deleted Art 88c + recitals 30/31 ([draft Am 121](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-121)); not in its [adopted opinion](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion). EDRi/noyb push deletion, EPP/Renew more open to a recital | **Opposes** standalone article |
+| **Single-entry point (NIS2 Art 23a-d; DORA/CER/eIDAS)** | ENISA SEP; report once, share many; 18–24 months | **Retained** — ENISA info point + Member State national entry points; 30-month reporting switch-over | Broadly supported; **joint report** adds **'report-once' harmonised-application guidance** (new NIS2 Art 14a [Am 75](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-75)) + a **common SEP notification template** (Art 23a(3a) [Am 76](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-76), recital 49a [Am 11](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-11)); **IMCO's adopted opinion** amends the NIS2 side along the same lines — Art 14a guidance ([Am 106](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)), electronic confirmation of submission ([Am 107](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-107)), a single notification that "shall be used" for the other reporting obligations ([Am 108](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-108)), common template ([Am 109](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-109)); its draft's GDPR Art 33(7a) non-regression safeguard ([draft Am 110](../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110)) was not carried over | Supports with safeguards |
+| **Repeals (DGA / P2B / FFNPD / Open Data)** | Repeal + consolidate into Data Act | **DGA, FFNPD, Open Data repealed; P2B partially amended** (key articles deleted, not wholly repealed) | **Joint report restores P2B in full** — deletes the repeal of Reg (EU) 2019/1150 and its derogation ([Am 77–78](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-77), repeal recital 59 [Am 12](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-12)); the **adopted JURI and IMCO opinions** likewise strike the P2B repeal ([JURI Am 68–69](../extracts/parliament/JURI-AD-789142_committee-opinion.md#amendment-68) · [IMCO Am 112–113](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-112)), IMCO adding a new Art 9a that rewrites the P2B review clause ([Am 110](../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-110)) | Out of remit |
 | **EUDPR mirror (Omnibus Art 4)** | Point-for-point mirror of the GDPR changes ([extract](../extracts/commission/COM-2025-837_eudpr-art4.md)) | **Not operatively amended**; alignment deferred (rec 43) | **Joint report mirrors** its GDPR changes into the EUDPR — biometric verification, Art 24 automated decisions, EDPB-led DPIA template ([Am 68–74](../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-68)) | GDPR comments apply equally; reject EUDPR Art 39 amendment |
 
 ## Reading the table
@@ -168,10 +211,13 @@ Parliament majority is realistic.
 four are the personal-data concept, the AI legitimate-interest basis, the cookie/consent regime
 (now relocated to ePrivacy by the Council), and the abuse-of-rights provision. On all four the
 **Council has already pulled back** from the Commission's most deregulatory drafting; the **IMCO
-draft opinion confirms the Parliament will go further still** — deleting the Art 9(2)(k) AI carve-out
+*draft* opinion (June 2026) pointed further still** — deleting the Art 9(2)(k) AI carve-out
 the Council only tightened, removing the abuse-of-rights restriction the Council merely reformulated,
-and *strengthening* (not deleting) the Art 88b consent-signal regime. The **lead committees' joint
-draft report now confirms this direction cross-strand** — restoring P2B and GDPR Art 22, reversing the
+and *strengthening* (not deleting) the Art 88b consent-signal regime — but **none of those GDPR-strand
+amendments is in the opinion IMCO adopted on 10 Nov 2026**, which leaves the GDPR untouched as outside its
+remit and expressly takes no position on its substance, so the adopted opinion is no signal either way on
+these four. The **lead committees' joint
+draft report goes in the direction of the IMCO draft cross-strand** — restoring P2B and GDPR Art 22, reversing the
 subject-access "abuse" reframe, and returning the breach/DPIA templates and lists to the EDPB — though
 these remain **draft** committee positions, open to amendment until the tabling deadline (**15 July
 2026**) and the committee vote (~Q4 2026).

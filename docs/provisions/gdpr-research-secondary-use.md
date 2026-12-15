@@ -53,8 +53,13 @@ No operative committee amendment touches the research definition or the Art 13 t
 is pending (Oeil: "Awaiting committee decision"). The only committee touch is a recital-level signal — IMCO
 recital 44 tightens the terminal-equipment carve-out to "strictly necessary **and proportionate**" for a
 service "**explicitly** requested" ([Am 21](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-21)),
-which points toward a tighter reading of low-risk processing but does not amend Art 4(38) or Art 13. The
-substance therefore remains open pending the joint report.
+which points toward a tighter reading of low-risk processing but does not amend Art 4(38) or Art 13.
+That recital amendment belongs to the IMCO **draft** only: the opinion IMCO adopted on 10 Nov 2026 has no GDPR
+amendment and no GDPR-recital amendment (those provisions "are left untouched by the Opinion, without this
+implying any endorsement of, or position on, their substance"), and JURI's adopted opinion (4 Nov 2026) is
+data-acquis-only ([JURI extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md),
+[IMCO extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)).
+The substance therefore remains open pending the joint report.
 
 ## EDPB–EDPS
 **Scientific research — welcomed, with improvements** (Joint Opinion 2/2026, ¶26–35): welcome the new

@@ -23,6 +23,23 @@ Art 9(1) prohibits processing special categories; Art 9(2)(a)–(j) exhaustive d
 
 <a id="parliament-imco-draft-opinion"></a>
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
+> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
+> dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
+> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no amendment to GDPR Art
+> 9(2)(k), Art 9(5) or recital 33**. It amends only the Data Act (Article 1), NIS2 (Article 6) and P2B (new
+> Article 9a, Article 10) parts of the proposal; its
+> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
+> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
+> any endorsement of, or position on, their substance". The deletions of Art 9(2)(k) and 9(5) (draft Am 100–101)
+> and of recital 33 (draft Am 20) — described below — were **not carried over**
+> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion));
+> the text below is kept as the record of the 8 Jun 2026 **draft**. JURI's adopted opinion (PE789.142v02-00,
+> adopted 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) is likewise
+> data-acquis-only. On the Data Act side the adopted opinion does name "training of AI systems" among the
+> purposes for which a data-intermediation provider offering value-added services may not use the data (Art
+> 32c(1)(d)(ii), [Am 70](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-70)). Neither
+> opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not happened.
+
 No joint ITRE/LIBE draft report yet, but the **IMCO draft opinion** would delete the AI carve-out entirely:
 it **deletes** both the AI special-category derogation **Art 9(2)(k)**
 ([Am 100](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-100)) and the accompanying

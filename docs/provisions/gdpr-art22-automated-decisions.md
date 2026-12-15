@@ -17,6 +17,22 @@ could be taken otherwise than by solely automated means", among other clarificat
 - Paragraphs 2 and 3 (safeguards; special-category limits) retained.
 - → [Operative text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)
 
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Art 22 stays close to current law** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)): the data
+  subject keeps *"the right not to be subject to"* a solely automated decision, with the three existing
+  gateways (contract necessity, Union or Member State law, explicit consent). The Commission's clause
+  *"regardless of whether the decision could be taken otherwise than by solely automated means"* stays struck.
+- Safeguards for the contract and consent gateways: at least human intervention, the right to express a view
+  and the right to contest. Special-category data only under Art 9(2)(a) or (g).
+- The EDPB gets an express task to issue guidelines on the criteria for profiling-based decisions
+  ([Art 70(1)(f)](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#points-1214--articles-64--70-edpb-tasks-and-consistency)).
+- No change against the 3 September text.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament (provisional)
 No committee amendment touches Art 22: neither the JURI (PE789.142) nor the IMCO (PE789.877) opinion — as
 drafted or as adopted in November 2026
@@ -64,6 +80,12 @@ An AG Opinion is **non-binding**; the Court's judgment is pending. Surfaced via 
 see [triage #175](../triage/2026-10-16-issue-175.md).
 
 ## Status
+**Update — Council mandate (21 October 2026).** Settled on the Council side — the mandate leaves Art 22
+essentially as it is today. The joint ITRE/LIBE draft report amends Art 22(1) and (3); the lead committees have
+not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **De-escalated by Council.** Among the less contentious items now; unlikely to be a major trilogue battle.
 
 ## Member-State signals (WK 3736/26)

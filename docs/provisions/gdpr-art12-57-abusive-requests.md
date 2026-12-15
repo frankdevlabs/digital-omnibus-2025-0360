@@ -18,6 +18,23 @@ purpose **other than** data protection; gives examples of "abuse".
   [Art 57](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-11--article-57-supervisory-authority-requests)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Art 12(5)** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-4--article-12-5-abusive-requests)): a controller may charge a fee or refuse
+  where requests are *"manifestly unfounded or excessive, in particular because of their repetitive character
+  or, for a request under Article 15, where an abusive intention on the part of the data subject … can be
+  demonstrated"*. The abusive-intention limb is therefore **limited to access requests**; in the 3 September
+  text it covered data-subject requests generally.
+- **Burden of proof** stays with the controller, in two parts: it must show that the request *is* manifestly
+  unfounded, or that there are *"reasonable grounds to believe"* that it is excessive or abusive.
+- **Art 57(4)** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-11--article-57-supervisory-authority-requests)) gives supervisory authorities
+  the same fee-or-refuse option, with the burden on the authority and without the Article 15 qualifier.
+- [Recital 35](../../extracts/council/ST-14756-2026_recitals.md#recital-35--abusive-requests) is aligned.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -67,6 +84,13 @@ the data subject pursues a legitimate purpose (notably workers' rights, health a
 of proving abuse stays with the controller**. → [digest](../advisory/eesc-int1108.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council keeps the provision but narrows it: "abusive
+intention" counts only for access requests, and the controller carries the burden. The joint ITRE/LIBE draft
+report amends Art 12(5) as well; IMCO's adopted opinion is silent on the GDPR and the lead committees have not
+voted. Still contested.
+
+*Assessment before the mandate, kept for the record:*
+
 **Contested.** Council has softened the Commission ("intention" + burden on controller) but the provision
 survives. noyb's empirical data (83.5% of requests not properly answered) is the centrepiece of opposition.
 

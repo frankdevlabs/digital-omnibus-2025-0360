@@ -25,6 +25,32 @@ strict-necessity exceptions. In NL: Telecommunicatiewet **Art 11.7a**.
   [machine-readable signals](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-15--articles-88-machine-readable-consent)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Arts 88a and 88b are deleted** ([GDPR point 15](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-15--articles-88-cookies-ai-li)). Cookie rules
+  stay in the ePrivacy Directive, and there is **no automated or machine-readable consent signal** and no
+  browser duty — the Council dropped Art 88b in June and did not bring it back.
+- **ePrivacy Art 5(3) replaced** ([text](../../extracts/council/ST-14756-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent)): consent under the GDPR
+  remains the rule. No consent is needed where storage or access is *"solely related to and strictly
+  necessary"* for six purposes: (a) transmission; (b) a service explicitly requested; (c) the provider's own
+  aggregated audience measurement; (d) media audience measurement under the European Media Freedom Act;
+  (e) security; (f) measuring contextual advertising that does not process personal data and involves no
+  profiling ([recital 44g](../../extracts/council/ST-14756-2026_recitals.md#recital-44g--contextual-advertising-measurement)).
+- **Refusal:** by *"single-click button or equivalent means"*; after a refusal no new request for the same
+  purpose for *"at least four months"* (six in the 3 September text;
+  [recital 45](../../extracts/council/ST-14756-2026_recitals.md#recital-45--repeated-consent-requests)).
+- **Supervision and dates:** Member States designate the GDPR supervisory authority for Art 5(3)
+  ([Art 15a(5)](../../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2a--article-15a-supervisory-authority)); transposition *"[24 months after the
+  adoption of this Regulation]"* ([Art 17(3)](../../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2b--article-17-transposition)).
+- **New review clause:** a Commission report on privacy-enhancing technologies within *"[12 months]"*
+  ([Art 18](../../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2c--article-18-review-report)). ePrivacy Art 4 is deleted.
+- EU institutions: the parallel EUDPR Art 37 amendment is struck
+  ([text](../../extracts/council/ST-14756-2026_eudpr-art4.md#point-8--article-37-terminal-equipment-consent)).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -110,6 +136,14 @@ proportionate, risk-based solution that still preserves privacy protection.
 → [digest](../advisory/eesc-int1108.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council has departed from the Commission's architecture: cookies stay
+in ePrivacy, with a list of six consent-free purposes, one-click refusal and a four-month pause — and no consent
+signal. The signal (Art 88b) is no longer in the Council text; the Netherlands supported it but reports
+insufficient support in the Council. Parliament has no position yet: the lead ITRE/LIBE committees have not
+voted, and the adopted JURI and IMCO opinions do not touch this provision.
+
+*Assessment before the mandate, kept for the record:*
+
 **Major battle, but reframed.** The conceptual fight ("cookies into GDPR") is — for now — resolved by the
 Council keeping cookies in ePrivacy. The live issue is the **machine-readable signal** article and its
 browser/OS obligations.

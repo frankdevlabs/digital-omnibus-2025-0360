@@ -47,6 +47,26 @@ for anyone reusing personal data for analytics, product development or research.
   [point 6](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-6--article-135-research-exemption-new-paragraph),
   [research definition (point 1)](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)
 
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Art 4(38) — scientific research** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)): the definition is kept,
+  built on objective elements (methodological and systematic approach, scientific and ethical standards,
+  verifiable and transparent results, autonomy and independence), and the closing sentence *"This does not exclude that the research may also aim to further a commercial
+  interest"* is back (struck in the 3 September text).
+- **Art 5(1)(b) — purpose limitation:** further processing for archiving, research or statistics is compatible
+  with the initial purpose, subject to Art 89(1) safeguards, *"independent of the conditions of Article 6(4)"*.
+- **Art 13(5) — information exemption** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-5--article-13-5-information-obligations)): applies
+  only if (a) there are reasonable grounds to believe the data subject already has the controller's identity
+  and the purposes, **and** (b) the processing is not likely to result in a high risk. It does not apply to
+  complex processing, large amounts of data or Art 9/10 data
+  ([recital 36](../../extracts/council/ST-14756-2026_recitals.md#recital-36--information-duties)).
+- **Art 13(6) — research:** the same controller need not inform where that is impossible, disproportionate or
+  would seriously impair the research, subject to Art 89(1) and to making the information public.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament (provisional)
 No operative committee amendment touches the research definition or the Art 13 transparency rules: the JURI
 (PE789.142) and IMCO (PE789.877) committees-for-opinion tabled none, and the lead joint ITRE/LIBE draft report
@@ -80,6 +100,13 @@ case-law) while enabling industrial research, and warns against broad/absolute l
 supports SME-oriented templates and examples. → [digest](../advisory/eesc-int1108.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The package survives in the mandate, with the transparency
+exemption narrowed to two cumulative conditions and an explicit carve-out for risky processing. The
+commercial-research sentence is back in the definition. The joint ITRE/LIBE draft report amends Art 5(1)(b); the
+lead committees have not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **Broadly supported simplification.** The contested points are drafting-level: whether the research criteria
 live in recitals or the enacting terms, how tightly "not high risk" / "clearly circumscribed relationship" is
 bounded, and whether the Art 13(5) derogation reaches directly-collected data.

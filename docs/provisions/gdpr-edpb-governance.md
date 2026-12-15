@@ -37,6 +37,27 @@ opinion — plus a small **DPO-contact** simplification. They are where the Comm
   [point 9a (Art 37(7))](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-9a--article-377-dpo-contact-details)
 
 <a id="parliament-imco-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **Arts 64 and 70** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#points-1214--articles-64--70-edpb-tasks-and-consistency)): Art 64(1)(a) and
+  Art 70(1)(h) are deleted. New EDPB tasks: establish the DPIA and breach lists ((ha), (haa)); *"prepare and
+  transmit to the Commission"* the DPIA template and methodology and the breach template ((hb), (hc)); issue
+  guidelines on Art 32 security measures ((hca)); issue the opinion on pseudonymisation and anonymisation
+  under Art 25a ((hcb)). Art 70(1)(f) adds guidelines on profiling-based decisions under Art 22.
+- **Templates are no longer the EDPB's to establish.** Under Arts 33(8) and 35(6a) the Board proposes and the
+  Commission adopts by implementing act; only the lists are established by the Board.
+- **Art 37(7) (DPO contact details) is not amended** — the simplification described above is gone from the
+  text ([point 9a](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-9a--article-37-dpo-contact-details--not-in-st-1475626)).
+- **Art 57:** paragraph 1(k) deleted; paragraph 4 lets authorities refuse abusive requests
+  ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-11--article-57-supervisory-authority-requests)).
+- **New Art 97(5a)** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-16--article-97-chapter-iv-report)): within *"[six months]"* the
+  Commission reports, with recommendations, on whether Chapter IV obligations are proportionate for SMEs and
+  non-commercial organisations doing low-risk processing.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
 > **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
 > dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
@@ -78,6 +99,13 @@ security-guidance task and the Art 29a opinion, **reflect that ask**. The regula
 [DPIA](../advisory/edpb-edps-jo-2-2026.md#dpia)
 
 ## Status
+**Update — Council mandate (21 October 2026).** Mixed outcome for the EDPB in the mandate: it keeps the lists
+and gains the pseudonymisation opinion and security guidelines, but the templates now pass through a Commission
+implementing act. A Chapter IV review for small organisations (Art 97(5a)) is new. The joint ITRE/LIBE draft
+report amends the same Art 70(1) tasks; the lead committees have not voted.
+
+*Assessment before the mandate, kept for the record:*
+
 **EDPB-empowering, with a live counter-current.** The Council strengthened the EDPB's role (aligned with the
 regulators); Poland pushes back, preferring Commission implementing acts for the lists/templates the EDPB now
 "establishes" (see [DPIA](gdpr-art35-dpia.md) and [breach notification](gdpr-art33-breach-notification.md)).

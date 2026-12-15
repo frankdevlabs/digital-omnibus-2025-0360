@@ -36,6 +36,26 @@ as standalone instruments.
 - See the [repealed-instruments page](../instruments/repealed.md) for the full per-instrument table.
 
 <a id="parliament--juri-draft-opinion"></a>
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+
+- **P2B is amended, not repealed** ([Art 10(1)](../../extracts/council/ST-14756-2026_final-art10-11.md#article-10-amendments-repeals-transitory)). Deleted as of
+  *[date of entry into force]*: Articles 2(11), 2(12), 6, 8 to 10, 12 to 14, 16, 17 and 18(2)–(4). The
+  Commission's repeal of the whole Regulation, with its derogation until 31 December 2032, stays struck.
+- **Repeals in two steps.** DGA Chapters III–VII and the Free Flow of Non-Personal Data Regulation are repealed
+  without a date attached (Art 10(2)); DGA Chapters I–II and the Open Data Directive *"[24 months after the
+  publication in the Official Journal]"* (Art 10(3) — 18 months in the 3 September text).
+- **Application dates (Art 11).** Entry into force on the third day after publication; 18 months for the
+  breach-routing and cyber build-out provisions; 30 months for reporting through the national entry point. The
+  separate six-month date for the ePrivacy Art 5(3) replacement is **struck** — the ePrivacy changes are dated
+  only by the Directive's own new Art 17(3), *"[24 months after the adoption of this Regulation]"*
+  ([text](../../extracts/council/ST-14756-2026_eprivacy-art5.md#point-2b--article-17-transposition)).
+- Annex I (correlation tables) and Annex II (high-value dataset categories) are unchanged
+  ([Annex I](../../extracts/council/ST-14756-2026_final-art10-11.md#annex-i-correlation-table)).
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Parliament — JURI draft opinion (PE789.142, Benifei, 5 Jun 2026)
 > **Update — adopted opinion (4 Nov 2026): unchanged on P2B.** JURI's adopted opinion (PE789.142v02-00, cover
 > dated 11 Nov 2026; 69 amendments; 17 for / 7 against / 0 abstentions —
@@ -133,6 +153,13 @@ the consolidation of data-sharing rules in the Data Act. → [digest](../advisor
 necessary**, with a stronger **European Data Innovation Board**. → [digest](../advisory/eesc-int1108.md)
 
 ## Status
+**Update — Council mandate (21 October 2026).** The Council's line is fixed: P2B kept in a trimmed form, DGA /
+FFNPD / Open Data repealed in two steps. Parliament points the other way on P2B — the joint draft report and
+both adopted opinions (JURI, IMCO) strike the repeal and keep the Regulation whole. Which P2B articles survive
+is a trilogue question; the repeal and ePrivacy dates are still bracketed.
+
+*Assessment before the mandate, kept for the record:*
+
 **P2B is a live battleground.** Most delegations want P2B protections **retained** (several **permanently**),
 so the Council's partial-amendment compromise — and *which* articles ultimately survive — is unsettled. The
 DGA/FFNPD/Open-Data repeals are broadly accepted. Application dates are still **bracketed**.

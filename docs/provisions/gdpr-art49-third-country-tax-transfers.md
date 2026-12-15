@@ -47,6 +47,22 @@ Two linked moves (Presidency NOTE ¶¶12–13):
 **Numbering note:** the Presidency NOTE ¶13 calls it recital **"40a"**, but the Annex operative text numbers it
 **(40b)** — (40a) is a separate recital on supervisory-authority consistency.
 
+## Council — negotiating mandate ST 14756/26 (22 October 2026)
+
+Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the June text.
+
+- **No operative amendment to Art 49.** The replacement of Art 49(1)(d) and the deletion of Art 49(4) that
+  ST 10729/26 introduced are **not in the mandate** ([point 10a](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)). They
+  were dropped in the 3 September text and not restored.
+- **Recital 40b remains**, narrowed ([text](../../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers)): transfers under
+  the derogations of *"Article 49(1), points (d) and (f) to (g)"* *"are not required to be non-repetitive"*,
+  and point (d) is illustrated with *"international data exchange between tax administrations, even where
+  those transfers are repetitive"*. The words "or systematic" are gone.
+- The Council's ST 10729/26 text described above was withdrawn from the Coreper agenda of 26 June and never
+  became the mandate.
+
+Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+
 ## Stakeholder reaction — Association of Accidental Americans (Fabien Lehagre)
 Surfaced via a **LinkedIn post by Fabien Lehagre** (Association of Accidental Americans), the source through
 which this LIMITE mandate reached the tracker. Lehagre argues the Cypriot Presidency **inserted FATCA-enabling
@@ -68,6 +84,13 @@ transfers, the Council mandate would bolster the **Member-State/Council reading*
 Chapter V basis, cutting against the complainants' case.
 
 ## Status
+**Update — Council mandate (21 October 2026).** The derogation has shrunk from an operative amendment to an
+interpretive recital. The mandate does not change Art 49; recital 40b says that public-interest transfers
+between tax administrations may be repetitive. Whether a recital can carry FATCA-style exchanges is the question
+left for the trilogue and for C-804/25.
+
+*Assessment before the mandate, kept for the record:*
+
 **New and contested.** Added in ST 10729/26 (22 June 2026), to be **confirmed at Coreper-II on 26 June 2026** as
 part of the trilogue negotiating mandate (not yet a Council act). No impact assessment; the EDPB–EDPS were not
 consulted on this specific addition (their Joint Opinion 2/2026 predates it). Watch whether it survives Coreper,

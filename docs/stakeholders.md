@@ -91,7 +91,8 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
   (not on the public register); Council position to be fixed at Coreper-II.
   - ▸ **Update — the leaked Irish Presidency compromise (ST 12535/26, 3 Sep 2026).** On **21 Sep 2026** noyb
     **published a leaked Council text** — an Irish Presidency revised compromise, doc **ST 12535/26** (3 Sep,
-    LIMITE, ~158 pp, file 2025/0360), **not yet on the public register** — and campaigned hard against it:
+    LIMITE, ~158 pp, file 2025/0360), **not then on the public register** *(since retrieved from the register and
+    transcribed — [delta](what-changed.md#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926))* — and campaigned hard against it:
     [*"AI: EU Member States plan 'digital expropriation'…"*](https://noyb.eu/en/ai-eu-member-states-plan-digital-expropriation-europeans-interest-ai-companies).
     Schrems' framing: the text would make data use "in the context of AI" **presumptively lawful legitimate
     interest** (renumbering the AI clause **Art 88 bis**), a *"digital expropriation of Europeans"* / *"reverse

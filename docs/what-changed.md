@@ -5,11 +5,56 @@ what moved**: for every tracked provision it traces **current law → Commission
 2025) → Council compromise text → Parliament committee opinions**, so it is clear *which institution changed
 what*.
 
-> **Latest text is now the negotiating mandate [ST 10729/26](../extracts/council/) (22 June 2026).** The
-> provision tables below establish the baseline **through ST 9547/26 (21 May)**; the dedicated
-> **[ST 10729/26 delta section](#st-1072926--the-22-june-negotiating-mandate-δ-vs-st-954726)** immediately
-> after this intro records exactly **what the 22 June mandate carried over vs changed** — read it first for the
-> current state.
+> **Council texts held, newest first:** the Irish Presidency revised compromise **ST 12535/26** (3 September
+> 2026) and the Cyprus Presidency draft mandate **[ST 10729/26](../extracts/council/)** (22 June 2026, never
+> put to Coreper). The provision tables below establish the baseline **through ST 9547/26 (21 May)**; the two
+> delta sections immediately after this intro record what each later text carried over vs changed — read
+> **[ST 12535/26 Δ](#st-1253526--the-3-september-irish-presidency-compromise-δ-vs-st-1072926)** first, then
+> **[ST 10729/26 Δ](#st-1072926--the-22-june-negotiating-mandate-δ-vs-st-954726)**. *(The Council's negotiating
+> mandate ST 14756/26, 22 Oct 2026, is the next text to be integrated here.)*
+
+## ST 12535/26 — the 3 September Irish Presidency compromise (Δ vs ST 10729/26)
+
+ST 12535/26 (LIMITE, 3 September 2026, 158 pp) is the **Irish Presidency's first revised compromise**, sent to
+delegations for the **Antici Group (Simplification) meeting of 11 September 2026**. Its own redline marks
+changes vs the Commission proposal (bold / strikethrough) and vs **ST 10677/26** (18 June; bold underline) —
+*not* vs ST 10729/26. The comparison below is therefore **this repo's own diff** of the two held texts
+(ST 10729/26 → ST 12535/26), strand by strand; every row links to the operative transcription
+([`extracts/council/ST-12535-2026_*`](../extracts/council/)). Working transcriptions — verify against the
+source PDF before relying on them.
+
+**Carried over unchanged:** the Art 4(1) personal-data redefinition stays **deleted**; Art 22 largely restored;
+the **96-hour / high-risk-only** breach regime; **Arts 88a and 88b stay deleted** (cookies remain in ePrivacy
+Art 5(3)); the DPO-contact amendment (Art 37) stays struck; the SDG amendment (Omnibus Art 2); the repeals and
+application dates (Omnibus Arts 10–11); the cyber architecture of an ENISA information point plus
+Member-State national entry points.
+
+**Changed in ST 12535/26:**
+
+| Item | ST 10729/26 (22 June) | **ST 12535/26 (3 September)** |
+|---|---|---|
+| **AI legitimate interest** | whole Art 88a–88c block struck; survives only as recital 33a | **an operative article is back — "Article 88 bis"** (ex Commission 88c): AI development/operation processing *"may be carried out for a legitimate interest … in accordance with Article 6(1)(f)"*; controller must still choose a lawful ground; "appropriate technical and organisational measures and safeguards". The Commission's necessity limb, consent carve-out, child clause, enumerated safeguards and **unconditional right to object stay struck** — [text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-15--article-88-bis-ai-processing); recital [33a](../extracts/council/ST-12535-2026_recitals.md#recital-33a-ai-legitimate-interest) aligned |
+| **Pseudonymisation** | Art 29a with para 2a ("may … effectively prevent persons other than the controller from identifying") | **renumbered Art 25a and rewritten (7 paras):** *"Pseudonymised data shall not be considered personal data for a person if that person is unable to identify the natural person …"*; a person *"is not identifiable where the likelihood of identification is insignificant in practice"*; processors stay bound; onward transfer to a recipient who can identify = processing of personal data; EDPB opinion to be requested within 6 months of entry into force — [text](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-10--article-25a-pseudonymisation); recitals [27a–27c](../extracts/council/ST-12535-2026_recitals.md#recital-27a--27b-pseudonymisation) |
+| **Third-country tax transfers (Art 49)** | Art 49(1)(d) replaced and Art 49(4) deleted + recital 40b (periodic automated tax exchanges) | **operative Art 49 amendment gone**; recital 40b kept but replaced by a general statement that the Art 49(1)(a)–(g) derogations need not be non-repetitive — [point 10a](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers), [recital 40b](../extracts/council/ST-12535-2026_recitals.md#recital-40b--third-country-tax-transfers) |
+| **Breach / DPIA templates (Arts 33, 35)** | EDPB establishes and publishes templates and lists; Commission *may* adopt the template by implementing act | lists stay with the EDPB; for the templates (and DPIA methodology) the **EDPB prepares a proposal, the Commission adopts by implementing act** (new Art 33(8)–(9), Art 35(6a)); notification *"with the support of"* the national entry point (was "via"); 96 h unchanged — [Art 33](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-8--article-33-breach-notification), [Art 35](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-9--article-35-dpia-lists) |
+| **AI / special categories (Art 9)** | "incidentally and residually"; "strictly necessary" in (2)(l); "manifestly" disproportionate effort | "**unintentionally** and residually"; "strictly" struck in (2)(l); "manifestly" struck in 9(5); recital 34 biometric safeguards reworded — [Art 9](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-3--article-9-special-categories) |
+| **Information duties / abusive requests (Arts 13(5), 12(5))** | ST 10729/26 wording | Art 13(5) rebuilt; Art 12(5) burden-of-proof sentence reworded; recital 35 adds requests generated *"by utilising AI agents for malicious automated requests"* — [Art 13(5)](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-5--article-13-5-information-obligations), [Art 12(5)](../extracts/council/ST-12535-2026_gdpr-art3-amendments.md#point-4--article-12-5-abusive-requests) |
+| **ePrivacy Art 5(3) consent-free purposes** | four exceptions (a)–(d) | six, (a)–(f): (c) own-audience measurement recast (no sharing/combining with third-party data); **media audience measurement split out as (d)** (Reg. (EU) 2024/1083 Art 24; immediate pseudonymisation); **new (f) contextual-advertising measurement** (single page visit or search query, no profiling, no retention); the supervisory-authority designation moves to a new Art 15a(5) — [text](../extracts/council/ST-12535-2026_eprivacy-art5.md#article-5-3-terminal-equipment-consent); recitals [44d](../extracts/council/ST-12535-2026_recitals.md#recital-44d--audience-measurement), [44f](../extracts/council/ST-12535-2026_recitals.md#recital-44f--contextual-advertising-measurement) |
+| **EUDPR mirror** | Art 37 (terminal equipment) deleted | **Art 37(2)–(6) restored** for EU institutions ((7)–(10) stay struck); Art 30a rewritten to mirror GDPR Art 25a — [Art 37](../extracts/council/ST-12535-2026_eudpr-art4.md#point-8--article-37-terminal-equipment-consent), [Art 30a](../extracts/council/ST-12535-2026_eudpr-art4.md#point-6b--article-30a-pseudonymisation) |
+| **Cyber reporting channel** | notifications "via" / "made" through the national entry point | eIDAS, DORA and CER now *"with the support of"* / *"supported through"* the entry point (NIS2 Art 23/30 still "via"); the Art 23c report looks at *"further harmonisation efforts on incident reporting"* (was "introducing the unified approach") — [text](../extracts/council/ST-12535-2026_cyber-art6-9.md#article-23b-national-entry-point) |
+| **Data Act — B2G (Art 15a, Art 20)** | emergency-only access | Art 15a(3) gets a **subsidiarity condition** (data not obtainable *"by other means in a timely and effective manner under equivalent conditions"*); Art 20(4) (no compensation for official statistics) extended to Art 15a(2) requests — [Art 15a](../extracts/council/ST-12535-2026_dataact-art1.md#point-7--article-15a), [Art 20](../extracts/council/ST-12535-2026_dataact-art1.md#point-12--article-20) |
+| **Data Act — public-sector data re-use (Chapter VIIc)** | single request track | **Art 32la split into an open-data track and a protected-data track** with separate deadlines; "or documents" struck throughout Art 32 and the re-use provisions; "mandatory" struck in Art 32(1); new re-identification prohibition for re-users (Art 32w); criteria for delegated-act "special conditions" (Art 32x(7)) — [Art 32la](../extracts/council/ST-12535-2026_dataact-art1.md#article-32la), [Art 32](../extracts/council/ST-12535-2026_dataact-art1.md#point-16--article-32), [Art 32w](../extracts/council/ST-12535-2026_dataact-art1.md#article-32w) |
+| **Data Act — enforcement and evaluation** | Art 37(3) struck | **Art 37(3) restored** (GDPR supervisory authorities / EDPS competent for personal-data aspects); Art 49(1)(a) evaluation reworded from "exceptional need" to "public emergency" — [Art 37](../extracts/council/ST-12535-2026_dataact-art1.md#point-18a--article-37), [Art 49](../extracts/council/ST-12535-2026_dataact-art1.md#point-26--article-49) |
+| **Final provisions / annexes** | — | Arts 10–11 unchanged; two corrections in the Annex I correlation table — [text](../extracts/council/ST-12535-2026_final-art10-11.md#annex-i-correlation-table) |
+
+**Open brackets left by the Presidency** (undecided in the source): the SME/small-mid-cap deferral in
+Data Act Art 32i(10) (`[24 months …]`, was `[18`) and the evaluation date in Data Act Art 49(2a).
+
+**How earlier reports of this text held up** (it circulated as a leak from 21 Sep before the register copy
+was available): the noyb / EDRi readings — Art 88 bis restored without the objection right, an "insignificant
+likelihood" identifiability test in Art 25a, Arts 88a/88b deleted, a contextual-advertising measurement
+exemption — **match the text**. The 25 Sep Tweede Kamer rapporteurs' summary that the standalone AI article
+"stays deleted" **does not** (see [`member-state-positions.md`](member-state-positions.md)).
 
 ## ST 10729/26 — the 22 June negotiating mandate (Δ vs ST 9547/26)
 

@@ -3,6 +3,11 @@
 **Tracked because:** the most fundamental change in the package — a relative/controller-centric concept
 of "personal data" would remove data from GDPR scope for actors that cannot identify the individual.
 
+## Where it stands
+- **Commission:** adds sentences to Art 4(1) making personal data relative to the entity holding it; new Art 41a gives the Commission implementing power on pseudonymisation criteria — [text](../../extracts/commission/COM-2025-837_gdpr-art3-amendments.md#point-1--article-4-definitions).
+- **Council — mandate ST 14756/26 (21 Oct 2026):** redefinition deleted, Art 4(1) unchanged from current law; the third-party identifiability question moves to a new Art 25a on pseudonymised data — [text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions).
+- **Parliament:** no position; the joint ITRE/LIBE [draft report](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md) does not amend the Art 4(1) redefinition; the adopted JURI and IMCO opinions do not amend the GDPR.
+
 ## Current law
 Art 4(1) GDPR: "personal data" = any information relating to an identified or identifiable natural
 person; identifiability assessed by "all the means reasonably likely to be used" (Recital 26).
@@ -13,22 +18,11 @@ by means reasonably likely to be used by **that entity**, and does not become pe
 later recipient could identify. New Art 41a gives the **Commission** implementing power on pseudonymisation
 criteria, with an EDPB opinion. Recitals 27a/27b. Cites CJEU *EDPS v SRB* (C-413/23 P).
 
-## Council — ST 9547/26 (21 May 2026)
-- **Art 4(1) addition: DELETED** (point 1(a) struck). Art 4(1) remains as today.
-- **Art 41a Commission implementing power: DELETED**, replaced by new **Art 29a** (EDPB opinion mechanism)
-  and an EDPB guideline task under Art 70.
-- A clarifying recital remains, pointing back to existing Recital 26.
-- → [Operative text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-1--article-4-definitions),
-  [Art 29a](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-10--article-29a-pseudonymisation)
-- → See the dedicated [pseudonymisation & data-protection-by-design provision](gdpr-pseudonymisation-by-design.md)
-  for the mechanics of new Art 29a and Art 25.
-
-<a id="parliament-imco-draft-opinion"></a>
 ## Council — negotiating mandate ST 14756/26 (22 October 2026)
 
-Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+Coreper agreed the mandate on 21 October 2026 (ST 14756/26, public); it is the Council position for the trilogue.
 
-- **The redefinition stays deleted** ([point 1](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)): the Commission's
+- **The redefinition is deleted** ([point 1](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-1--article-4-definitions)): the Commission's
   sentences making personal data relative to the entity holding it are struck, so Art 4(1) is unchanged from
   current law. The cookie-related definitions (32)–(37) are struck too; only the scientific-research
   definition (38) is added.
@@ -41,36 +35,18 @@ Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 1475
   have the means to identify *"if the likelihood of identification appears in reality to be insignificant"*
   (impossibility, disproportionate effort or a legal prohibition).
 
-Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+<a id="parliament-imco-draft-opinion"></a>
+## Parliament
 
-## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
-> **Update — adopted opinion (10 Nov 2026): not carried over.** IMCO's adopted opinion (PE789.877v02-00, cover
-> dated 20 Nov 2026; 113 amendments; 28 for / 11 against / 7 abstentions —
-> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) contains **no amendment to GDPR Art
-> 4(1) or recital 27**. It amends only the Data Act (Article 1), NIS2 (Article 6) and P2B (new Article 9a,
-> Article 10) parts of the proposal; its
-> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
-> states that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
-> any endorsement of, or position on, their substance". The deletion of the added Art 4(1) sentences (draft Am
-> 98) and the rewording of recital 27 (draft Am 17) — described below — were **not carried over**
-> ([draft → adopted comparison](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion));
-> the text below is kept as the record of the 8 Jun 2026 **draft**. JURI's adopted opinion (PE789.142v02-00,
-> adopted 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) is likewise
-> data-acquis-only. Neither opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not
-> happened.
+No position adopted; the lead joint ITRE/LIBE committee vote has not been held.
 
-No joint ITRE/LIBE draft report yet, but the **IMCO draft opinion** opposes the redefinition: it **deletes**
-the Commission's added relative/controller-centric sentences in **Art 4(1)** — the amendment is "deleted"
-([Am 98](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98)). The rapporteur's
-justification: *"Preserving the definition of personal data is essential for the EU's fundamental rights
-based approach for European consumers."* IMCO also **rewords recital 27**
-([Am 17](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-17)) to "preserve the same or
-higher level of data protection", to interpret Art 4 in line with CJEU case-law, and to have the supervisory
-authorities within the EDPB "continue supporting controllers and processors while remaining independent"
-(dropping the Commission's implementing-act criterion). Net: IMCO opposes the redefinition — the **same
-direction** as the Council deletion and the EDPB-EDPS. JURI's draft opinion is data-acquis-only, so on this
-GDPR-strand provision JURI is silent. A committee-for-opinion text, not the lead draft report; amendment
-deadline 8 Jul 2026. Via triage [#61](../triage/2026-06-18-issue-61.md).
+- **Joint ITRE/LIBE draft report** (PE786.818, 22 Jun 2026): does not amend the Art 4(1) redefinition; its only Art 4
+  amendments are drafting changes to definitions (32) and (33) ([Am 43](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-43),
+  [Am 44](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-44)).
+- **Adopted opinions** — [JURI](../../extracts/parliament/JURI-AD-789142_committee-opinion.md) (4 Nov 2026) and
+  [IMCO](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md) (10 Nov 2026): no amendment to GDPR Art 4(1) or recital 27; IMCO's
+  [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification) says the GDPR, EUDPR and ePrivacy provisions "are left untouched
+  by the Opinion, without this implying any endorsement of, or position on, their substance".
 
 ## EDPB–EDPS
 **Strongly urge co-legislators not to adopt** the redefinition (Joint Opinion 2/2026, ¶21): it is a
@@ -104,24 +80,18 @@ claims — not this file.) A ruling for the **relative** reading would vindicate
 that a **third party's knowledge** suffices would cut against it — so the Court may settle, after this file
 concludes, the very question the co-legislators chose to drop. Builds on **Breyer** (C-582/14, dynamic IP
 addresses) and sits alongside **EDPS v SRB** (C-413/23 P), the case law the Art 4(1) addition purported to
-codify. Surfaced via Bluesky (`T3-01`, 29 Sep 2026, with the OJ notice screenshot) — [triage #163](../triage/2026-09-30-issue-163.md).
+codify → [triage #163](../triage/2026-09-30-issue-163.md).
 
 ## Status
-**Update — Council mandate (21 October 2026).** Art 4(1) itself is safe in the Council mandate, but a relative
-reading returns in narrower form through Art 25a for pseudonymised data in the hands of third parties. That
-article, not Art 4, is where the argument now sits.
+Art 4(1) itself is safe in the Council mandate, but a relative reading returns in narrower form through Art 25a
+for pseudonymised data in the hands of third parties. That article, not Art 4, is where the argument now sits.
+The absolute-vs-relative identifiability question also sits before the CJEU in **C-654/25** (above).
 
-*Assessment before the mandate, kept for the record:*
-
-**Council has dropped it.** Likely cross-institutional consensus *not* to redefine. Watch for any attempt
-to reintroduce a softer Art 4 clarification under the Irish Presidency or by industry amendment. The
-absolute-vs-relative identifiability question also sits before the CJEU in **C-654/25** (above).
-
-**Parallel amendment of the same article by another file:** the agreed **Omnibus IV** text (2025/0130,
+**Parallel amendment by another file:** the agreed **Omnibus IV** text (2025/0130,
 Coreper 26 Jun 2026, [ST 10978/26](../../sources/README.md#council-documents)) inserts **new Art 4
 points (27) and (28)** — SME and small-mid-cap (SMC) definitions — into the GDPR. It does not touch
-Art 4(1), so no substantive clash with this provision, but any consolidated Art 4 text drafted in
-this file's trilogue must build on that amended base → [instrument page](../instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
+Art 4(1), but any consolidated Art 4 text drafted in this file's trilogue must build on that amended
+base → [instrument page](../instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
 
 ## Member-State signals (WK 3736/26)
 - **FR** — welcomes the deletion; wants the EDPB to give a **binding opinion** (not soft guidelines) on
@@ -144,3 +114,18 @@ this file's trilogue must build on that amended base → [instrument page](../in
 - Will **C-654/25** (dynamic IP addresses / third-party knowledge) settle the absolute-vs-relative
   identifiability question the co-legislators dropped — and could a *relative*-reading judgment reopen the
   case for an Art 4(1) clarification in this file's trilogue?
+
+## History
+
+Superseded texts, kept for reference. Which Council text moved what, and when:
+[what-changed](../what-changed.md#st-14756-delta).
+
+- <a id="council--st-954726-21-may-2026"></a>**Council ST 9547/26 (21 May 2026):** Art 4(1) addition deleted (point 1(a) struck); Art 41a implementing power
+  deleted, replaced by an Art 29a EDPB-opinion mechanism and an Art 70 guideline task; a clarifying recital points to
+  Recital 26 — [text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-1--article-4-definitions) ·
+  [Art 29a](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-10--article-29a-pseudonymisation) ·
+  [pseudonymisation page](gdpr-pseudonymisation-by-design.md).
+- <a id="parliament--imco-draft-opinion-pe789877-agius-saliba-8-jun-2026"></a>**IMCO draft opinion (PE789.877, 8 Jun 2026) — not carried into the adopted opinion:** deleted the Commission's
+  added Art 4(1) sentences ([Am 98](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-98)); reworded recital 27, dropping the
+  implementing-act criterion ([Am 17](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-17)) —
+  [draft → adopted](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#what-changed-against-the-draft-opinion) · [triage #61](../triage/2026-06-18-issue-61.md).

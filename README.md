@@ -10,10 +10,9 @@ Platform-to-Business (P2B), and cyber incident-reporting** rules.
 > separate, faster track. See [`docs/instruments/repealed.md`](docs/instruments/repealed.md) and
 > [`STATUS.md`](STATUS.md) for why the two are kept apart.
 
-**Current status (high level):** the Council has its negotiating mandate (agreed by Coreper on 21 October
-2026, ST 14756/26); the European Parliament has no position yet — joint ITRE/LIBE draft report and 1,762
-tabled amendments, JURI and IMCO opinions adopted, lead-committee vote reported for early 2027. No trilogue
-yet. Full snapshot in **[`STATUS.md`](STATUS.md)**.
+**Current status (high level):** the **Council agreed its negotiating mandate** on 21 October 2026
+([ST 14756/26](extracts/council/)); **Parliament has no position yet** — the joint ITRE/LIBE vote is reported,
+not confirmed, for February 2027 — so there is **no trilogue**. Snapshot: **[`STATUS.md`](STATUS.md)**.
 
 ---
 

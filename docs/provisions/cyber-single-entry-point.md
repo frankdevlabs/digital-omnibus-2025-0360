@@ -3,6 +3,11 @@
 **Tracked because:** the biggest *operational* change for regulated (esp. financial) entities — one portal
 for incident reports across GDPR, NIS2, DORA, CER and eIDAS.
 
+## Where it stands
+- **Commission:** new NIS2 Arts 23a–23d — an ENISA incident-reporting information point plus Member State national entry points ("report once, share many"); application 18 months (extendable to 24) — [text](../../extracts/commission/COM-2025-837_cyber-art6-9.md#article-6--amendments-to-the-nis2-directive-eu-20222555).
+- **Council — mandate ST 14756/26 (21 Oct 2026):** two tiers — an ENISA information point that informs and directs, national entry points that receive the reports; build-out at 18 months, reporting through the entry point at 30 months — [text](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point).
+- **Parliament:** no position; the joint ITRE/LIBE draft report adds NIS2 guidance and a common notification template ([Am 75–76](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-75)); IMCO's adopted opinion amends the NIS2 side ([Am 106–109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)); JURI's has no amendment on Articles 6–9.
+
 ## Current law
 Separate incident-reporting channels and deadlines under NIS2 (Art 23), DORA (Art 19), CER (Art 15),
 eIDAS (Arts 19a/24/45a) and GDPR (Art 33).
@@ -12,20 +17,11 @@ New NIS2 **Arts 23a–23d**: an ENISA-operated **incident-reporting information 
 **national entry points**, enabling "report once, share many"; consequential routing amendments to GDPR,
 DORA, CER and eIDAS. Application 18 months (extendable to 24).
 
-## Council — ST 9547/26
-- **Retained.** ENISA builds an **incident-reporting information point** (Art 23a) that *identifies*
-  applicable obligations and redirects — it does **not** store notifications; **Member States** build
-  interoperable **national entry points** (Art 23b) that actually receive reports; harmonisation framework
-  (Art 23c) and cross-border notification (Art 23d).
-- Reporting switch-over to the entry point: **30 months** from entry into force (was 24).
-- → [Operative text](../../extracts/council/ST-9547-2026_cyber-art6-9.md)
-
-<a id="parliament-imco-draft-opinion"></a>
 ## Council — negotiating mandate ST 14756/26 (22 October 2026)
 
-Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+Coreper agreed the mandate on 21 October 2026 (ST 14756/26, public); it is the Council position for the trilogue.
 
-- **Two tiers, as before.** An ENISA *incident reporting information point* that informs and directs
+- **Two tiers.** An ENISA *incident reporting information point* that informs and directs
   ([NIS2 Art 23a](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23a-information-point)) and Member-State-run **national entry points** that
   receive the reports ([Art 23b](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point)).
 - **Channel wording differs by instrument.** NIS2 Arts 23(1) and 30(1): reports go *"via"* the national entry
@@ -34,41 +30,24 @@ Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 1475
 - **Dates** ([Omnibus Art 11](../../extracts/council/ST-14756-2026_final-art10-11.md#article-10-amendments-repeals-transitory)): the institutional build-out applies
   **18 months** after entry into force, the duty to report through the national entry point **30 months** after.
   Several deadlines inside Arts 23b–23c are still in square brackets.
-- Between the 3 September compromise and the mandate only recitals 49, 54 and 55 were reworded
-  ([recital 54](../../extracts/council/ST-14756-2026_recitals.md#recital-54--reporting-templates)); the operative Articles 6–9 did not move.
+- **Recitals 49, 54 and 55** cover the national entry point, sector-specific adaptation of the reporting templates
+  ([recital 54](../../extracts/council/ST-14756-2026_recitals.md#recital-54--reporting-templates)) and data flows between authorities.
 
-Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+<a id="parliament-imco-draft-opinion"></a>
+## Parliament
 
-## Parliament — IMCO draft opinion (PE789.877, Agius Saliba, 8 Jun 2026)
-> **Update — adopted opinion (10 Nov 2026).** IMCO's adopted opinion (PE789.877v02-00, cover dated 20 Nov 2026;
-> 113 amendments; 28 for / 11 against / 7 abstentions —
-> [extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) **does not carry over the GDPR Art
-> 33(7a) non-regression safeguard** described below (draft Am 110): it contains no GDPR amendment at all, its
-> [short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)
-> stating that the GDPR, EUDPR and ePrivacy provisions "are left untouched by the Opinion, without this implying
-> any endorsement of, or position on, their substance". New against the draft, it amends the **NIS2** side of
-> the single-entry point (Article 6 of the proposal): Commission guidance on harmonised application of NIS2 (new
-> Art 14a, [Am 106](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)); "entities
-> using the single-entry point receive an electronic confirmation of submission" (Art 23a(3)(ea),
-> [Am 107](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-107)); a single notification
-> "shall be used" — Commission: "can be used" — to fulfil the other Union reporting obligations (Art 23a(3)(f),
-> [Am 108](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-108)); and a common
-> notification template adopted by implementing act (Art 23a(3a),
-> [Am 109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-109)). Recitals 50–51 are
-> amended ([Am 21](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-21),
-> [Am 22](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-22)). JURI's adopted opinion
-> (PE789.142v02-00, 4 Nov 2026 — [extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md)) has
-> no amendment on Articles 6–9. The text below is kept as the record of the 8 Jun 2026 **draft**. Neither
-> opinion is Parliament's position; the lead joint ITRE/LIBE committee vote has not happened.
+No position adopted; the lead joint ITRE/LIBE committee vote has not been held.
 
-The joint ITRE/LIBE draft report is still **pending**. The **IMCO draft opinion** is broadly supportive of the
-single reporting point but adds a non-regression safeguard — the same new GDPR Art 33(7a) — that the single
-entry point **"shall not result in lowering the level of security, privacy, consumer and data protection nor
-limit the power of supervisory authorities"**
-([Am 110](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110)). Net: IMCO supports the
-SEP with an explicit floor on protection and supervisory powers. **JURI** is silent here — its draft opinion
-is data-acquis-only. A committee-for-opinion text, not the draft report; amendment deadline 8 Jul 2026. Via
-triage [#61](../triage/2026-06-18-issue-61.md).
+- **Joint ITRE/LIBE draft report** (PE786.818, 22 Jun 2026): adds Commission guidance on harmonised application of NIS2
+  (new Art 14a, [Am 75](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-75)), a common single-entry-point notification template by implementing act
+  (Art 23a(3a), [Am 76](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-76)) and a 'report-once' recital 49a ([Am 11](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-11)).
+- **Adopted opinions** — [JURI](../../extracts/parliament/JURI-AD-789142_committee-opinion.md) (4 Nov 2026) and [IMCO](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md) (10 Nov 2026): JURI has no amendment on Articles 6–9;
+  IMCO amends the NIS2 side only and contains no GDPR amendment ([short justification](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#short-justification)).
+- **IMCO's adopted NIS2 amendments:** Commission guidance (Art 14a, [Am 106](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)); "an electronic confirmation
+  of submission" (Art 23a(3)(ea), [Am 107](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-107)); a single notification "shall be used" — Commission: "can be
+  used" — for the other Union reporting obligations (Art 23a(3)(f), [Am 108](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-108)); a common notification
+  template by implementing act (Art 23a(3a), [Am 109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-109)); recitals 50–51
+  ([Am 21](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-21), [Am 22](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-22)).
 
 ## EDPB–EDPS
 **Strongly support** the single-entry point (Joint Opinion 2/2026, ¶85): an EEA-wide SEP eases reporting
@@ -102,17 +81,27 @@ harmonisation** with the shorter NIS2/DORA/eIDAS/CER deadlines (¶79).
 - → [`../member-state-positions.md`](../member-state-positions.md)
 
 ## Status
-**Update — Council mandate (21 October 2026).** The Council position is now fixed in the mandate: two-tier
-architecture, 18-month build-out, 30-month reporting switch-over. On the Parliament side IMCO's adopted opinion
-amends the NIS2 part (guidance, a confirmation of submission, a common notification template); the lead
-committees have not voted.
+The Council position is fixed in the mandate: two-tier architecture, 18-month build-out, 30-month reporting
+switch-over. On the Parliament side IMCO's adopted opinion amends the NIS2 part (guidance, a confirmation of
+submission, a common notification template); the lead committees have not voted.
 
-*Assessment before the mandate, kept for the record:*
-
-**Likely consensus.** Priority workstream for financial institutions: map current GDPR/NIS2/DORA reporting
-channels to the future national entry point; note the 30-month horizon and the fallback (alternative means
-where the entry point is technically unavailable).
+Priority workstream for financial institutions: map current GDPR/NIS2/DORA reporting channels to the future
+national entry point; note the 30-month horizon.
 
 ## Open questions
 - ENISA's "8 FTE" resourcing estimate vs 24/7 multilingual scope.
 - How DORA's stricter financial-sector templates feed the common format.
+
+## History
+
+Superseded texts, kept for reference. Which Council text moved what, and when:
+[what-changed](../what-changed.md#st-14756-delta).
+
+- <a id="council--st-954726"></a>**Council ST 9547/26 (May 2026):** retained — ENISA information point (Art 23a) identifies obligations and
+  redirects, storing no notifications; national entry points (Art 23b) receive reports; harmonisation framework
+  (Art 23c), cross-border notification (Art 23d); switch-over at 30 months (was 24) —
+  [text](../../extracts/council/ST-9547-2026_cyber-art6-9.md) · [NIS2 amendments](../../extracts/council/ST-9547-2026_cyber-art6-9.md#article-6--amendments-to-the-nis2-directive-eu-20222555).
+- <a id="parliament--imco-draft-opinion-pe789877-agius-saliba-8-jun-2026"></a>**IMCO draft opinion (PE789.877, 8 Jun 2026) — not carried into the adopted opinion:** supportive;
+  non-regression safeguard (new GDPR Art 33(7a)): the single entry point "shall not result in lowering
+  the level of security, privacy, consumer and data protection nor limit the power of supervisory authorities"
+  ([Am 110](../../extracts/parliament/IMCO-PA-789877_draft-opinion.md#amendment-110)) — [triage #61](../triage/2026-06-18-issue-61.md).

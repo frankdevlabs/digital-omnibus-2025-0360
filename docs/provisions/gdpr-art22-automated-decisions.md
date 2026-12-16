@@ -3,6 +3,11 @@
 **Tracked because:** the Commission sought to make solely-automated decisions easier to justify under
 the contractual-necessity gateway.
 
+## Where it stands
+- **Commission:** rewrites Art 22 so that the contractual-necessity exception applies "regardless of whether the decision could be taken otherwise than by solely automated means" — [text](../../extracts/commission/COM-2025-837_gdpr-art3-amendments.md#point-7--article-22-automated-decisions).
+- **Council — mandate ST 14756/26 (21 Oct 2026):** Art 22 stays close to current law — the right not to be subject to a solely automated decision, with the three existing gateways; the Commission's "regardless of whether…" clause is struck — [text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions).
+- **Parliament:** no position; the joint ITRE/LIBE draft report restores the right not to be subject to solely automated decisions ([Am 51](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-51)); the adopted JURI and IMCO opinions do not amend Art 22.
+
 ## Current law
 Art 22(1): right not to be subject to a solely-automated decision with legal/similarly significant effect,
 save (a) contractual necessity, (b) Union/MS law, (c) explicit consent.
@@ -11,15 +16,9 @@ save (a) contractual necessity, (b) Union/MS law, (c) explicit consent.
 Rewrites Art 22 so that the contractual-necessity exception applies "regardless of whether the decision
 could be taken otherwise than by solely automated means", among other clarifications (Recital 38).
 
-## Council — ST 9547/26
-- **Largely restored to current GDPR.** The right-based framing ("shall have the right not to be subject")
-  is kept; the **"regardless of whether…" clause in (a) is deleted**; Recital 38 deleted.
-- Paragraphs 2 and 3 (safeguards; special-category limits) retained.
-- → [Operative text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)
-
 ## Council — negotiating mandate ST 14756/26 (22 October 2026)
 
-Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the May text.
+Coreper agreed the mandate on 21 October 2026 (ST 14756/26, public); it is the Council position for the trilogue.
 
 - **Art 22 stays close to current law** ([text](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)): the data
   subject keeps *"the right not to be subject to"* a solely automated decision, with the three existing
@@ -29,18 +28,16 @@ Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 1475
   and the right to contest. Special-category data only under Art 9(2)(a) or (g).
 - The EDPB gets an express task to issue guidelines on the criteria for profiling-based decisions
   ([Art 70(1)(f)](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#points-1214--articles-64--70-edpb-tasks-and-consistency)).
-- No change against the 3 September text.
 
-Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+<a id="parliament-provisional"></a>
+## Parliament
 
-## Parliament (provisional)
-No committee amendment touches Art 22: neither the JURI (PE789.142) nor the IMCO (PE789.877) opinion — as
-drafted or as adopted in November 2026
-([JURI extract](../../extracts/parliament/JURI-AD-789142_committee-opinion.md),
-[IMCO extract](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md)) — contains one, and the lead
-joint ITRE/LIBE draft report is pending (Oeil: "Awaiting committee decision"). On the
-merits Parliament is expected to side with the Council's de-escalation (the Council largely restored the
-current Art 22), but this is an expectation pending the joint report, not a tabled position.
+No position adopted; the lead joint ITRE/LIBE committee vote has not been held.
+
+- **Joint ITRE/LIBE draft report** (PE786.818, 22 Jun 2026): restores the right not to be subject to a solely automated
+  decision ([Am 51](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-51)) and replaces Art 22(3) to define "meaningful human intervention"
+  ([Am 53](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-53)); recital 38 is amended as well ([Am 6](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-6)).
+- **Adopted opinions** — [JURI](../../extracts/parliament/JURI-AD-789142_committee-opinion.md) (4 Nov 2026) and [IMCO](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md) (10 Nov 2026): no amendment to Art 22.
 
 ## EDPB–EDPS
 **Retain the in-principle prohibition** (Joint Opinion 2/2026, ¶66): the CJEU (*SCHUFA*, C-634/21) reads
@@ -73,20 +70,14 @@ would then expressly not require that a decision be based solely on automated pr
 **Digital Omnibus** (this file, COM(2025) 837). She **declines to give it interpretive weight** because it
 "has not yet entered into force and has not even been approved by the Parliament and the Council in its
 current form". The clause she describes is exactly the Commission's "regardless of whether the decision
-could be taken otherwise than by solely automated means" — which the **Council has since deleted**
+could be taken otherwise than by solely automated means" — which the **Council has deleted**
 ([ST 9547/26](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions)).
-An AG Opinion is **non-binding**; the Court's judgment is pending. Surfaced via a Tier-3 Bluesky post
-(`T3-01`, Montezuma, [15 Oct 2026](https://bsky.app/profile/montezumachavez.bsky.social/post/3mxxaoc2nm22n)) —
-see [triage #175](../triage/2026-10-16-issue-175.md).
+An AG Opinion is **non-binding**; the Court's judgment is pending →
+[triage #175](../triage/2026-10-16-issue-175.md).
 
 ## Status
-**Update — Council mandate (21 October 2026).** Settled on the Council side — the mandate leaves Art 22
-essentially as it is today. The joint ITRE/LIBE draft report amends Art 22(1) and (3); the lead committees have
-not voted.
-
-*Assessment before the mandate, kept for the record:*
-
-**De-escalated by Council.** Among the less contentious items now; unlikely to be a major trilogue battle.
+Settled on the Council side — the mandate leaves Art 22 essentially as it is today. The joint ITRE/LIBE draft
+report amends Art 22(1) and (3); the lead committees have not voted.
 
 ## Member-State signals (WK 3736/26)
 - **FR** — supports **keeping the current Article 22** (prohibition + derogation), i.e. backs deleting the
@@ -103,3 +94,13 @@ not voted.
 
 ## Open questions
 - Will any residual "less intrusive solution" wording survive in recitals?
+
+## History
+
+Superseded texts, kept for reference. Which Council text moved what, and when:
+[what-changed](../what-changed.md#st-14756-delta).
+
+- <a id="council--st-954726"></a>**Council ST 9547/26 (May 2026):** largely restored to current GDPR — right-based framing kept, the
+  "regardless of whether…" clause in (a) and Recital 38 deleted, paragraphs 2 and 3 (safeguards; special-category
+  limits) retained — [text](../../extracts/council/ST-9547-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions).
+- **Council ST 10729/26 (22 Jun 2026):** unchanged — [text](../../extracts/council/ST-10729-2026_gdpr-art3-amendments.md#point-7--article-22-automated-decisions).

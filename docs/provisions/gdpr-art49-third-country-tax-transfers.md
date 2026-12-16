@@ -1,11 +1,15 @@
 # GDPR Art 49 / recital 40b — third-country transfers for tax cooperation (FATCA)
 
-**Tracked because:** the Council's **ST 10729/26** negotiating mandate (22 June 2026) adds — late, at
-delegations' request and **with no impact assessment** — a derogation pathway through **GDPR Chapter V**
-(international transfers) for **periodic/automated transfers of personal data to third countries for tax
-cooperation**, i.e. the **FATCA** mechanism. GDPR Chapter V was **untouched by the Commission proposal**, so
-this is wholly new scope for the file, introduced at the mandate stage. It intersects the pending CJEU case
+**Tracked because:** the Council added — late, at delegations' request and **with no impact assessment** —
+a pathway through **GDPR Chapter V** (international transfers) for **repetitive transfers of personal data to
+third countries for tax cooperation**, i.e. the **FATCA** mechanism. GDPR Chapter V was **untouched by the
+Commission proposal**, so this is wholly new scope for the file. It intersects the pending CJEU case
 **C-804/25** on whether FATCA transfers are compatible with the GDPR.
+
+## Where it stands
+- **Commission:** silent — COM(2025) 837 does not amend Chapter V or Art 49 — [text](../../extracts/commission/COM-2025-837_gdpr-art3-amendments.md).
+- **Council — mandate ST 14756/26 (21 Oct 2026):** no operative amendment to Art 49; recital 40b says transfers under Art 49(1)(d) and (f)–(g) need not be non-repetitive, naming exchanges between tax administrations — [text](../../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers).
+- **Parliament:** no position; neither the joint ITRE/LIBE [draft report](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md) nor the adopted JURI and IMCO opinions amend Art 49.
 
 ## Current law
 GDPR **Chapter V** (Arts 44–50) governs transfers to third countries. Absent an adequacy decision (Art 45) or
@@ -19,54 +23,20 @@ likely to be used" test and the Chapter V safeguards otherwise apply.
 (¶12), the delegations' tax-transfer request "could only be addressed through a possible amendment to Chapter V
 of the GDPR … which has not been amended by the Commission proposal", so earlier compromises did not include it.
 
-## Council — ST 10729/26 (22 June 2026) — **new**
-Two linked moves (Presidency NOTE ¶¶12–13):
-
-1. **Operative — a "slight amendment" to Article 49** (GDPR extract,
-   [point 10a](../../extracts/council/ST-10729-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)):
-   - **49(1)(d) replaced** → "the transfer is necessary for important reasons of public interest **as recognised
-     in Union law or in the law of the Member State to which the controller is subject**";
-   - **49(4) deleted** (its content is now folded into point (d)).
-   This is largely a **relocation** of the existing Art 49(4) clause into the operative derogation — affirming
-   that the public interest must be grounded in Union or Member-State law.
-
-2. **Interpretive — new [recital 40b](../../extracts/council/ST-10729-2026_recitals.md#recital-40b--third-country-tax-transfers)**
-   (the substantive payload): "important reasons of public interest" within Art 49(1)(d) **include** "the
-   implementation, application and compliance with **international agreements or administrative arrangements on
-   mutual assistance or cooperation in tax matters** concluded by a Member State with a third country or an
-   international organisation **where personal data are exchanged on a periodic or automated basis**." Member
-   States "should ensure that appropriate safeguards are provided"; and where the competent authority finds the
-   data subject's rights override the public interest, "the transfer should not take place."
-
-> **Why the recital does the work.** The operative Art 49 edit is modest; the **recital** is what newly
-> characterises FATCA-type *periodic/automated* tax-data flows as falling within the Art 49(1)(d) public-interest
-> derogation. That is exactly the contested legal question — whether the recurring, bulk transfer of bank data
-> to a third-country tax authority can rest on a Chapter V derogation rather than requiring adequacy/appropriate
-> safeguards.
-
-**Numbering note:** the Presidency NOTE ¶13 calls it recital **"40a"**, but the Annex operative text numbers it
-**(40b)** — (40a) is a separate recital on supervisory-authority consistency.
-
 ## Council — negotiating mandate ST 14756/26 (22 October 2026)
 
-Coreper agreed the Council's **negotiating mandate** on 21 October 2026 (ST 14756/26, public). It replaces the earlier compromise texts as the Council position for the trilogue; the section above is kept as the record of the June text.
+Coreper agreed the mandate on 21 October 2026 (ST 14756/26, public); it is the Council position for the trilogue.
 
-- **No operative amendment to Art 49.** The replacement of Art 49(1)(d) and the deletion of Art 49(4) that
-  ST 10729/26 introduced are **not in the mandate** ([point 10a](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)). They
-  were dropped in the 3 September text and not restored.
-- **Recital 40b remains**, narrowed ([text](../../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers)): transfers under
+- **No operative amendment to Art 49** ([point 10a](../../extracts/council/ST-14756-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)): the mandate neither
+  replaces Art 49(1)(d) nor deletes Art 49(4).
+- **Recital 40b** ([text](../../extracts/council/ST-14756-2026_recitals.md#recital-40b--third-country-tax-transfers)): transfers under
   the derogations of *"Article 49(1), points (d) and (f) to (g)"* *"are not required to be non-repetitive"*,
   and point (d) is illustrated with *"international data exchange between tax administrations, even where
-  those transfers are repetitive"*. The words "or systematic" are gone.
-- The Council's ST 10729/26 text described above was withdrawn from the Coreper agenda of 26 June and never
-  became the mandate.
-
-Which Council text moved what, and when: [what-changed](../what-changed.md#st-14756-delta).
+  those transfers are repetitive"*.
 
 ## Stakeholder reaction — Association of Accidental Americans (Fabien Lehagre)
-Surfaced via a **LinkedIn post by Fabien Lehagre** (Association of Accidental Americans), the source through
-which this LIMITE mandate reached the tracker. Lehagre argues the Cypriot Presidency **inserted FATCA-enabling
-language into the negotiating mandate via an "innocuous-sounding" recital**, without democratic debate or an
+In a **LinkedIn post** on the June text (ST 10729/26), Fabien Lehagre argues the Cypriot Presidency **inserted
+FATCA-enabling language via an "innocuous-sounding" recital**, without democratic debate or an
 impact assessment, and claims it **recycles GDPR-amendment language previously pushed by Spain and rejected**.
 The objection: a recital is being used to **pre-empt the very Chapter-V compatibility question** now before the
 CJEU, legitimising the automatic annual transfer of "accidental Americans'" bank data to the US IRS. *(The
@@ -79,22 +49,17 @@ The CJEU registered **Case C-804/25** (lodged 10 Dec 2025, accepted 26 Feb 2026)
 **FATCA's compatibility with the GDPR and the Charter**: Articles **45, 46 and 49** on cross-border transfers;
 **5(1)(b)** purpose limitation, **5(1)(c)** data minimisation, **5(1)(e)** storage limitation; **12–14**
 transparency; and **35** (DPIA). Several national DPAs (notably **Belgium**) have already found FATCA transfers
-breach the GDPR. By codifying — at recital level — that Art 49(1)(d) "includes" periodic/automated tax-cooperation
-transfers, the Council mandate would bolster the **Member-State/Council reading** that such transfers have a valid
+breach the GDPR. By stating — at recital level — that Art 49(1)(d) transfers between tax administrations may be repetitive,
+the Council mandate would bolster the **Member-State/Council reading** that such transfers have a valid
 Chapter V basis, cutting against the complainants' case.
 
 ## Status
-**Update — Council mandate (21 October 2026).** The derogation has shrunk from an operative amendment to an
-interpretive recital. The mandate does not change Art 49; recital 40b says that public-interest transfers
-between tax administrations may be repetitive. Whether a recital can carry FATCA-style exchanges is the question
-left for the trilogue and for C-804/25.
+The derogation has shrunk from an operative amendment to an interpretive recital. The mandate does not change
+Art 49; recital 40b says that public-interest transfers between tax administrations may be repetitive. Whether a
+recital can carry FATCA-style exchanges is the question left for the trilogue and for C-804/25.
 
-*Assessment before the mandate, kept for the record:*
-
-**New and contested.** Added in ST 10729/26 (22 June 2026), to be **confirmed at Coreper-II on 26 June 2026** as
-part of the trilogue negotiating mandate (not yet a Council act). No impact assessment; the EDPB–EDPS were not
-consulted on this specific addition (their Joint Opinion 2/2026 predates it). Watch whether it survives Coreper,
-the Parliament's reaction, and any interaction with the C-804/25 proceedings.
+No impact assessment; the EDPB–EDPS were not consulted on this specific addition (their Joint Opinion 2/2026
+predates it).
 
 ## Member-State signals
 - **"Several delegations"** requested the tax-transfer accommodation during earlier Antici Group (Simplification)
@@ -113,4 +78,16 @@ the Parliament's reaction, and any interaction with the C-804/25 proceedings.
   opinion, given the NL "clean cut" position that fundamental-rights GDPR changes belong in a separate process?
 - Is there **reciprocity** (the US does not provide equivalent data to EU tax authorities), and does that bear
   on the proportionality of the public-interest justification?
-</content>
+## History
+
+Superseded texts, kept for reference. Which Council text moved what, and when:
+[what-changed](../what-changed.md#st-14756-delta).
+
+- <a id="council--st-1072926-22-june-2026--new"></a>**Council ST 10729/26 (22 June 2026) — operative text:** replaced Art 49(1)(d) and deleted Art 49(4), folding its
+  clause into point (d) ([point 10a](../../extracts/council/ST-10729-2026_gdpr-art3-amendments.md#point-10a--article-49-tax-transfers)).
+  Withdrawn from the Coreper agenda of 26 June; never became the mandate. The Art 49 amendment was dropped in the
+  3 September text and not restored.
+- **Council ST 10729/26 — recital 40b:** counted tax-cooperation agreements *"where personal data are exchanged on a
+  periodic or automated basis"* as important reasons of public interest under Art 49(1)(d), with Member-State
+  safeguards and a rights-override carve-out — [text](../../extracts/council/ST-10729-2026_recitals.md#recital-40b--third-country-tax-transfers).
+  Presidency NOTE ¶13 calls it "40a".

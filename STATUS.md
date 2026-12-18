@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 16(2) and 114 TFEU |
 | **OLP stage** | 1st reading — **Council negotiating mandate agreed** (Coreper, 21 Oct 2026); **Parliament has no position yet** (lead ITRE/LIBE vote not held). **No trilogue yet** |
 | **Latest text** | Council **ST 14756/26** (22 Oct 2026), negotiating mandate, public · [operative extracts](extracts/council/) · [what it changed](docs/what-changed.md#st-14756-delta) · [register](sources/README.md#council-documents) |
-| **As of** | **17 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **18 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); Council substance from the mandate extracts in

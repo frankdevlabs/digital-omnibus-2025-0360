@@ -1223,3 +1223,47 @@ documents:
       corroboration. (3) Recommendations to the DiZa committee for the 29 Sep schriftelijk overleg ahead of
       the 12-13 Oct informal Telecom Council. Fetchable (no WAF) via the tweedekamer downloads endpoint;
       committed DOCX. Summary in docs/member-state-positions.md (Netherlands section).
+
+  - id: NL-VSO-2026-11-23
+    title: "Netherlands government answers to the Tweede Kamer — Verslag van een schriftelijk overleg 'naderende Raadspositie Omnibus Digitaal' (kamerstuk 22 112, nr. 4488) + Beslisnota"
+    body: Netherlands
+    date: 2026-11-23
+    limite: false
+    access: public-via-national-parliament
+    url: https://www.tweedekamer.nl/downloads/document?id=2026D60217
+    url_beslisnota: https://www.tweedekamer.nl/downloads/document?id=2026D60218
+    url_detail: https://www.tweedekamer.nl/kamerstukken/detail?id=2026Z25985&did=2026D60217
+    local: sources/member-states/NL-VSO-2026-11-23_naderende-raadspositie-antwoorden_2026-11-23.docx
+    local_beslisnota: sources/member-states/NL-VSO-2026-11-23_beslisnota_2026-11-23.pdf
+    lead_source: >-
+      Tweede Kamer search feed (watchlist T1-16) — surfaced via tracker issue #227
+      (docs/triage/2026-12-24-issue-227.md).
+    notes: >-
+      Verslag van een schriftelijk overleg, kamerstuk 22 112, nr. 4488 (document id 2026D60217; zaak
+      2026Z25985; Beslisnota 2026D60218, "Beantwoording SO Raadspositie Omnibus Digitaal"), vastgesteld
+      23 Nov 2026. The vaste commissie voor Digitale Zaken put written questions (delivered 4 Nov 2026) on
+      the cabinet's 5 Oct 2026 letter (naderende Raadspositie, kamerstuk 22 112, nr. 4452); the
+      Staatssecretarissen of Economische Zaken en Klimaat (Aerdts) and of Justitie en Veiligheid, also for
+      the Staatssecretaris of Binnenlandse Zaken, answered 23 Nov 2026 (fractions D66, VVD, PRO/GL-PvdA, PVV,
+      CDA, JA21). PRIMARY national-government position content (the cabinet's trilogue negotiating line) — a
+      follow-up elaborating and confirming the Dutch STEMVERKLARING announced in NL-KAMERBRIEF-2026-11-02.
+      New/sharper points vs the 2 Nov letter: the stemverklaring was in fact given at the Coreper-II
+      discussion (content reported: no lowering of GDPR protection; existing legitimate-interest conditions
+      apply in full to AI — AI training/operation as such is not a legitimate interest, recital 33a, a Dutch
+      proposal; "residual" special-category AI processing read restrictively; regrets the deleted automated
+      cookie-preference/browser-signal article, will keep pushing); cookie cooling-off = Commission 6 months
+      -> Council 4 months; Art 25a pseudonymisation — cabinet prefers Art 25a(5) to align with recital 26 of
+      the current GDPR (open trilogue point), recitals 27a-27c reflect CJEU case law (SRB, Breyer, Scania) and
+      EDPB guidelines; Art 88 bis — unconditional right to object replaced by a reference to Art 21 GDPR
+      (insufficient Council support), Art 88 bis(1)/(3) + recital 33a keep the full three-step test; Art 97
+      GDPR new 6-month Commission report on proportionality for SMEs/low-risk processing (cabinet positive);
+      incident reporting — the Commission's central EU reporting point (meldpunt) is OUT, replaced by a
+      European information point (informatiepunt, no incident reports to it) + a Member-State national single
+      point (NL = NCSC mijn.ncsc.nl); Data Act keeps the balance, strengthens trade-secret protection, NIS2
+      Annex I/II sectors an example not exhaustive, one SME/small-mid-cap cloud exemption for pre-12-Sep-2025
+      contracts; economic impact (Commission estimates): data-law ~EUR 1 bn one-off + EUR 30-55 m/yr, cookie
+      EUR 820 m/yr and the dropped central point EUR 41.5 m/yr (last two now unquantifiable), P2B never
+      quantified; EDPB/EDPS Opinion 2/2026 (10 Feb 2026) pushed by NL into the Antici Group on Simplification;
+      EP has no position yet and will run its own impact assessment ("dit najaar", scope unclear). Fetchable
+      (no WAF) via the tweedekamer downloads endpoint; DOCX + Beslisnota PDF committed. Substance routed to
+      docs/member-state-positions.md (Netherlands section).

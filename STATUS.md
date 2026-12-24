@@ -64,7 +64,7 @@ The **Council agreed its negotiating mandate** on 21 October 2026 ([ST 14756/26]
 - [ ] **CJEU judgment in C-568/25** (*Universal Versand*, Art 22) — follows the Advocate General's Opinion of 15 Oct 2026 — [triage #175](docs/triage/2026-10-16-issue-175.md).
 - [ ] **Single entry point and DORA** — mandate keeps DORA in the scheme, not the carve-out the ECB asked for — [provision page](docs/provisions/cyber-single-entry-point.md).
 - [ ] **Omnibus IV (2025/0130)** — agreed 26 Jun 2026; amends GDPR Arts 4, 30(5), 40, 42 — watch plenary vote and OJ — [interplay](docs/instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
-- [ ] **Netherlands** — Eerste Kamer report (oral consultation 10 Nov 2026) and cabinet answers to the Tweede Kamer ([triage #185](docs/triage/2026-11-10-issue-185.md) · [#186](docs/triage/2026-11-10-issue-186.md)).
+- [ ] **Netherlands** — written *verslag* of the Eerste Kamer oral consultation of 10 Nov 2026 still to follow ([triage #185](docs/triage/2026-11-10-issue-185.md)). The cabinet's answers to the Tweede Kamer were delivered on **23 Nov 2026** ([VSO 22112-4488](docs/member-state-positions.md#nl-vso-2026-11-23) · [triage #227](docs/triage/2026-12-24-issue-227.md)).
 - [ ] **EDPB** — DPIA-template consultation (deadline ~9 June 2026) and updated pseudonymisation guidelines: outcome still to be checked.
 
 Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).

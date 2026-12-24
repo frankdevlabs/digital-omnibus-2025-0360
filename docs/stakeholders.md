@@ -61,6 +61,19 @@ Positions of regulators, civil society and industry. Links resolve via [`../sour
   by number — that mapping is this repo's.)* → [fault-line #3](fault-lines.md);
   [provision](provisions/gdpr-art88a-88b-cookies.md); register:
   [`BfDI-DATENBAROMETER-2026`](../sources/README.md#advisory-bodies--national-parliaments).
+- **German state DPAs — *netzpolitik* interview (23 Dec 2026).** In a joint *netzpolitik.org* interview
+  ([*"Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen"*](https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/),
+  Ingo Dachwitz, 23 Dec 2026), **Meike Kamp** (Berlin DPA) and **Tobias Keber** (Baden-Württemberg DPA,
+  2026 chair of the *Datenschutzkonferenz*) speak mostly about rising complaint volumes and a national
+  supervision-centralisation plan — both outside file 2025/0360. The one Digital-Omnibus point: asked what
+  she would wish for, Kamp wishes *"dass die Definition personenbezogener Daten im Rahmen des Digitalen
+  Omnibus der EU nicht verändert wird"* (that the definition of personal data not be changed under the EU
+  Digital Omnibus) — reaffirming the German supervisory authorities' standing opposition to the **Art 4(1)
+  personal-data redefinition** (cf. the Berlin DPA's "fundamental pillars" alarm of 21 Sep in the EDRi
+  entry below, and EDPB chair Talus above). *(Media interview, cited by URL; reaffirms a known position —
+  not a new primary document. The complaint-volume and national-centralisation content is out of scope
+  here.)* → [Art 4](provisions/gdpr-art4-personal-data.md);
+  [fault-line #1](fault-lines.md#1-the-concept-of-personal-data-and-pseudonymisation).
 
 ## Member States
 

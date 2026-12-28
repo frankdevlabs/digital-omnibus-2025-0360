@@ -117,6 +117,27 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
     the **#KillTheCookieBanner civil-society open letter** urging the EU to replace cookie banners with a binding
     signal ([campaign](https://killthecookiebanner.eu/)) — consistent with its Art 88b line on
     [fault-line #3](fault-lines.md).
+  - ▸ **Update — Schrems at 40C3 (CCC), via *heise online* (27 Dec 2026).** *heise online*
+    ([Falk Steiner, *"40C3: Datenschutz könnte unter den Omnibus geraten"*](https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html))
+    reports Schrems' **Chaos Communication Congress** talk (Hamburg) warning of a *"heimliches Aushöhlen"*
+    (covert hollowing-out) of data-protection rights via the Digital Omnibus — *"Wie erkennt man tausend
+    kleine Änderungen?"* He holds Commissioners **McGrath** (Justice) and **Virkkunen** (Digital)
+    responsible, calls the **Draghi report** the *"neue Bibel in Brüssel"*, says the **Council produced
+    mainly exemptions and deteriorations** (driven by **Germany** — Chancellery + Digital Ministry), and
+    predicts the **CJEU** *"wird dieses Gesetz töten"* on Charter (Art 8) grounds. On the provisions he
+    reiterates the standing noyb line: redefining **personal data** / excluding pseudonymised data would be
+    an *"absolute Entkernung"* ([Art 4](provisions/gdpr-art4-personal-data.md);
+    [fault-line #1](fault-lines.md)); **legitimate interest for AI training** (Art 6(1)(f)) — objection
+    possible but then no information duty, with undefined "appropriate organisational/technical measures" —
+    is dangerous ([Art 88c](provisions/gdpr-art88c-ai-legitimate-interest.md);
+    [fault-line #2](fault-lines.md)); the new **Art 88a** device-access rules are problematic and the
+    Council deleted **Art 88b** (cookies) after a *"fünfseitigen Google-Einwurf"*
+    ([Art 88a/88b](provisions/gdpr-art88a-88b-cookies.md); [fault-line #3](fault-lines.md)). Parliament is
+    the remaining hope, though he flags CDU/CSU MEPs pushing further weakening under "Simplifizierung".
+    *(Media reportage of a conference talk, cited by URL — reaffirms noyb's standing positions; not a new
+    primary document. The article speaks of "dem Digitalomnibus" generically, cites no procedure number,
+    but every provision it discusses is a GDPR/ePrivacy amendment under 2025/0360, not the AI-Act file
+    2025/0359. Same 40C3 talk as the noyb source page, sibling tracker `T2-01`.)*
 - **noyb — *gdpr-omnibus.eu* MEP amendment ranking (12 Oct 2026).** noyb launched an interactive database
   ([*"Ranking: Who in the EU Parliament fights for your privacy — and who for Big Tech"*](https://noyb.eu/en/ranking-who-eu-parliament-fights-your-privacy-and-who-big-tech);
   tool at [gdpr-omnibus.eu](https://gdpr-omnibus.eu/)) scoring the **1,000+ EP amendments** tabled on the

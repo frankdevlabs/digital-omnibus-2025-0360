@@ -137,7 +137,8 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
     *(Media reportage of a conference talk, cited by URL — reaffirms noyb's standing positions; not a new
     primary document. The article speaks of "dem Digitalomnibus" generically, cites no procedure number,
     but every provision it discusses is a GDPR/ePrivacy amendment under 2025/0360, not the AI-Act file
-    2025/0359. Same 40C3 talk as the noyb source page, sibling tracker `T2-01`.)*
+    2025/0359. Same 40C3 talk as noyb's own [*40c3 — Sources and Materials*](https://noyb.eu/en/40c3-sources-and-materials)
+    page (primary source for the talk — a resources/links hub; recording "to follow"), sibling tracker `T2-01`.)*
 - **noyb — *gdpr-omnibus.eu* MEP amendment ranking (12 Oct 2026).** noyb launched an interactive database
   ([*"Ranking: Who in the EU Parliament fights for your privacy — and who for Big Tech"*](https://noyb.eu/en/ranking-who-eu-parliament-fights-your-privacy-and-who-big-tech);
   tool at [gdpr-omnibus.eu](https://gdpr-omnibus.eu/)) scoring the **1,000+ EP amendments** tabled on the

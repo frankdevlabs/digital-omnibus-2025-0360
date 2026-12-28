@@ -1042,6 +1042,79 @@ compilations (WK 3735/26, WK 3736/26, [WK 11020/26](#wk-11020)).
 
 ---
 
+<a id="nl-vso-2026-11-23"></a>
+## Netherlands (NL) — government answers to the Tweede Kamer, *Verslag van een schriftelijk overleg* (23 November 2026)
+
+The cabinet's written answers to the DiZa committee's questions on its 5 October letter — a follow-up that
+**confirms and fills out** the Dutch stemverklaring announced in the [2 November Kamerbrief](#nl-kamerbrief-2026-11-02).
+
+Kamerstuk **22 112, nr. 4488**, *vastgesteld* 23 November 2026 (document id `2026D60217`; Beslisnota
+`2026D60218`), answered by the Staatssecretarissen of Economic Affairs and Climate (**Aerdts**) and of
+Justice and Security (**Van Bruggen**), also for the Staatssecretaris of the Interior, to questions
+(delivered 4 November 2026) from the fractions D66, VVD, PRO (GroenLinks-PvdA), PVV, CDA and JA21.
+Letter + Beslisnota: [`sources/member-states/`](../sources/README.md#member-state-positions). Quotes are
+from the Dutch original; mandate text: [ST 14756/26](what-changed.md#st-14756-delta).
+
+**The declaration was in fact given.** The letter reports that the Netherlands made its stemverklaring at
+the **Coreper-II discussion** of the compromise. Its reported content: the Omnibus Digitaal must not reduce
+the GDPR level of protection; the existing legitimate-interest conditions must apply **in full** in the AI
+context, and — on a Dutch proposal — *"het trainen of exploiteren van AI als zodanig geen gerechtvaardigd
+belang oplevert"* (assessed case by case, recital 33a); the possibility to process *"residuele"*
+special-category data for AI must be read **restrictively**; the Netherlands is positive on the
+pseudonymisation additions, and **regrets** (*"betreurt"*) that the automated-cookie-preference article was
+deleted and *"blijft zich voor dit punt inzetten bij de trilogen"*.
+
+**New or sharper points vs the 2 November Kamerbrief:**
+
+- **ePrivacy — cookie cooling-off period.** The Commission proposal set **six months** before consent may be
+  asked again; the Council compromise makes it **four months**. For the cabinet what matters is that the
+  period is long enough to meaningfully cut the number of consent requests (consent-fatigue). It
+  acknowledges that where a user manually deletes the stored refusal the four-month period cannot
+  technically be honoured — the recital's toelichting covers that case.
+- **GDPR — Art 25a pseudonymisation.** The cabinet prefers **Art 25a(5)** to align more closely with
+  **recital 26 of the current GDPR**, to avoid legal uncertainty — an explicit *aandachtspunt* for the
+  trilogues. Recitals **27a–27c** encode the "means reasonably likely to be used" test from CJEU case law
+  (SRB, Breyer, Scania) and EDPB guidelines, in line with Dutch drafting proposals; supervision rests with
+  the Autoriteit Persoonsgegevens.
+- **GDPR — Art 88 bis (AI legitimate interest).** The originally proposed **unconditional right to object**
+  was replaced by a reference to **Art 21 GDPR** (insufficient Council support for the unconditional
+  version), so the ordinary objection regime — and its balancing test — applies. Art 88 bis(1) requires
+  compliance with Art 6(1)(f); Art 88 bis(3) requires safeguards; recital 33a confirms the GDPR applies in
+  full (including the Art 13/14 information duties and the Art 5 principles). The cabinet sees **no change**
+  to the protection level; it had sought deletion but there was *"onvoldoende draagvlak"*.
+- **GDPR — Art 97 SME / low-risk evaluation.** The cabinet has a *"positieve grondhouding"* to the new
+  obligation on the Commission to report within **six months** on the proportionality of Chapter-IV
+  obligations for SMEs and low-risk processing.
+- **Incident reporting.** The Commission's **central EU reporting point** (*meldpunt*) under ENISA is **not**
+  part of the Council deal; it is replaced by a European **information point** (*informatiepunt*) that
+  carries no incident reports and only signposts firms to the correct national points, plus a Member-State
+  obligation to run a **national single point** (in the Netherlands, the NCSC via `mijn.ncsc.nl`, bundling
+  Cbw/Wwke/DORA/CRA/NCCS reporting). This meets the cabinet's and the JA21 fraction's national-security
+  concern (no central collection of sensitive 27-Member-State incident data).
+- **Data Act.** The compromise *"behoudt de balans uit de Dataverordening"*; trade-secret protection is
+  strengthened (data holders may refuse/limit/stop sharing where there is a risk of disclosure or of leaks
+  to third countries). The reference to the **NIS2 Annex I/II sectors** is an **example**, not an exhaustive
+  list — other firms/sectors may rely on it too. One SME / small-mid-cap exemption: cloud providers need not
+  meet the Data Act obligations for contracts concluded **before 12 September 2025**; the cabinet is critical
+  of exemptions that weaken the Regulation but accepts targeting SMEs and small mid-caps. It sees no
+  remaining gaps it wishes to address.
+- **Economic impact (Commission estimates).** Data-law changes ≈ **€1 bn one-off + €30–55 m/yr** (expected to
+  still hold, no fundamental change); the cookie rules were estimated at **€820 m/yr** and the dropped
+  central reporting point at **€41.5 m/yr**, but both were significantly changed so the cabinet gives **no
+  new quantification**; the P2B repeal was never quantified by the Commission.
+- **Process.** The **EDPB/EDPS Joint Opinion 2/2026** (10 February 2026) was, *"op voorspraak van
+  Nederland"*, presented in the **Antici Group on Simplification (AGS)** and folded into the negotiations.
+  The Council had **no support** to await a Commission impact assessment; the **European Parliament** has
+  not yet fixed its position and will run **its own impact assessment** (expected *"dit najaar"*, scope and
+  insteek not yet clear).
+
+*Caveat.* As with the 2 November Kamerbrief, this is one government's account of what it obtained and of the
+compromise text; the attributions ("op Nederlands voorstel") are the cabinet's own.
+
+→ [`../TIMELINE.md`](../TIMELINE.md) (2026-11-23) · [`../STATUS.md`](../STATUS.md) · [triage #227](triage/2026-12-24-issue-227.md)
+
+---
+
 ## How this fed the later compromise
 
 Several of the spring positions are visible in the Council's negotiating mandate, ST 14756/26 (Coreper, 21 October 2026) — see [`what-changed.md`](what-changed.md#st-14756-delta):

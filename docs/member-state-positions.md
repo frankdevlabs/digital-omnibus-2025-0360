@@ -713,7 +713,8 @@ The NL proposed process for the rest of the negotiations:
 [`provisions/gdpr-art88c-ai-legitimate-interest.md`](provisions/gdpr-art88c-ai-legitimate-interest.md) (Art 88c — out of scope),
 [`provisions/gdpr-art88a-88b-cookies.md`](provisions/gdpr-art88a-88b-cookies.md) (Art 88a/88b + ePrivacy 5(3) — in scope).
 
-**Eerste Kamer scrutiny (dossier E260003, kamerstuk 36.890).** Procedural throughout, with **no new government position**: the DIGI and EZ/KGG committees' scrutiny of the Omnibus Digitaal ran from April questions to a *mondeling overleg* with the State Secretaries on 10 November 2026.
+<a id="nl-eerste-kamer-scrutiny"></a>
+**Eerste Kamer scrutiny (dossier E260003, kamerstuk 36.890).** **Completed**; procedural throughout, with **no new government position**. The DIGI and EZ/KGG committees' scrutiny of the Omnibus Digitaal ran from April questions to a *mondeling overleg* with the State Secretaries on 10 November 2026, which the committees closed on 24 November 2026. The verbatim report is not published yet.
 
 - **22 May 2026** — the State Secretary of Economic Affairs answers the committees' April questions (*verslag van nader schriftelijk overleg*, 36.890, EK, T).
 - **2 June 2026** — the committees allow contributions for a further *nader schriftelijk overleg* (written consultation) by 30 June 2026; the same day the **European Commission's reaction letter (36.890, EK, V)** answers their questions on the *Omnibus Digitaal*, Omnibus AI and Data Union Strategy.
@@ -727,8 +728,9 @@ The NL proposed process for the rest of the negotiations:
 - **2 Nov 2026** — the State Secretaries send a *brief over het bereikte Raadscompromis* (**36.890, EK, AG**, with annex), the Senate copy of the [2 November Kamerbrief](#nl-kamerbrief-2026-11-02).
 - **3 Nov 2026** — the cabinet answers both question letters (verslagen **36.890, EK, AH** *nader schriftelijk overleg* and **AI** *schriftelijk overleg over de naderende Raadspositie*).
 - **10 Nov 2026** — *mondeling overleg* with the State Secretaries of **EZK** and **J&V** on the Omnibus Digitaal and the information-provision to the Chamber: the recurring grievance that the cabinet had not kept the Kamer timely informed under the *parlementair behandelvoorbehoud* ([triage #185](triage/2026-11-10-issue-185.md)).
+- **24 Nov 2026** — the committees look back on the consultation and take the cabinet's answers (**36.890, EK, AH** and **AI**) for information ([korte aantekening](https://www.eerstekamer.nl/korteaantekening/20261124_digi_en_ez_kgg)). The draft verbatim report went to the members; the public record is the video ([agenda](https://www.eerstekamer.nl/eu/commissievergadering/20261124_digi_en_ez_kgg)).
 
-→ [`../TIMELINE.md`](../TIMELINE.md) (2026-05-22 to 2026-11-10)
+→ [`../TIMELINE.md`](../TIMELINE.md) (2026-05-22 to 2026-11-24)
 
 **Tweede Kamer.**
 

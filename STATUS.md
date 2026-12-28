@@ -58,14 +58,14 @@ The **Council agreed its negotiating mandate** on 21 October 2026 ([ST 14756/26]
 - [ ] **Parliament — joint ITRE/LIBE committee vote** on the draft report and 1,762 amendments; reported for **February 2027**, not confirmed ([triage #215](docs/triage/2026-12-14-issue-215.md)).
 - [ ] **Parliament — decision to enter interinstitutional negotiations** (committee, then plenary); no trilogue can start before it.
 - [ ] **Trilogue start** — not before Parliament has a position; realistically spring 2027 under the Lithuanian Presidency.
-- [ ] **EPRS impact assessment** for LIBE/ITRE — *reported* for Nov/Dec 2026 ([TK rapporteurs' report](docs/member-state-positions.md#netherlands-nl--tweede-kamer-eu-rapporteurs-report-on-the-omnibus-digitaal-25-september-2026)); not yet seen.
+- [ ] **EPRS impact assessment** for LIBE/ITRE — announced, not yet seen; no confirmed date ([TK rapporteurs' report](docs/member-state-positions.md#netherlands-nl--tweede-kamer-eu-rapporteurs-report-on-the-omnibus-digitaal-25-september-2026)).
 - [ ] **AI legitimate interest (Council Art 88 bis)** — Council wants an operative article, EDPB–EDPS opposed one, draft report silent — [provision page](docs/provisions/gdpr-art88c-ai-legitimate-interest.md).
 - [ ] **Pseudonymisation (Council Art 25a)** — when pseudonymised data stops being personal for third parties; CJEU **C-654/25** pending — [provision page](docs/provisions/gdpr-pseudonymisation-by-design.md).
-- [ ] **CJEU judgment in C-568/25** (*Universal Versand*, Art 22) — follows the Advocate General's Opinion of 15 Oct 2026 — [triage #175](docs/triage/2026-10-16-issue-175.md).
+- [ ] **CJEU judgment in C-568/25** (*Universal Versand*, Art 22) — pending, no date set; the Advocate General has given an Opinion — [provision page](docs/provisions/gdpr-art22-automated-decisions.md).
 - [ ] **Single entry point and DORA** — mandate keeps DORA in the scheme, not the carve-out the ECB asked for — [provision page](docs/provisions/cyber-single-entry-point.md).
 - [ ] **Omnibus IV (2025/0130)** — agreed 26 Jun 2026; amends GDPR Arts 4, 30(5), 40, 42 — watch plenary vote and OJ — [interplay](docs/instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
-- [ ] **Netherlands** — written *verslag* of the Eerste Kamer oral consultation of 10 Nov 2026 still to follow ([triage #185](docs/triage/2026-11-10-issue-185.md)). The cabinet's answers to the Tweede Kamer were delivered on **23 Nov 2026** ([VSO 22112-4488](docs/member-state-positions.md#nl-vso-2026-11-23) · [triage #227](docs/triage/2026-12-24-issue-227.md)).
-- [ ] **EDPB** — DPIA-template consultation (deadline ~9 June 2026) and updated pseudonymisation guidelines: outcome still to be checked.
+- [ ] **Netherlands** — the Eerste Kamer has completed its scrutiny; the verbatim report of its oral consultation is not published yet, no date set — [scrutiny](docs/member-state-positions.md#nl-eerste-kamer-scrutiny).
+- [ ] **EDPB** — outcome of the DPIA-template consultation and the updated pseudonymisation guidelines: still to be checked.
 
 Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
 

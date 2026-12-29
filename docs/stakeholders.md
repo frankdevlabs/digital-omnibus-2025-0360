@@ -138,7 +138,12 @@ resist the P2B repeal. → [`member-state-positions.md`](member-state-positions.
     primary document. The article speaks of "dem Digitalomnibus" generically, cites no procedure number,
     but every provision it discusses is a GDPR/ePrivacy amendment under 2025/0360, not the AI-Act file
     2025/0359. Same 40C3 talk as noyb's own [*40c3 — Sources and Materials*](https://noyb.eu/en/40c3-sources-and-materials)
-    page (primary source for the talk — a resources/links hub; recording "to follow"), sibling tracker `T2-01`.)*
+    page (primary source for the talk — a resources/links hub; recording "to follow"), sibling tracker `T2-01`.
+    A second, later *heise* [40C3 day-recap](https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html)
+    (Kunz / Koch / Tonekaboni, 28 Dec 2026) reports the same talk, adding that **pseudonymised data such as
+    tracking / device IDs** falling outside protected scope would let firms exploit decades of user data
+    without a real information duty, and that the Council has **already dropped** the consumer-friendly cookie
+    rules after a Google objection — reaffirming the same positions, no new substance.)*
 - **noyb — *gdpr-omnibus.eu* MEP amendment ranking (12 Oct 2026).** noyb launched an interactive database
   ([*"Ranking: Who in the EU Parliament fights for your privacy — and who for Big Tech"*](https://noyb.eu/en/ranking-who-eu-parliament-fights-your-privacy-and-who-big-tech);
   tool at [gdpr-omnibus.eu](https://gdpr-omnibus.eu/)) scoring the **1,000+ EP amendments** tabled on the

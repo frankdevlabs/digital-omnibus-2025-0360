@@ -21,8 +21,8 @@ It is **not** the AI-Act Digital Omnibus (`2025/0359`), which is a separate, fas
   96-hour deadline; a single EU-level DPIA list; and a relocation of the cookie/terminal-equipment
   consent rules from ePrivacy into the GDPR, with a 6-month "no-repeat" rule and machine-readable
   consent signals.
-- **Cyber.** A single-entry point for incident reporting (ENISA-operated information point + national
-  entry points), so that GDPR, NIS2, DORA, CER and eIDAS reports can be filed once.
+- **Cyber.** One single-entry point for incident reporting, run by ENISA, so that GDPR, NIS2, DORA,
+  CER and eIDAS reports can be filed once.
 - **Data acquis.** Consolidation into the Data Act; repeal of several instruments.
 
 ## Where it actually stands (December 2026)

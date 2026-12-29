@@ -4,7 +4,7 @@
 for incident reports across GDPR, NIS2, DORA, CER and eIDAS.
 
 ## Where it stands
-- **Commission:** new NIS2 Arts 23a–23d — an ENISA incident-reporting information point plus Member State national entry points ("report once, share many"); application 18 months (extendable to 24) — [text](../../extracts/commission/COM-2025-837_cyber-art6-9.md#article-6--amendments-to-the-nis2-directive-eu-20222555).
+- **Commission:** new NIS2 Art 23a — one single-entry point, run by ENISA, through which reports are filed ("report once, share many"); application at 18 months, or 24 for reporting through it if the Commission's assessment is negative — [text](../../extracts/commission/COM-2025-837_cyber-art6-9.md#article-6--amendments-to-the-nis2-directive-eu-20222555).
 - **Council — mandate ST 14756/26 (21 Oct 2026):** two tiers — an ENISA information point that informs and directs, national entry points that receive the reports; build-out at 18 months, reporting through the entry point at 30 months — [text](../../extracts/council/ST-14756-2026_cyber-art6-9.md#article-23b-national-entry-point).
 - **Parliament:** no position; the joint ITRE/LIBE draft report adds NIS2 guidance and a common notification template ([Am 75–76](../../extracts/parliament/CJ72-PR-786818_joint-itre-libe-draft-report.md#amendment-75)); IMCO's adopted opinion amends the NIS2 side ([Am 106–109](../../extracts/parliament/IMCO-AD-789877_committee-opinion.md#amendment-106)); JURI's has no amendment on Articles 6–9.
 
@@ -13,9 +13,19 @@ Separate incident-reporting channels and deadlines under NIS2 (Art 23), DORA (Ar
 eIDAS (Arts 19a/24/45a) and GDPR (Art 33).
 
 ## Commission proposal
-New NIS2 **Arts 23a–23d**: an ENISA-operated **incident-reporting information point** plus Member State
-**national entry points**, enabling "report once, share many"; consequential routing amendments to GDPR,
-DORA, CER and eIDAS. Application 18 months (extendable to 24).
+One new NIS2 article, **Art 23a**: ENISA develops and maintains **one single-entry point** for incident reports
+([text](../../extracts/commission/COM-2025-837_cyber-art6-9.md#article-6--amendments-to-the-nis2-directive-eu-20222555)).
+
+- **Report once, share many.** One notification can fulfil the reporting duties under several Union acts (Art 23a(3)(f)).
+  NIS2, GDPR, DORA, CER and eIDAS reports are routed through it.
+- **Platform.** ENISA may build it on the reporting platform of the Cyber Resilience Act (Art 23a(1)).
+- **Access.** ENISA has no access to the notifications, unless an act provides otherwise (Art 23a(4)).
+- **Start.** ENISA pilots it first; reports go through it only after the Commission has published a notice in the Official
+  Journal (Art 23a(5)–(6)).
+- **Dates.** Application 18 months after entry into force; 24 months for reporting through the single-entry point if the
+  Commission's assessment is negative ([Omnibus Art 11](../../extracts/commission/COM-2025-837_final-art10-11.md)).
+
+The national entry points (Art 23b) and Arts 23c–23d are not in the proposal; the Council added them.
 
 ## Council — negotiating mandate ST 14756/26 (22 October 2026)
 

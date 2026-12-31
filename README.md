@@ -8,7 +8,8 @@ Platform-to-Business (P2B), and cyber incident-reporting** rules.
 > **COM(2025) 837 final** of 19 November 2025.
 > It is **not** the AI-Act Digital Omnibus (`2025/0359 (COD)`), which is a separate proposal on a
 > separate, faster track. See [`docs/instruments/repealed.md`](docs/instruments/repealed.md) and
-> [`STATUS.md`](STATUS.md) for why the two are kept apart.
+> [`STATUS.md`](STATUS.md) for why the two are kept apart. Article 8 changes incident reporting under DORA; that act has its own
+> [tracker](https://github.com/frankdevlabs/dora-2022-2554).
 
 **Current status (high level):** the **Council agreed its negotiating mandate** on 21 October 2026
 ([ST 14756/26](extracts/council/)); **Parliament has no position yet** — the joint ITRE/LIBE vote is reported,

@@ -9,7 +9,9 @@ Platform-to-Business (P2B), and cyber incident-reporting** rules.
 > It is **not** the AI-Act Digital Omnibus (`2025/0359 (COD)`), which is a separate proposal on a
 > separate, faster track. See [`docs/instruments/repealed.md`](docs/instruments/repealed.md) and
 > [`STATUS.md`](STATUS.md) for why the two are kept apart. Article 8 changes incident reporting under DORA; that act has its own
-> [tracker](https://github.com/frankdevlabs/dora-2022-2554).
+> [tracker](https://github.com/frankdevlabs/dora-2022-2554). Two adopted acts on the GDPR also have their own trackers:
+> [Regulation (EU) 2026/2835](https://github.com/frankdevlabs/omnibus-iv-2026-2835) (Omnibus IV; changes Articles 4, 30, 40 and 42) and
+> [Regulation (EU) 2025/2518](https://github.com/frankdevlabs/gdpr-procedural-2025-2518) (procedure in cross-border cases).
 
 **Current status (high level):** the **Council agreed its negotiating mandate** on 21 October 2026
 ([ST 14756/26](extracts/council/)); **Parliament has no position yet** — the joint ITRE/LIBE vote is reported,

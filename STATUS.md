@@ -63,7 +63,7 @@ The **Council agreed its negotiating mandate** on 21 October 2026 ([ST 14756/26]
 - [ ] **Pseudonymisation (Council Art 25a)** — when pseudonymised data stops being personal for third parties; CJEU **C-654/25** pending — [provision page](docs/provisions/gdpr-pseudonymisation-by-design.md).
 - [ ] **CJEU judgment in C-568/25** (*Universal Versand*, Art 22) — pending, no date set; the Advocate General has given an Opinion — [provision page](docs/provisions/gdpr-art22-automated-decisions.md).
 - [ ] **Single entry point and DORA** — mandate keeps DORA in the scheme, not the carve-out the ECB asked for — [provision page](docs/provisions/cyber-single-entry-point.md).
-- [ ] **Omnibus IV (2025/0130)** — agreed 26 Jun 2026; amends GDPR Arts 4, 30(5), 40, 42 — watch plenary vote and OJ — [interplay](docs/instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
+- [ ] **18 January 2027** — Regulation (EU) 2026/2835 (Omnibus IV) enters into force; it changes GDPR Arts 4, 30(5), 40(1) and 42(1), so this file's Art 4 numbering has to build on it — [interplay](docs/instruments/gdpr-2016-679.md#omnibus-iv).
 - [ ] **Netherlands** — the Eerste Kamer has completed its scrutiny; the verbatim report of its oral consultation is not published yet, no date set — [scrutiny](docs/member-state-positions.md#nl-eerste-kamer-scrutiny).
 - [ ] **EDPB** — outcome of the DPIA-template consultation and the updated pseudonymisation guidelines: still to be checked.
 

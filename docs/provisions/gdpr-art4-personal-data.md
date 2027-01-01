@@ -87,11 +87,10 @@ Art 4(1) itself is safe in the Council mandate, but a relative reading returns i
 for pseudonymised data in the hands of third parties. That article, not Art 4, is where the argument now sits.
 The absolute-vs-relative identifiability question also sits before the CJEU in **C-654/25** (above).
 
-**Parallel amendment by another file:** the agreed **Omnibus IV** text (2025/0130,
-Coreper 26 Jun 2026, [ST 10978/26](../../sources/README.md#council-documents)) inserts **new Art 4
-points (27) and (28)** — SME and small-mid-cap (SMC) definitions — into the GDPR. It does not touch
-Art 4(1), but any consolidated Art 4 text drafted in this file's trilogue must build on that amended
-base → [instrument page](../instruments/gdpr-2016-679.md#parallel-amendment-by-another-file--omnibus-iv-20250130-agreed-26-jun-2026).
+**Amendment by another file:** **Regulation (EU) 2026/2835** (Omnibus IV, 2025/0130; in force 18 January 2027) adds **Art 4
+points (27) and (28)** — the definitions of SME and small mid-cap — to the GDPR. It does not touch Art 4(1). Article 4 now ends
+at point (28), while this file's proposal numbers its new definitions (32) to (38); the final text has to build on the amended
+article → [instrument page](../instruments/gdpr-2016-679.md#omnibus-iv).
 
 ## Member-State signals (WK 3736/26)
 - **FR** — welcomes the deletion; wants the EDPB to give a **binding opinion** (not soft guidelines) on

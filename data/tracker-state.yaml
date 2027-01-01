@@ -3,75 +3,81 @@
 # Note: hashes use the spec-compliant deterministic normalization (strip
 # scripts, csrf+viewport-date meta, hidden inputs, digit runs >8, collapse
 # whitespace).
-# 2026-12-31 run (since 2026-12-30): 1 genuine hit -> 1 new hit issue (#241), 0 comments on hit issues.
+# 2027-01-01 run (since 2026-12-31): 0 genuine hits -> 0 new hit issues, 0 comments.
 #   Polled 39/39 live sources (40 nominal - 1 T2-04 retired). 0 UNREACHABLE.
 #   All 7 europarl sources (T1-04/05/06/07/20/21/22) polled via ep_page_fingerprint.py + ep_committee_docs.py.
-# HIT:
-#   T1-03 EUR-Lex Cellar -> #241. Notice CHANGED (byte-stable since before #203, closed 14 Dec). Now exposes Council
-#     COREPER deliberations dated 2026-12-09 + 2026-12-11 (new since #203's "projected 15 Dec"), plus WP deliberations
-#     through autumn, ADP_MAND_NGT (mandate adoption) Oct 2026, and a CANCELLED_DATE_DISPATCH marker ~16 Dec. OEIL
-#     (T1-01/02) shows NO new key event (stage "Awaiting committee decision"); Austria (T1-09) still max 9547/26.
-#     #203 closed >7d ago -> opened new issue referencing it (dedup rule).
+# NO HIT:
+#   T1-03 EUR-Lex Cellar CHANGED again (hash d2da9f -> 1873661) but this is the documented Cellar ENDPOINT RE-FLIP:
+#     the 303 today resolved to the plain ENG *expression* notice of the proposal itself (cellar ebf17714-...0001;
+#     EXPRESSION_TITLE = the COM(2025)837 Digital Omnibus proposal; only CREATIONDATE 2025-11-19T18:29; 7084 bytes,
+#     NO Council/COREPER deliberations, NO event markers). i.e. it flipped BACK to baseline proposal metadata vs
+#     yesterday's deliberation-notice object. #241 (created 31 Dec) was TRIAGED AND CLOSED as exactly this re-flip /
+#     "9/11 Dec COREPER misparse" (commit 702540d). Today corroborates that conclusion -> NOT a new development,
+#     NOT a hit. Advanced hash; did not re-fire (re-firing the same endpoint churn a human just closed = noise).
+#     KEEP IN MIND: T1-03 flaps between object notices per request; rely on OEIL (T1-01/02) + Austria (T1-09) for the
+#     real procedural/Council timeline, not this endpoint's hash.
 # SOURCE-HEALTH (no new/worse; not re-commented on #224 — weekly cadence, nothing unreachable today):
-#   T1-16 TK search STILL BLIND — JS/AJAX shell (facet-category headings only; no result rows; 'omnibus' = echoed query).
-#     Shell hash byte-identical to 2026-12-30 (d8724d4b). Fix ACTION NEEDED (#227).
-#   T2-10 ieu-monitoring: HTTP 200 clean (stayed recovered from the 2026-12-18 429 in #224); 'tte' substring false-match only. No action.
+#   T1-16 TK search STILL BLIND — JS/AJAX shell (facet-category cards only: Kamerleden/Plenaire/Overige Kamerstukken;
+#     no omnibus result rows; 'omnibus' = echoed query). Shell hash drifted d8724d4b -> 23f5d182 (rotating 'Overige
+#     Kamerstukken' widget); still no usable rows. Fix ACTION NEEDED (#227, plan-drafted).
+#   T2-10 ieu-monitoring: UNCHANGED (hash byte-identical; stayed recovered). No action.
 # Notable CHANGED-but-not-a-hit (re-baselined/advanced):
 #   T1-01/T1-02 OEIL: CHANGED but drift — Key events UNCHANGED (19/11/2025 proposal + 19/01/2026 committee referral);
-#     stage still "Awaiting committee decision"; committee draft report (22/06) + amendments (27/07) already recorded;
-#     no new key event. Rolling amendments/interest-rep list. Re-baselined.
+#     stage still "Awaiting committee decision"; committee draft report (22/06) + amendments (27/07) + committee
+#     opinions (JURI 11/11, IMCO 20/11) already recorded; no new key event. Rolling amendments/interest-rep list. Re-baselined.
 #     KEEP WATCHING: any EESC/CoR/ECB opinion as an OEIL *key event*; a Council deliberation key event.
 #   T1-04 EP Legislative Train: hash CHANGED but as_of UNCHANGED (13/12/2026) -> layout drift, re-baselined silently.
-#   T1-08 Austria 65565: CHANGED but drift — rotating fragment; max doc STILL 7720/26. Re-baselined.
+#   T1-08 Austria 65565: CHANGED but drift — rotating fragment; max doc STILL 7720/26 (subsidiarity dossier). Re-baselined.
 #   T1-09 Austria 73322 (top LIMITE priority): CHANGED but drift — latest RAT/ST doc on the register STILL 9547/26 LIMITE
 #     (20.05.2026); no new ST number server-side; 14756/26 (in-repo via #220/#221) not yet on register. Do NOT fire when
 #     14756/26 eventually appears here. KEEP WATCHING for any FURTHER Presidency compromise. Re-baselined.
-#   T1-13 EDPB joint-opinion page: CHANGED but drift — title unchanged ("EDPB-EDPS Joint opinion 2/2026 ... simplification
-#     of the digital legislative [framework]"); sidebar related-docs widget drift. Re-baselined.
-#   T1-18 TK commissievergaderingen: CHANGED — holiday window rolled (picker 28 Dec-1 Jan); "geen commissievergaderingen
-#     gepland"; 0 omnibus text. Re-baselined.
+#   T1-13 EDPB joint-opinion page: CHANGED but drift — title unchanged ("EDPB-EDPS Joint opinion 2/2026 ... Digital
+#     Omnibus"); sidebar related-docs widget drift. Re-baselined.
+#   T1-15 MediaLaws: tracked "Last updated:" string STILL "24 July 2026" (no hit); body hash drifted a190ea -> 78f97c. Refreshed.
+#   T1-18 TK commissievergaderingen: CHANGED — holiday window (28 Dec 2026-1 Jan 2027); "geen commissievergaderingen";
+#     0 omnibus text. Re-baselined.
 #   T1-19 officielebekendmakingen Kamervragen RSS: CHANGED but drift — newest item STILL ah-tk-20262027-737 (24 Nov 2026),
-#     PREDATES last run; 0 item newer than last run; no new Kamervraag on the data-protection Omnibus. Re-baselined.
-#   T1-20 JURI committee docs: 2 refs (PE789.142v02-00 opinion, PE790.236v01-00 amendments) BOTH pre-seen. No new ref.
+#     predates last run; 0 item newer than last run; no new Kamervraag on the data-protection Omnibus. Re-baselined.
+#   T1-20 JURI committee docs: 2 refs (PE789.142v02-00 opinion 11/11, PE790.236v01-00 amendments) BOTH pre-seen. No new ref.
 #   T1-21 LIBE committee docs: 9 CJ72 refs (PE786.820 + 790.967/968/791.071-073/873/874/883) ALL pre-seen. No new ref.
-#   T1-22 IMCO committee docs: 3 refs (PE789.877v02-00 opinion, PE790.905/PE791.061 amendments) ALL pre-seen. No new ref.
+#   T1-22 IMCO committee docs: 3 refs (PE789.877v02-00 opinion 20/11, PE790.905/PE791.061 amendments) ALL pre-seen. No new ref.
 #   T1-05 ITRE committee docs: ep_committee_docs.py returned [] (0 in-scope; CJ72 set lists under LIBE/T1-21). No new ref.
-#   T2-01 noyb: CHANGED (feed drift) — newest 27 Dec "40c3 Sources and Materials" (already #231); 0 item newer than last run. Advanced.
-#   T2-03 netzpolitik: CHANGED — 4 new items (Schulstreiks; Spendenaktion; Smarte Rauchmelder/Vonovia; Pick-up-Artists) 0 omnibus/DSGVO/ePrivacy KW. Advanced.
-#   T2-07 bitsoffreedom: CHANGED (feed drift) — newest 23 Dec; 0 item newer than last run; no in-scope omnibus/AVG item. Advanced.
-#   T2-08 heise: CHANGED (rolling all-heise feed) — 30 items newer than last run, 0 Digital-Omnibus/DSGVO/ePrivacy match (CCC/40C3/KI noise). Advanced.
-#   T2-05 beuc / T2-06 algorithmwatch / T2-09 dlapiper: UNCHANGED (hash byte-identical). Refreshed.
-#   T2-10 ieu-monitoring: CHANGED (feed rolled; HTTP 200) — 3 items newer than last run off-topic; only 'tte' substring false-match; no Telecom/TTE Council item. Advanced.
-#   T3-01 montezumachavez: 8 new posts to 31 Dec, 0 keyword matches (EDPS/AI-Act/US DPA noise). Advanced.
-#   T3-02 noyb.eu: 1 new post (30 Dec membership-offer reminder); 'noyb' self-reference only, OOS. Advanced.
-#   T3-05 michae.lv: 6 new posts to 31 Dec, 0 keyword matches (40c3; "Digital Networks Act"/6G != Digital Omnibus; "e-Privacy Directive" != 'eprivacy' token). Advanced.
-#   T3-07 lukaszolejnik: 7 new posts to 31 Dec, 0 keyword matches (NSA crypto / Claude tracker). Advanced.
-# UNCHANGED (reachable, hash byte-identical): T1-06, T1-07, T1-10, T1-11, T1-12, T1-14, T1-15 (Last-updated "24 July 2026"), T1-16, T1-17, T2-02, T2-05, T2-06, T2-09.
-# T3-03 maxschrems, T3-04 gzf, T3-06 alexfanta, T3-08 jvh: no new posts since last run.
-# OPEN tracker issues still worked by a human — not re-fired as new: #224 (Source health), #227 (T1-16 TK, plan-drafted), #241 (today's T1-03 Cellar).
-last_run: 2026-12-31T12:09:01Z
+#   T2-03 netzpolitik: CHANGED — 1 new item (1 Jan "Public Domain Day") 0 omnibus/DSGVO/ePrivacy KW. Advanced.
+#   T2-07 bitsoffreedom: CHANGED (feed drift) — newest STILL 23 Dec (predates last run); 0 item newer; 'sluipwetten'
+#     campaign != omnibus/AVG/ePrivacy. Advanced.
+#   T2-08 heise: CHANGED (rolling all-heise feed) — items newer than last run, 0 Digital-Omnibus/DSGVO/ePrivacy match
+#     (NYE/40C3/FISA/NIST noise). Advanced.
+#   T2-01 noyb / T2-02 edri / T2-05 beuc / T2-06 algorithmwatch / T2-09 dlapiper / T2-10 ieu-monitoring: UNCHANGED (hash byte-identical). Refreshed.
+#   T3-01 montezumachavez: 2 new posts to 31 Dec, 0 keyword matches. Advanced.
+#   T3-05 michae.lv: 14 new posts to 1 Jan, 0 keyword matches ("Digital Networks Act"/6G != Digital Omnibus; "e-Privacy Directive" != 'eprivacy' token). Advanced.
+#   T3-07 lukaszolejnik: 3 new posts to 1 Jan, 0 keyword matches. Advanced.
+# UNCHANGED (reachable, hash byte-identical): T1-06, T1-07, T1-10, T1-11, T1-12, T1-14, T1-17, T2-01, T2-02, T2-05, T2-06, T2-09, T2-10.
+# T3-02 noyb.eu, T3-03 maxschrems, T3-04 gzf, T3-06 alexfanta, T3-08 jvh: no new posts since last run.
+# OPEN tracker issues still worked by a human — not re-fired as new: #224 (Source health), #227 (T1-16 TK, plan-drafted).
+last_run: 2027-01-01T12:07:01Z
 sources:
   T1-01:
-    # 2026-12-31: CHANGED but drift — Key events/status unchanged; no new key event; rolling amendments/interest-rep list. Re-baselined.
-    last_seen_hash: "sha256:13217b2aee2df7d7e09c3183e26ddd4101bd3ef074ce7cbcc69fab51cee92f53"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED but drift — Key events/status unchanged; no new key event; rolling amendments/interest-rep list. Re-baselined.
+    last_seen_hash: "sha256:becb311523e4d4859b8c32af202eadd634d7a21a7690c7451e17aec81089fbae"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-02:
-    # 2026-12-31: CHANGED but drift — Key events UNCHANGED (19/11/2025 + 19/01/2026; "Awaiting committee decision"). Re-baselined.
-    last_seen_hash: "sha256:f548099051359331e5a8245d1ab8e30d002dd0f82fdfc74bef2c679f238b7f01"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED but drift — Key events UNCHANGED (19/11/2025 + 19/01/2026; "Awaiting committee decision"). Re-baselined.
+    last_seen_hash: "sha256:2d40da78a0bd5f6d84f88001f9cacc1953054d050104831d86080ec96be253e2"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-03:
-    # 2026-12-31: CHANGED -> HIT #241. Notice byte-stable since before #203 (closed 14 Dec); now exposes Council COREPER
-    #   deliberations 2026-12-09 + 2026-12-11 (+ WP deliberations, ADP_MAND_NGT Oct 2026, CANCELLED_DATE_DISPATCH ~16 Dec).
-    #   Advanced to new hash (human triages #241 against TIMELINE.md / in-repo mandate ST-14756).
-    last_seen_hash: "sha256:d2da9f6da3ce872b1b560551f2d3f226bab5e14b01bd13762ef61a6b6f057c49"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED (d2da9f -> 1873661) but CELLAR RE-FLIP -> NOT a hit. 303 resolved to plain ENG *expression*
+    #   notice of the COM(2025)837 proposal (cellar ebf17714-...0001; only CREATIONDATE 2025-11-19; 7084 bytes; no
+    #   Council/COREPER deliberations). Flipped back to baseline proposal metadata vs yesterday's deliberation object.
+    #   #241 was TRIAGED+CLOSED as exactly this re-flip/misparse (commit 702540d). Advanced hash; did not re-fire.
+    last_seen_hash: "sha256:1873661d8b997ad7d44ece073d3b24c7a2d7b44631aa77e4e4a5423fad878d25"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-04:
-    # 2026-12-31: hash CHANGED but as_of UNCHANGED (13/12/2026) -> layout drift. Re-baselined silently. Polled via ep_page_fingerprint.py.
-    last_seen_hash: "sha256:e92e1d6c6d2cf63905b47b348bd592fd7ee2aea58c030a8d1bde698b3b4afef9"
+    # 2027-01-01: hash CHANGED but as_of UNCHANGED (13/12/2026) -> layout drift. Re-baselined silently. Polled via ep_page_fingerprint.py.
+    last_seen_hash: "sha256:c0f97194150dad58cf357a2eb44f880784bce26c1167893c7f0d18a6eaba1aba"
     last_seen_as_of: "13/12/2026"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-05:
-    # 2026-12-31: ep_committee_docs.py ITRE returned 0 in-scope docs (exit 0; CJ72 set lists under LIBE/T1-21). No new ref.
+    # 2027-01-01: ep_committee_docs.py ITRE returned 0 in-scope docs (exit 0; CJ72 set lists under LIBE/T1-21). No new ref.
     seen_refs:
       - PE786.818v01-00
       - PE786.820v01-00
@@ -83,77 +89,77 @@ sources:
       - PE791.873v01-00
       - PE791.874v01-00
       - PE791.883v01-00
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-06:
-    # 2026-12-31: UNCHANGED (hash byte-identical). Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical). Refreshed.
     last_seen_hash: "sha256:a587cf9447562beb74a6817650afad71036b53d4eecac0393dc018a2a72108bb"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-07:
-    # 2026-12-31: UNCHANGED (hash byte-identical). Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical). Refreshed.
     last_seen_hash: "sha256:069b125c22bc032a542419117a5296bb874744f1c6f616f848eb4a7411ecee19"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-08:
-    # 2026-12-31: CHANGED but drift — rotating fragment; max doc STILL 7720/26 (subsidiarity dossier). Re-baselined.
-    last_seen_hash: "sha256:2e723cfb822b5d4706fbd8ac0bf1203941bfff6d368d4e961d2eff581634fbf0"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED but drift — rotating fragment; max doc STILL 7720/26 (subsidiarity dossier). Re-baselined.
+    last_seen_hash: "sha256:4f364af359d625a7b3c2973a3c0d22c4f7a751e1e0314cd3388202c4b132064b"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-09:
-    # 2026-12-31: CHANGED but drift — latest RAT/ST doc on the register STILL 9547/26 LIMITE (20.05.2026); no new ST number
+    # 2027-01-01: CHANGED but drift — latest RAT/ST doc on the register STILL 9547/26 LIMITE (20.05.2026); no new ST number
     #   server-side; 14756/26 (in-repo via #220/#221) not yet on register. Do NOT fire a new hit when it surfaces here.
     #   KEEP WATCHING for any FURTHER Presidency compromise. Re-baselined.
-    last_seen_hash: "sha256:22b9e128902a0f827960f3d54a10bff932b01aad309eb863c0e3bd5cdeca7d10"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_hash: "sha256:c6d5ec8e772631a4fad43b25d8a5d2727b6ac1f7215502a0e9046c69e8d16276"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-10:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest actual document still 24 Nov "derde verslag van de rapporteurs". Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest actual document still 24 Nov "derde verslag van de rapporteurs". Refreshed.
     last_seen_hash: "sha256:a125a7cc92642a29b91063de86fb0067f6d4604f8dfe5e7e2370733f463a9e85"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-11:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest source doc still 24 Nov "derde verslag". Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest source doc still 24 Nov "derde verslag". Refreshed.
     last_seen_hash: "sha256:3dbb17c1cca242240b57145c118fd8864211d049c35f9458053d1f8335cf90ca"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-12:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest still 18 Dec "End of year message from EDPB Chair Anu Talus". Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest still 18 Dec "End of year message from EDPB Chair Anu Talus". Refreshed.
     last_seen_hash: "sha256:ba1186912b2bc6486835e6d056c72c095b1062932edb725bd9fcc910d335dcae"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-13:
-    # 2026-12-31: CHANGED but drift — title unchanged ("EDPB-EDPS Joint opinion 2/2026 ... Digital Omnibus"); sidebar
+    # 2027-01-01: CHANGED but drift — title unchanged ("EDPB-EDPS Joint opinion 2/2026 ... Digital Omnibus"); sidebar
     #   related-docs widget drift. Re-baselined.
-    last_seen_hash: "sha256:90f3a6cdc8c3040321f861b3c969517f4c9d28910a58bf9cb79fbcad9c3ce2a4"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_hash: "sha256:7f41a4801e4c5ce250aed36a1c76cf5c53f755b2cfb81d6ed0e2780a7859ffd3"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-14:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest item still 18 Dec "AI-uitkleedapps" (AI-only -> OOS); 0 omnibus/AVG/ePrivacy match. Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest item still 18 Dec "AI-uitkleedapps" (AI-only -> OOS); 0 omnibus/AVG/ePrivacy match. Refreshed.
     last_seen_hash: "sha256:18b172a553d48a3428c9c5386ff85a57fc54aed7099c8a7e33c25d27432871dc"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-15:
-    # 2026-12-31: UNCHANGED — tracked "Last updated:" string STILL "24 July 2026". No hit. Refreshed (hash retained).
-    last_seen_hash: "sha256:a190ea5ed11064c16bf02babd588bbd073cd52611dd0e248e7318f993fc53dcd"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: tracked "Last updated:" string STILL "24 July 2026" (no hit); body hash drifted a190ea -> 78f97c. Refreshed.
+    last_seen_hash: "sha256:78f97c3c2b4d20a51290f9c14b836fba83d2cd7389bc709c3af19c91a08d121d"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-16:
-    # 2026-12-31: STILL BLIND — TK search JS/AJAX shell (facet-category headings only; no result rows; 'omnibus' = echoed query).
-    #   Shell hash byte-identical to 2026-12-30 (d8724d4b). Fix ACTION NEEDED (#227).
-    last_seen_hash: "sha256:d8724d4bbba2e87c95089a927752618eaad40aae90153cafa4ab5a3e460287f3"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: STILL BLIND — TK search JS/AJAX shell (facet-category cards only; no result rows; 'omnibus' = echoed query).
+    #   Shell hash drifted d8724d4b -> 23f5d182 (rotating 'Overige Kamerstukken' widget). Fix ACTION NEEDED (#227).
+    last_seen_hash: "sha256:23f5d1829ccc7bc2fd5e9f92e31c5a41e8f67f1484d896b9992bd93704f99f8a"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-17:
-    # 2026-12-31: UNCHANGED (hash byte-identical). Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical). Refreshed.
     last_seen_hash: "sha256:2601a753edee4fa8fd21f073efcff5199e5120399e8a9ec4280ed3ad977bc478"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-18:
-    # 2026-12-31: CHANGED — holiday window rolled; geen commissievergaderingen gepland; 0 omnibus text. Re-baselined.
-    last_seen_hash: "sha256:545f4970722b612a76fc07305ae142693bb31eae7133cbbdccec54e92f5001c1"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED — holiday window (28 Dec 2026-1 Jan 2027); geen commissievergaderingen gepland; 0 omnibus text. Re-baselined.
+    last_seen_hash: "sha256:21a1839e199b308fce65c23c99b652b52ab9584ed1e1fab145e0b9617511e486"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-19:
-    # 2026-12-31: CHANGED but drift — newest item STILL ah-tk-20262027-737 (24 Nov 2026), predates last run; 0 item newer;
+    # 2027-01-01: CHANGED but drift — newest item STILL ah-tk-20262027-737 (24 Nov 2026), predates last run; 0 item newer;
     #   no new Kamervraag on the data-protection Omnibus. Re-baselined.
-    last_seen_hash: "sha256:162dc3f486f5ea40a1931990598bcc5f707877b21c107f3eddf5b98e7ad2c1b7"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_hash: "sha256:5dfc6bb59cea1bb018e43d6a6326a228518a19a3c33ff33dfa0f8f85e27a8067"
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-20:
-    # 2026-12-31: ep_committee_docs.py JURI returned 2 refs (PE789.142v02-00 opinion + PE790.236v01-00 amendments), both pre-seen. No new ref.
+    # 2027-01-01: ep_committee_docs.py JURI returned 2 refs (PE789.142v02-00 opinion + PE790.236v01-00 amendments), both pre-seen. No new ref.
     seen_refs:
       - PE789.142v01-00
       - PE789.142v02-00
       - PE790.236v01-00
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-21:
-    # 2026-12-31: ep_committee_docs.py LIBE returned 9 CJ72 refs (PE786.820 + 790.967/968/791.071-073/873/874/883), all pre-seen. No new ref.
+    # 2027-01-01: ep_committee_docs.py LIBE returned 9 CJ72 refs (PE786.820 + 790.967/968/791.071-073/873/874/883), all pre-seen. No new ref.
     seen_refs:
       - PE786.818v01-00
       - PE786.820v01-00
@@ -165,80 +171,80 @@ sources:
       - PE791.873v01-00
       - PE791.874v01-00
       - PE791.883v01-00
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T1-22:
-    # 2026-12-31: ep_committee_docs.py IMCO returned 3 refs (PE789.877v02-00 opinion + PE790.905/PE791.061 amendments), all pre-seen. No new ref.
+    # 2027-01-01: ep_committee_docs.py IMCO returned 3 refs (PE789.877v02-00 opinion + PE790.905/PE791.061 amendments), all pre-seen. No new ref.
     seen_refs:
       - PE789.877v01-00
       - PE789.877v02-00
       - PE790.905v01-00
       - PE791.061v01-00
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-01:
-    # 2026-12-31: CHANGED (feed drift) — newest 27 Dec "40c3 Sources and Materials" (already #231); 0 item newer than last run. Advanced.
+    # 2027-01-01: UNCHANGED (hash byte-identical). Refreshed.
     last_seen_hash: "sha256:a24b456cc2fe602c7403e38cab4bcd3ab4fc48e218624731b2726dfaaecbf9dd"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-02:
-    # 2026-12-31: UNCHANGED (hash byte-identical). Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical). Refreshed.
     last_seen_hash: "sha256:73ce04686f2baab2abc431a1aea906c0f0c7d44f9b1ae9559a5e16fbaf1591fd"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-03:
-    # 2026-12-31: CHANGED — 4 new items (Schulstreiks; Spendenaktion; Smarte Rauchmelder; Pick-up-Artists) 0 omnibus/DSGVO/ePrivacy match. Advanced.
-    last_seen_hash: "sha256:d2906eb2cfcb2c9cfd57ff5646b9955b747eb0736c8ace0c954a8829edd385e3"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED — 1 new item (1 Jan "Public Domain Day") 0 omnibus/DSGVO/ePrivacy match. Advanced.
+    last_seen_hash: "sha256:5c73e98e9a85872e8571aadde99dd8c9ef024bee55b1c12deb8b85bc73effc45"
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-05:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest 11 Dec; no in-scope omnibus item. Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest 11 Dec; no in-scope omnibus item. Refreshed.
     last_seen_hash: "sha256:0bf152f74fa18fdd8256c3a42f23a6d1e16161fee17099da170b9cb242725078"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-06:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest 2 Dec; 0 in-scope 2025/0360 match. Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest 2 Dec; 0 in-scope 2025/0360 match. Refreshed.
     last_seen_hash: "sha256:623a4bf008e78ed5512decd8af772ae0a58dfa89bee80b9e3cdbbbd5c53a2f67"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-07:
-    # 2026-12-31: CHANGED (feed drift) — newest 23 Dec; 0 item newer than last run; no in-scope omnibus/AVG item. Advanced.
-    last_seen_hash: "sha256:17371c0041aed89267d89114f00b71f3a668567e03affc01595990831f86a6a0"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED (feed drift) — newest STILL 23 Dec (predates last run); 0 item newer; 'sluipwetten' campaign != omnibus/AVG/ePrivacy. Advanced.
+    last_seen_hash: "sha256:1c041ea0682a6d71b276cf7f8159cc620b1562b503711cd2226f515d1f0a9ccb"
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-08:
-    # 2026-12-31: CHANGED (rolling all-heise feed) — 30 items newer than last run, 0 Digital-Omnibus/DSGVO/ePrivacy match (CCC/40C3/KI noise). Advanced.
-    last_seen_hash: "sha256:d1f4bc63bda2bc7aed113f25d174b1e87c3003f72ff83c3bc97c5829149068d9"
-    last_seen_at: 2026-12-31T12:09:01Z
+    # 2027-01-01: CHANGED (rolling all-heise feed) — items newer than last run, 0 Digital-Omnibus/DSGVO/ePrivacy match (NYE/40C3/FISA/NIST noise). Advanced.
+    last_seen_hash: "sha256:889d93e126489ddca7e31420c2f02f4db1bf182fc998d6f8244e9d46f6d6e1b5"
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-09:
-    # 2026-12-31: UNCHANGED (hash byte-identical) — newest 23 Dec; GDPR/NIS2 matches off-topic. Refreshed.
+    # 2027-01-01: UNCHANGED (hash byte-identical) — newest 23 Dec; GDPR/NIS2 matches off-topic. Refreshed.
     last_seen_hash: "sha256:274ccc64bca9d3b7b8e9699b4f217c6907fc3ca041025b6b115eade9f6b3bc47"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T2-10:
-    # 2026-12-31: CHANGED (feed rolled; HTTP 200, stayed recovered) — 3 items newer than last run off-topic; only 'tte' substring false-match; no Telecom/TTE Council item. Advanced.
+    # 2027-01-01: UNCHANGED (hash byte-identical; HTTP 200, stayed recovered). Refreshed.
     last_seen_hash: "sha256:5525e735ad1412fa21c3ac730de53434d54a333aac2634099b3f73a0ff0acb6b"
-    last_seen_at: 2026-12-31T12:09:01Z
+    last_seen_at: 2027-01-01T12:07:01Z
   T3-01:
-    # 2026-12-31: 8 new posts to 31 Dec, 0 keyword matches (EDPS/AI-Act/US-DPA noise). Advanced.
-    last_seen_indexed_at: 2026-12-31T01:17:29.144Z
+    # 2027-01-01: 2 new posts to 31 Dec, 0 keyword matches. Advanced.
+    last_seen_indexed_at: 2026-12-31T14:31:00.852Z
     did: did:plc:wxpnu3arxymnfzh7zm2vx4cn
   T3-02:
-    # 2026-12-31: 1 new post (30 Dec membership-offer reminder); 'noyb' self-reference only -> OOS. Advanced.
+    # 2027-01-01: no new posts since last run. Unchanged.
     last_seen_indexed_at: 2026-12-30T13:43:48.150Z
     did: did:plc:6tig4nnvqut4jhyxmvqbxbag
   T3-03:
-    # 2026-12-31: no new posts since last run. Unchanged.
+    # 2027-01-01: no new posts since last run. Unchanged.
     last_seen_indexed_at: 2026-12-03T16:21:47.753Z
     did: did:plc:u7j6gujy5iyayifj4wn4zwj4
   T3-04:
-    # 2026-12-31: no new posts since last run. Unchanged.
+    # 2027-01-01: no new posts since last run. Unchanged.
     last_seen_indexed_at: 2026-10-21T22:13:39.650Z
     did: did:plc:6vzpi3eta33zlyqt2d4zt6aj
   T3-05:
-    # 2026-12-31: 6 new posts to 31 Dec, 0 keyword matches (40c3; "Digital Networks Act"/6G != Digital Omnibus). Advanced.
-    last_seen_indexed_at: 2026-12-31T11:52:28.254Z
+    # 2027-01-01: 14 new posts to 1 Jan, 0 keyword matches ("Digital Networks Act"/6G != Digital Omnibus). Advanced.
+    last_seen_indexed_at: 2027-01-01T11:44:32.144Z
     did: did:plc:ujstglmdsoymx3t2yffcvgtm
   T3-06:
-    # 2026-12-31: no new posts since last run. Unchanged.
+    # 2027-01-01: no new posts since last run. Unchanged.
     last_seen_indexed_at: 2026-12-22T14:48:00.348Z
     did: did:plc:66ealeut54i3dvgseb4gcn3z
   T3-07:
-    # 2026-12-31: 7 new posts to 31 Dec, 0 keyword matches (NSA crypto / Claude tracker). Advanced.
-    last_seen_indexed_at: 2026-12-31T07:59:25.542Z
+    # 2027-01-01: 3 new posts to 1 Jan, 0 keyword matches. Advanced.
+    last_seen_indexed_at: 2027-01-01T11:12:05.442Z
     did: did:plc:s2xjhqmjyvk54jw2bat5yyyt
   T3-08:
-    # 2026-12-31: no new posts since last run. Unchanged.
+    # 2027-01-01: no new posts since last run. Unchanged.
     last_seen_indexed_at: 2026-12-11T19:17:48.850Z
     did: did:plc:weedlv2mczjipzyjs324e6r5
